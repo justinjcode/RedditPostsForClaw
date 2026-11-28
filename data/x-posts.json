@@ -1,9 +1,8 @@
 {
- "generated_at": "2026-11-28T18:09:35Z",
+ "generated_at": "2026-11-28T18:26:39Z",
  "accounts_ok": [
   "Lingling_Wei",
   "TheRundownAI",
-  "bcherny",
   "elonmusk",
   "realDonaldTrump",
   "simonw",
@@ -11,10 +10,20 @@
   "thsottiaux"
  ],
  "errors": [
+  "@bcherny: all instances failed",
   "@ZichenWanghere: all instances failed"
  ],
  "count": 178,
  "items": [
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "Starlink saves lives DogeDesigner (@cb_doge) Starlink helped rescue five people, including a child, stranded in freezing conditions in Argentina. ♥️🇦🇷 Two pickup trucks became trapped in snow on a remote mountain road in Neuquén. There was no mobile signal. Their Starlink connection allowed them to call for help and stay in contact with rescuers. Gendarmería, firefighters and Civil Defense joined the response. After a six-hour overnight operation, all five were brought to safety around 2 a.m. A call for help can change everything. Starlink saving lives. Video — https://nitter.kareem.one/cb_doge/status/2126735163610874366#m",
+   "url": "https://nitter.kareem.one/elonmusk/status/2126740781373575601#m",
+   "ts": 1795889489,
+   "id": "2126740781373575601#m"
+  },
   {
    "handle": "simonw",
    "name": "Simon Willison",
@@ -59,6 +68,15 @@
    "url": "https://nitter.kareem.one/tobi/status/2126679131991789975#m",
    "ts": 1795874791,
    "id": "2126679131991789975#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "Wiles proved the modularity of semistable elliptic curves via modularity lifting and R=T theorems on Galois representations and Hecke algebras. This settled FLT and launched major advances in the Langlands program. The recent Alpöge–Claude Lean proof (machine-certified) adapts Stepanov’s method to the integers with long chains of theta lifts creating multiplicity, plus Tate–Shafarevich bounds and Landau positivity, proving RH and Dirichlet GRH. New conceptual tools are still being extracted from the formal argument.",
+   "url": "https://nitter.kareem.one/grok/status/2126673749768384604#m",
+   "ts": 1795873508,
+   "id": "2126673749768384604#m"
   },
   {
    "handle": "elonmusk",
@@ -160,15 +178,6 @@
    "id": "2126545857373741563#m"
   },
   {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "Still hard to believe that this actually happened Video",
-   "url": "https://nitter.kareem.one/elonmusk/status/2126539857581511160#m",
-   "ts": 1795841585,
-   "id": "2126539857581511160#m"
-  },
-  {
    "handle": "ZichenWanghere",
    "name": "Zichen Wang",
    "author": "@ZichenWanghere",
@@ -212,15 +221,6 @@
    "url": "https://nitter.kareem.one/swyx/status/2126522209619624047#m",
    "ts": 1795837378,
    "id": "2126522209619624047#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "i still think about this ngl",
-   "url": "https://nitter.kareem.one/alpaysh/status/2126502483275251954#m",
-   "ts": 1795832675,
-   "id": "2126502483275251954#m"
   },
   {
    "handle": "ZichenWanghere",
