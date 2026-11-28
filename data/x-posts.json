@@ -1,8 +1,7 @@
 {
- "generated_at": "2026-11-28T22:54:28Z",
+ "generated_at": "2026-11-28T23:10:34Z",
  "accounts_ok": [
   "Lingling_Wei",
-  "TheRundownAI",
   "ZichenWanghere",
   "bcherny",
   "elonmusk",
@@ -11,9 +10,20 @@
   "swyx",
   "thsottiaux"
  ],
- "errors": [],
+ "errors": [
+  "@TheRundownAI: all instances failed"
+ ],
  "count": 178,
  "items": [
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "Exactly Ozan Bellik (@BellikOzan) So LeCun is speccing radiators at 14W/kg when you can push them comfortably past 200W/kg. Solar panels at 70W/kg when you can again get above 200W/kg EOL with encapsulated HJT. 1t for a GPU rack when most of it is heavy metal with the electronics a tiny fraction of that, and you can get shielding + batteries + compute+ networking under half a ton. All up, 50W/kg is conservative and 100+W/kg is achievable. And with dirt cheap launch it becomes a fraction of terrestrial cost. — https://nitter.kareem.one/BellikOzan/status/2126745509029417061#m",
+   "url": "https://nitter.kareem.one/elonmusk/status/2126809937158255086#m",
+   "ts": 1795905977,
+   "id": "2126809937158255086#m"
+  },
   {
    "handle": "elonmusk",
    "name": "Elon Musk",
@@ -139,15 +149,6 @@
    "url": "https://nitter.kareem.one/swyx/status/2126727822316376312#m",
    "ts": 1795886400,
    "id": "2126727822316376312#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "True DataRepublican (small r) (@DataRepublican) Bumping up this article in light of today's NYT smear piece. It is rich for NYT to claim USAID cuts caused deaths in South Sudan, because South Sudan in and of itself was an USAID-aligned creation in the first place. USA spent massive amounts of money building military and governing institutions there. South Sudan ended up in civil war and having all their resources pillaged by China. — https://nitter.kareem.one/DataRepublican/status/2126687056693010620#m",
-   "url": "https://nitter.kareem.one/elonmusk/status/2126714764394967153#m",
-   "ts": 1795883286,
-   "id": "2126714764394967153#m"
   },
   {
    "handle": "elonmusk",
