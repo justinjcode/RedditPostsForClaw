@@ -1,7 +1,6 @@
 {
- "generated_at": "2026-11-28T17:14:53Z",
+ "generated_at": "2026-11-28T17:30:12Z",
  "accounts_ok": [
-  "Lingling_Wei",
   "TheRundownAI",
   "ZichenWanghere",
   "bcherny",
@@ -11,9 +10,20 @@
   "swyx",
   "thsottiaux"
  ],
- "errors": [],
+ "errors": [
+  "@Lingling_Wei: all instances failed"
+ ],
  "count": 178,
  "items": [
+  {
+   "handle": "swyx",
+   "name": "swyx",
+   "author": "@swyx",
+   "text": "Why labs DON'T usually have an exclusivity clause when buying data from rl env vendors — big surprise moment for me personally chatting with @gabegreenberg Video Latent.Space (@latentspacepod) 🆕 What data is going into post-training top coding models like Gemini 4 Neon, Anthropic's Opus 5.5 and OpenAI's GPT-6 Astra? Who are the staff engineers creating the RL Envs to replace their own jobs? The coding data vendor industry is exploding, and we're excited to dive in: inv.kareem.one/lCtMq8jegvo @gabegreenberg says @g2i_ai will grow from $15M to ~$100M this year as the only completely bootstrapped human data vendor, and we go into: • How to set task difficulty just beyond what the model can already solve • How one training task can take two weeks of engineering • When labs pay extra for exclusive data and when they take the discount • What happens when the GPUs are ready before the data • Why a project’s history across GitHub, Linear, and Slack is valuable for computer-use training Enjoy! Link Inside the AI Training Data Market — Gabe Greenberg, G2i A frontier lab can pay more for training data it gets to keep exclu... youtube.com — https://nitter.kareem.one/latentspacepod/status/2126518912695308770#m",
+   "url": "https://nitter.kareem.one/swyx/status/2126727822316376312#m",
+   "ts": 1795886400,
+   "id": "2126727822316376312#m"
+  },
   {
    "handle": "elonmusk",
    "name": "Elon Musk",
@@ -526,15 +536,6 @@
    "url": "https://nitter.kareem.one/swyx/status/2125995865525629084#m",
    "ts": 1795711888,
    "id": "2125995865525629084#m"
-  },
-  {
-   "handle": "swyx",
-   "name": "swyx",
-   "author": "@swyx",
-   "text": "previously on cutting my SaaS bill by 75% : inv.kareem.one/watch?v=zlD-CkLV… Link How to kill your SaaS: what we learned replacing a $43K/yr tool with AI agents A SaaS vendor quoted us $43,000 a year to run speakers for my @AIdo... youtube.com",
-   "url": "https://nitter.kareem.one/swyx/status/2125992743440925029#m",
-   "ts": 1795711143,
-   "id": "2125992743440925029#m"
   },
   {
    "handle": "TheRundownAI",
