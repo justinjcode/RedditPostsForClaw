@@ -1,9 +1,8 @@
 {
- "generated_at": "2026-11-28T17:55:07Z",
+ "generated_at": "2026-11-28T18:09:35Z",
  "accounts_ok": [
   "Lingling_Wei",
   "TheRundownAI",
-  "ZichenWanghere",
   "bcherny",
   "elonmusk",
   "realDonaldTrump",
@@ -11,9 +10,20 @@
   "swyx",
   "thsottiaux"
  ],
- "errors": [],
+ "errors": [
+  "@ZichenWanghere: all instances failed"
+ ],
  "count": 178,
  "items": [
+  {
+   "handle": "simonw",
+   "name": "Simon Willison",
+   "author": "@simonw",
+   "text": "Code-driven AI illustrations are more useful than images from dedicated image models: simonwillison.net/2026/Nov/2… I thought Anthropic had a product gap: no equivalent to Nano Banana or ChatGPT Images They closed it: their text-output models got really good at design through code Link Code-driven AI illustrations are more useful than images from dedicated image models An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative “design” than their predecessors. … simonwillison.net",
+   "url": "https://nitter.kareem.one/simonw/status/2126735062469370191#m",
+   "ts": 1795888126,
+   "id": "2126735062469370191#m"
+  },
   {
    "handle": "ZichenWanghere",
    "name": "Zichen Wang",
@@ -1138,15 +1148,6 @@
    "url": "https://nitter.kareem.one/thsottiaux/status/2123505331531882923#m",
    "ts": 1795118098,
    "id": "2123505331531882923#m"
-  },
-  {
-   "handle": "simonw",
-   "name": "Simon Willison",
-   "author": "@simonw",
-   "text": "More notes on Gemini 4 Neon on my blog simonwillison.net/2026/Nov/1… Link Release: llm-gemini 0.38 LLM plugin to access Google's Gemini family of models simonwillison.net",
-   "url": "https://nitter.kareem.one/simonw/status/2123305889700667899#m",
-   "ts": 1795070547,
-   "id": "2123305889700667899#m"
   },
   {
    "handle": "thsottiaux",
