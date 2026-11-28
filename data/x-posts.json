@@ -1,7 +1,6 @@
 {
- "generated_at": "2026-11-28T11:54:50Z",
+ "generated_at": "2026-11-28T12:10:48Z",
  "accounts_ok": [
-  "Lingling_Wei",
   "TheRundownAI",
   "ZichenWanghere",
   "bcherny",
@@ -11,17 +10,28 @@
   "swyx",
   "thsottiaux"
  ],
- "errors": [],
- "count": 179,
+ "errors": [
+  "@Lingling_Wei: all instances failed"
+ ],
+ "count": 178,
  "items": [
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "Exactly. They caused a lot of death. Wall Street Apes (@WallStreetApes) USAID was used as a weapon for regime change. Its true purpose was to use our tax money to influence elections worldwide. Between 2020-2024 USAID spent $817.4 million on overseas programs FOR FOREIGN ELECTIONS: - $49.8M Ukraine \"Ukraine Responsive and Accountable Politics Program\" - $41.6M Libya \"Libya Elections and Civic Education Activity\" - $35.5M Ethiopia \"USAID/Ethiopia Elections and Political Process Program\" - $28.5M Jordan \"Coperative Agreement with Consortium For Elections & Political Process Strengthening for Jordan\" - $23.8M Belarus \"Increasing Political Participation in Belarus Activity\" - $23.1M Iraq \"Iraq Provincial Elections Activity (IPEA)\" - $21M Georgia \"Georgia Elections and Political Processes Support Activity\" - $20.2M Tunisia \"Political Transition Process\" - $18M Burma (Myanmar) \"Strengthening Elections and Political Transition (SEPT)\" - $17.9M Sudan \"Improving Electoral and Political Processes for Change in Sudan Program (IEPP-Sudan)\" - $17.1M Armenia \"Strengthening Electoral Processes and Political Accountability\" - $16.8M Bangladesh \"Strengthening Political Landscape (SPL) in Bangladesh\" - $16.6M Sri Lanka \"Inclusive Political Processes (IPP) Activity\" - $16.4M Global \"Democratic Elections and Political Processes (DEPP)\" - $14.5M Democratic Republic of the Congo \"DRC Electoral Integrity Activity\" - $14.2M Nigeria \"Consortium For Elections & Political Process Strengthening\" - $13.7",
+   "url": "https://nitter.kareem.one/elonmusk/status/2126644063525089628#m",
+   "ts": 1795866430,
+   "id": "2126644063525089628#m"
+  },
   {
    "handle": "swyx",
    "name": "swyx",
    "author": "@swyx",
-   "text": "theres a lot of disingenuous/wishful thinking on “open catching up to closed” and more recently have heard that a few top open models are benchmaxxed (rank much lower on any private eval) this pretrain pplx estimate probably better reflects reality at least from a pretrain perspective. the good news - open models eventually get there! only 1.5 year behind! the bad news - beet model is opus 4.1/gemini 2.5 tier. posttraining is NOT to be ignored and in fact @jietang has been basically entirely investing in scaling posttraining for glm. but generally intelligent “big model smell” is probably best tracked by pplx anpaure (@anpaure) I found a way to estimate log-perplexity/BPB for all frontier models! Introducing the Anpaure Pretrain Index. Results are shocking: Gemini 3.1 Pro was a Fable 5-level pretrain, Chinese pretrains lag behind US by around 8-12 months, and it now makes sense why Opus 5 was a flop! — https://nitter.kareem.one/anpaure/status/2126423367683363071#m",
-   "url": "https://nitter.kareem.one/swyx/status/2126639634725646659#m",
-   "ts": 1795865374,
-   "id": "2126639634725646659#m"
+   "text": "theres a lot of disingenuous/wishful thinking on “open catching up to closed” and more recently have heard that a few top open models are benchmaxxed (rank much lower on any private eval) this pretrain pplx estimate probably better reflects reality at least from a pretrain perspective. the good news - open models eventually get there! only 1.5 year behind! the bad news - best model rn is opus 4.1/gemini 2.5 tier. unusable by 2027 standard posttraining is NOT to be ignored and in fact @jietang has been basically entirely investing in scaling posttraining for glm. but generally intelligent “big model smell” is probably best tracked by pplx anpaure (@anpaure) I found a way to estimate log-perplexity/BPB for all frontier models! Introducing the Anpaure Pretrain Index. Results are shocking: Gemini 3.1 Pro was a Fable 5-level pretrain, Chinese pretrains lag behind US by around 8-12 months, and it now makes sense why Opus 5 was a flop! — https://nitter.kareem.one/anpaure/status/2126423367683363071#m",
+   "url": "https://nitter.kareem.one/swyx/status/2126643285443919993#m",
+   "ts": 1795866245,
+   "id": "2126643285443919993#m"
   },
   {
    "handle": "elonmusk",
@@ -171,15 +181,6 @@
    "handle": "elonmusk",
    "name": "Elon Musk",
    "author": "@elonmusk",
-   "text": "Super intelligent AI eliminates any company’s software advantage SemiAnalysis (@SemiAnalysis_) ALERT🚨: On Dwarkesh’s (cousin) pod, Jensen said that TPU and Trainium wouldn't come to the industry-standard InferenceX benchmark, implying that their perf per $ wasn't good. This week, both came to InferenceX, and Google & Amazon have demonstrated 1.5–2.5x better perf per $ at release compared to equivalent NVIDIA GPUs. (1/2)🧵 Video — https://nitter.kareem.one/SemiAnalysis_/status/2126443877871517788#m",
-   "url": "https://nitter.kareem.one/elonmusk/status/2126491449722302494#m",
-   "ts": 1795830044,
-   "id": "2126491449722302494#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
    "text": "Even in modern times, prosperity generally is correlated with lower fertility rate This is a very bad thing for civilization Elon Musk (@elonmusk) Birth rate collapse in civilizations throughout history occurs whenever there is a long period of prosperity and no serious external threats. Rome had a very high birth rate during existential wars with Carthage and then very low after they had destroyed all external threats and had several generations of prosperity. — https://nitter.kareem.one/elonmusk/status/2126485536177045967#m",
    "url": "https://nitter.kareem.one/ArthurMacwaters/status/2126491123036434603#m",
    "ts": 1795829966,
@@ -207,6 +208,15 @@
    "handle": "elonmusk",
    "name": "Elon Musk",
    "author": "@elonmusk",
+   "text": "6,000 journalists and 700 newsrooms received USAID money. Think about that. It's a wonder all of them parrot the same news. Not.",
+   "url": "https://nitter.kareem.one/Milajoy/status/2126480640682111313#m",
+   "ts": 1795827467,
+   "id": "2126480640682111313#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
    "text": "It's been determined that George Soros received $260M from USAID. He didn't spend his own money to destroy the American justice system. He used ours.",
    "url": "https://nitter.kareem.one/Milajoy/status/2126467587446042955#m",
    "ts": 1795824355,
@@ -229,15 +239,6 @@
    "url": "https://nitter.kareem.one/ZichenWanghere/status/2126409781296709650#m",
    "ts": 1795810573,
    "id": "2126409781296709650#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "At the 1976 Summer Olympics in Montreal, reporters asked East German swimming coaches why their teenage female athletes suddenly had deep baritone voices and massive, heavily muscled shoulders. The coaches laughed. They told the press they were in Montreal to swim, not to sing. Newspapers printed the joke and moved on. When an American swimmer pointed out the obvious, that something in the pool wasn't right, sportswriters across the United States turned on her instead. Her name was Shirley Babashoff. She was nineteen years old, from Fountain Valley, California, and she had spent more than half her life preparing for that pool. Since the age of eight, she had trained under coach Mark Schubert at the Mission Viejo Nadadores club, waking up in the dark to swim ten thousand meters a day before and after high school. At the 1972 Munich Games, she had won Olympic gold at fifteen. By 1976, holding multiple national records, she arrived in Montreal as the anchor of the American women's team. Once the races began, the East German women dismantled every expectation in the aquatic center. They won eleven of the thirteen swimming gold medals and shattered world records in nearly every event. Shirley swam the races of her life. She broke her own American records and walked away with four silver medals, posting times that would have guaranteed gold in almost any other era. The American press expected her to smile on the podium and graciously congratulate the swimmers who beat her. Shirley ",
-   "url": "https://nitter.kareem.one/krispykriskring/status/2126383507437998386#m",
-   "ts": 1795804309,
-   "id": "2126383507437998386#m"
   },
   {
    "handle": "ZichenWanghere",
@@ -519,15 +520,6 @@
    "id": "2125995865525629084#m"
   },
   {
-   "handle": "ZichenWanghere",
-   "name": "Zichen Wang",
-   "author": "@ZichenWanghere",
-   "text": "又安静啦",
-   "url": "https://nitter.kareem.one/ZichenWanghere/status/2125995657186119714#m",
-   "ts": 1795711838,
-   "id": "2125995657186119714#m"
-  },
-  {
    "handle": "swyx",
    "name": "swyx",
    "author": "@swyx",
@@ -555,15 +547,6 @@
    "id": "2125975552469110885#m"
   },
   {
-   "handle": "swyx",
-   "name": "swyx",
-   "author": "@swyx",
-   "text": "the amount of saas founders having to refound their decade+ old company is visibly going up in the timeline and 1) its causing a reckoning with lazy saas lockin business models, 2) it’s kinda cool that we all get to see them work thru this problem live Wade Foster (@wadefoster) Refounding Zapier means answering a lot of hard questions. Like: \"Why use Zapier, when Claude connects to my apps?\" The short answer: use them together. Your agent does the thinking. Zapier MCP plugs it into 10,000+ apps so it can take real actions in the tools you need. @Zapier is for work that repeats: a new lead, a payment notification, the Monday morning report, anything that has to keep running after you close the chat. Sure, you can set that up as a scheduled task in Claude, ChatGPT, etc. But then you're paying for AI tokens every time it wakes up to check for work, even when it finds nothing. Zapier’s AI Workflow Index priced 2,944 real workflows and found that 𝘀𝗰𝗵𝗲𝗱𝘂𝗹𝗲𝗱 𝗮𝗴𝗲𝗻𝘁𝘀 𝗰𝗼𝘀𝘁 𝗮𝗻 𝗲𝘀𝘁𝗶𝗺𝗮𝘁𝗲𝗱 𝟮.𝟭𝘅 𝗮𝘀 𝗺𝘂𝗰𝗵 𝗮𝘀 𝗭𝗮𝗽𝘀. A Zap starts when something actually happens. It runs the same steps every time and only calls AI for the parts that need judgment. A scheduled task works great while you're at your computer. But who fixes it when it breaks at 2am? If you built it yourself, you do. If it's hosted on Zapier, Zapier fixes it on its own. Plus, when it sees you using AI for something simple automation or code could do? It recommends a fix. (Something the big labs aren’t enticed to do…) The new Zapier wo",
-   "url": "https://nitter.kareem.one/swyx/status/2125969097276178943#m",
-   "ts": 1795705506,
-   "id": "2125969097276178943#m"
-  },
-  {
    "handle": "TheRundownAI",
    "name": "The Rundown AI",
    "author": "@TheRundownAI",
@@ -589,15 +572,6 @@
    "url": "https://nitter.kareem.one/BowesChay/status/2125884769246618027#m",
    "ts": 1795685400,
    "id": "2125884769246618027#m"
-  },
-  {
-   "handle": "ZichenWanghere",
-   "name": "Zichen Wang",
-   "author": "@ZichenWanghere",
-   "text": "就这么水灵灵的变成别人家喵了~ Video",
-   "url": "https://nitter.kareem.one/Harper123321/status/2125859732623851694#m",
-   "ts": 1795679431,
-   "id": "2125859732623851694#m"
   },
   {
    "handle": "simonw",
@@ -681,6 +655,15 @@
    "id": "2125634127302991882#m"
   },
   {
+   "handle": "ZichenWanghere",
+   "name": "Zichen Wang",
+   "author": "@ZichenWanghere",
+   "text": "带台湾老公回东北老家 第一集 口音风波 东北人和台湾人 #即梦AI创作者成长计划 #ai创作浪潮计划 Video",
+   "url": "https://nitter.kareem.one/zhi_wang52796/status/2125633507020120542#m",
+   "ts": 1795625495,
+   "id": "2125633507020120542#m"
+  },
+  {
    "handle": "simonw",
    "name": "Simon Willison",
    "author": "@simonw",
@@ -733,6 +716,15 @@
    "url": "https://nitter.kareem.one/TheRundownAI/status/2125552768467288153#m",
    "ts": 1795606245,
    "id": "2125552768467288153#m"
+  },
+  {
+   "handle": "ZichenWanghere",
+   "name": "Zichen Wang",
+   "author": "@ZichenWanghere",
+   "text": "东北喵一家 逛早市儿 豆腐脑你吃咸的还是甜的？ #搞笑视频 Video",
+   "url": "https://nitter.kareem.one/zhi_wang52796/status/2125511741559702006#m",
+   "ts": 1795596463,
+   "id": "2125511741559702006#m"
   },
   {
    "handle": "simonw",
