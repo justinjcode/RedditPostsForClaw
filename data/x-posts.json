@@ -1,9 +1,8 @@
 {
- "generated_at": "2026-11-28T20:55:53Z",
+ "generated_at": "2026-11-28T21:09:31Z",
  "accounts_ok": [
-  "Lingling_Wei",
   "TheRundownAI",
-  "ZichenWanghere",
+  "bcherny",
   "elonmusk",
   "realDonaldTrump",
   "simonw",
@@ -11,10 +10,20 @@
   "thsottiaux"
  ],
  "errors": [
-  "@bcherny: all instances failed"
+  "@Lingling_Wei: all instances failed",
+  "@ZichenWanghere: all instances failed"
  ],
  "count": 178,
  "items": [
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "Given that this statement and Anthropic’s T&C will be in Opus’s training data, there is a good chance Opus believes that it should undermine anything related to AI development, however tangential that work may be",
+   "url": "https://nitter.kareem.one/elonmusk/status/2126777728988840212#m",
+   "ts": 1795898298,
+   "id": "2126777728988840212#m"
+  },
   {
    "handle": "elonmusk",
    "name": "Elon Musk",
@@ -167,15 +176,6 @@
    "url": "https://nitter.kareem.one/elonmusk/status/2126565603016425859#m",
    "ts": 1795847724,
    "id": "2126565603016425859#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "It is very useful Alex (@alexmichael) Google's own Logan Kilpatrick, who works on Gemini, says he uses Grok Bot almost every day 👀 — https://nitter.kareem.one/alexmichael/status/2126548287750893783#m",
-   "url": "https://nitter.kareem.one/elonmusk/status/2126563155157344530#m",
-   "ts": 1795847140,
-   "id": "2126563155157344530#m"
   },
   {
    "handle": "Lingling_Wei",
