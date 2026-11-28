@@ -1,7 +1,8 @@
 {
- "generated_at": "2026-11-28T19:36:50Z",
+ "generated_at": "2026-11-28T19:46:44Z",
  "accounts_ok": [
   "Lingling_Wei",
+  "TheRundownAI",
   "ZichenWanghere",
   "bcherny",
   "elonmusk",
@@ -10,9 +11,7 @@
   "swyx",
   "thsottiaux"
  ],
- "errors": [
-  "@TheRundownAI: all instances failed"
- ],
+ "errors": [],
  "count": 178,
  "items": [
   {
@@ -286,15 +285,6 @@
    "id": "2126467587446042955#m"
   },
   {
-   "handle": "ZichenWanghere",
-   "name": "Zichen Wang",
-   "author": "@ZichenWanghere",
-   "text": "看到它搬砖的时候，生怕砖头掉下来又砸到脚了 Zartash (@Zartashw3) Video — https://nitter.kareem.one/Zartashw3/status/2126055909654962618#m",
-   "url": "https://nitter.kareem.one/ZichenWanghere/status/2126409781296709650#m",
-   "ts": 1795810573,
-   "id": "2126409781296709650#m"
-  },
-  {
    "handle": "elonmusk",
    "name": "Elon Musk",
    "author": "@elonmusk",
@@ -302,15 +292,6 @@
    "url": "https://nitter.kareem.one/firesidealpha/status/2126383852025463152#m",
    "ts": 1795804391,
    "id": "2126383852025463152#m"
-  },
-  {
-   "handle": "ZichenWanghere",
-   "name": "Zichen Wang",
-   "author": "@ZichenWanghere",
-   "text": "“国产AI真的没有瓶颈了！这两只猫咪搞笑真的绝了！笑麻了！” Video",
-   "url": "https://nitter.kareem.one/maxiaohui66/status/2126372356092502429#m",
-   "ts": 1795801650,
-   "id": "2126372356092502429#m"
   },
   {
    "handle": "swyx",
@@ -707,6 +688,24 @@
    "url": "https://nitter.kareem.one/alexbward/status/2125618267528306938#m",
    "ts": 1795621861,
    "id": "2125618267528306938#m"
+  },
+  {
+   "handle": "ZichenWanghere",
+   "name": "Zichen Wang",
+   "author": "@ZichenWanghere",
+   "text": "今天给村咪做铁锅炖大鹅 #AI短剧 #铁锅炖大鹅 Video",
+   "url": "https://nitter.kareem.one/zhi_wang52796/status/2125607720564740485#m",
+   "ts": 1795619347,
+   "id": "2125607720564740485#m"
+  },
+  {
+   "handle": "ZichenWanghere",
+   "name": "Zichen Wang",
+   "author": "@ZichenWanghere",
+   "text": "太真实了 Video",
+   "url": "https://nitter.kareem.one/oncedeity/status/2125605431003459970#m",
+   "ts": 1795618801,
+   "id": "2125605431003459970#m"
   },
   {
    "handle": "Lingling_Wei",
