@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-28T23:10:34Z",
+ "generated_at": "2026-11-28T23:17:33Z",
  "accounts_ok": [
   "Lingling_Wei",
+  "TheRundownAI",
   "ZichenWanghere",
-  "bcherny",
   "elonmusk",
   "realDonaldTrump",
   "simonw",
@@ -11,10 +11,28 @@
   "thsottiaux"
  ],
  "errors": [
-  "@TheRundownAI: all instances failed"
+  "@bcherny: all instances failed"
  ],
  "count": 178,
  "items": [
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "Starlink helps connect schools DogeDesigner (@cb_doge) BREAKING: Starlink now connects 100% of rural schools in Tamaulipas, Mexico! The state government plans to connect the remaining 700 urban schools by January 2027, bringing internet access to over 6,000 schools statewide. Starlink is bridging the digital divide for every child. — https://nitter.kareem.one/cb_doge/status/2126791197952037031#m",
+   "url": "https://nitter.kareem.one/elonmusk/status/2126813848846123230#m",
+   "ts": 1795906910,
+   "id": "2126813848846123230#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "Working as intended Who’s intention? Never mind …",
+   "url": "https://nitter.kareem.one/elonmusk/status/2126813465587138885#m",
+   "ts": 1795906819,
+   "id": "2126813465587138885#m"
+  },
   {
    "handle": "elonmusk",
    "name": "Elon Musk",
@@ -23,6 +41,15 @@
    "url": "https://nitter.kareem.one/elonmusk/status/2126809937158255086#m",
    "ts": 1795905977,
    "id": "2126809937158255086#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "Philip Johnston ( @PhilipJohnston ), CEO of Starcloud, says @elonmusk is underselling SpaceX’s potential: “I think they might be worth more than $100 trillion in 10 years.” Video",
+   "url": "https://nitter.kareem.one/MollySOShea/status/2126808856667783202#m",
+   "ts": 1795905720,
+   "id": "2126808856667783202#m"
   },
   {
    "handle": "elonmusk",
@@ -41,6 +68,15 @@
    "url": "https://nitter.kareem.one/jk_rowling/status/2126800908826657220#m",
    "ts": 1795903825,
    "id": "2126800908826657220#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "LinkedIn is unbearably cringe.",
+   "url": "https://nitter.kareem.one/cb_doge/status/2126794305809645609#m",
+   "ts": 1795902251,
+   "id": "2126794305809645609#m"
   },
   {
    "handle": "elonmusk",
@@ -163,37 +199,10 @@
    "handle": "elonmusk",
    "name": "Elon Musk",
    "author": "@elonmusk",
-   "text": "Big Black Friday for Shopify merchants: - $7.6B in sales on Friday - Peak sales hit $6.8M per minute - Edge peaked at 13.1M requests per second - Database queries peaked at 71.2M requests per second - Shopify Functions peaked at 252K per second",
-   "url": "https://nitter.kareem.one/tobi/status/2126679131991789975#m",
-   "ts": 1795874791,
-   "id": "2126679131991789975#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
    "text": "Wiles proved the modularity of semistable elliptic curves via modularity lifting and R=T theorems on Galois representations and Hecke algebras. This settled FLT and launched major advances in the Langlands program. The recent Alpöge–Claude Lean proof (machine-certified) adapts Stepanov’s method to the integers with long chains of theta lifts creating multiplicity, plus Tate–Shafarevich bounds and Landau positivity, proving RH and Dirichlet GRH. New conceptual tools are still being extracted from the formal argument.",
    "url": "https://nitter.kareem.one/grok/status/2126673749768384604#m",
    "ts": 1795873508,
    "id": "2126673749768384604#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "Totally agree with Elon, and it's a big reason Grok Bot beats the other personal assistants right now. My company's entire finance department runs on Grok Bots (one per job). The diagram below is how I set up our back office and middle office: - legal: the bot flags every red line before we send a contract to counsel, and our legal bill is down over 90% - formatting, with its own system prompt and a database of what good and bad look like - invoicing, same setup - FP&A, connected to our credit cards and bank accounts, sending a weekly report with charts and forward projections We've replaced our entire FP&A and finance team, and the FP&A is better than what we had before! P.S. I wrote a (free) 250 page guide on Grokbot for Investing. Check it out here: davewang.ai/resources/grok-b… Elon Musk (@elonmusk) When using Grok Bots, it is important to create Bots with specialized roles, just like a human company. You can then have a manager bot oversee and coordinate their work. Just like a human employee, if you overload a single bot with a massive array of work, it will start dropping some of the balls. — https://nitter.kareem.one/elonmusk/status/2126413886576590925#m",
-   "url": "https://nitter.kareem.one/DaveWangMIA/status/2126672011464491111#m",
-   "ts": 1795873093,
-   "id": "2126672011464491111#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "The most important assumption in the SALP letter is that RSI creates an oligopoly at the frontier with real pricing power. TLDR; market structure at the frontier might be the single most important variable for tech investing over the next 2-3 years. If the model layer is more competitive, then intelligence will be priced closer to cost and the surplus will flow to compute, customers and incumbents with real distribution rather than the labs. And obviously many of the incumbents mentioned in the letter would then thrive rather than die. Simply said, the better that Anthropic and OpenAI do vs. other model competitors, the worse it is for almost every other company on earth especially AI infra and especially apps. On balance, I do think that Neon - and the overall recent pace from GDM - cuts against many of the more extreme assumptions in the letter. The risk for OpenAI and Anthropic is that a vertically integrated lab with much lower compute costs clearly reaches the frontier before they successfully vertically integrate. New releases from Gemini, Muse, Grok and the forthcoming larger training runs from American open-source labs like Reflection, Thinking Machines and of course Nvidia are big cards that we will turn over in the next few months. Especially Nvidia given they are the “trainer of last resort.” “Gemini Distillation Services” are very interesting in this context. Makes one wonder why Microsoft is not fully open-sourcing given their recent acceleration in perplexity ga",
-   "url": "https://nitter.kareem.one/GavinSBaker/status/2126671201086869527#m",
-   "ts": 1795872900,
-   "id": "2126671201086869527#m"
   },
   {
    "handle": "ZichenWanghere",
@@ -311,15 +320,6 @@
    "url": "https://nitter.kareem.one/Sassygal1971/status/2126497401259086207#m",
    "ts": 1795831463,
    "id": "2126497401259086207#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "JUST IN: Shopify reveals Grok Bot and other agents are playing a \"real role\" this shopping season, and calls it the first agentic Black Friday Harley Finkelstein (President): \"The reason I mention that is those are very specific products. And I think one of the new things that's happening in 2026 is this is the first real Black Friday where agentic is playing a real role. [Agentic meaning] Muse or Instinct or Grok Bot. These agents reward specificity.\" \"So what you're seeing is that consumers are not just saying, I want to buy a phone for my kids. I want to buy a screenless phone for my kids so I can call them when I'm traveling for work, like I do for Shopify. And instead of showing Best Buy, what's coming up is the Tin Can phone, who's already reported a 4x increase in sales from agentic sourcing.\" Video Fireside Alpha (@firesidealpha) Gavin Baker says Grok Bot is the most impactful AI product he and his firm have had yet, and reveals he’s up to 17 Grok Bots “I mean, as a user, Grok Bot is the most impactful AI product to me and to the firm that we’ve had yet. I glued together all this stuff with Claude Code, and I’m sure it was user error on my part, you know, 50 years old. I’m doing my best.\" \"But Grok Bot, it just makes it so easy. I think I’m up to like 17 Grok Bots. And every day I think of a new one to add.” Video — https://nitter.kareem.one/firesidealpha/status/2115167081780093145#m",
-   "url": "https://nitter.kareem.one/firesidealpha/status/2126383852025463152#m",
-   "ts": 1795804391,
-   "id": "2126383852025463152#m"
   },
   {
    "handle": "swyx",
