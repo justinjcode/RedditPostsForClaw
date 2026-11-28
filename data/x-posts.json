@@ -1,20 +1,38 @@
 {
- "generated_at": "2026-11-28T23:27:38Z",
+ "generated_at": "2026-11-28T23:37:12Z",
  "accounts_ok": [
   "Lingling_Wei",
   "TheRundownAI",
   "ZichenWanghere",
+  "bcherny",
   "elonmusk",
   "realDonaldTrump",
-  "simonw",
   "swyx",
   "thsottiaux"
  ],
  "errors": [
-  "@bcherny: all instances failed"
+  "@simonw: all instances failed"
  ],
  "count": 178,
  "items": [
+  {
+   "handle": "swyx",
+   "name": "swyx",
+   "author": "@swyx",
+   "text": "feed back here nitter.kareem.one/melvinjohnsonp/status/… and his talk here inv.kareem.one/fTHByDwTxGM?is=wnY6… love what detail they were able to share! Melvin Johnson (@melvinjohnsonp) Loved seeing all the positive feedback on Gemini 4 Neon this week. For builders and business owners who tried Neon but are still sticking with Opus: what's the #1 thing missing that's keeping you from switching? Don't hold back. — https://nitter.kareem.one/melvinjohnsonp/status/2126809596438397006#m",
+   "url": "https://nitter.kareem.one/swyx/status/2126821295296036897#m",
+   "ts": 1795908685,
+   "id": "2126821295296036897#m"
+  },
+  {
+   "handle": "swyx",
+   "name": "swyx",
+   "author": "@swyx",
+   "text": "Joe Weisenthal (@TheStalwart) I thought crypto would have some role to play in agentic commerce. But as you can see here, there's virtually nothing happening. So far on Black Friday, there's less than $200K having been spent between the two main protocols. — https://nitter.kareem.one/TheStalwart/status/2126410773920419923#m",
+   "url": "https://nitter.kareem.one/swyx/status/2126820060513919400#m",
+   "ts": 1795908391,
+   "id": "2126820060513919400#m"
+  },
   {
    "handle": "elonmusk",
    "name": "Elon Musk",
@@ -493,15 +511,6 @@
    "id": "2126041706655056010#m"
   },
   {
-   "handle": "swyx",
-   "name": "swyx",
-   "author": "@swyx",
-   "text": "my AI Engineer Code Summit talk - brownfield factories: faster. cheaper. safer, freeing attention for your demand factory! thanks to @swyx and @aiDotEngineer who put on a great show as always AI.Engineer (@aiDotEngineer) Automate the software people already rely on. @BuiltByJustin of @diffusionio on brownfield factories: preserve the behavior customers depend on, then make it faster, cheaper and safer. Full Code Summit talk: inv.kareem.one/1S4hx3wgvBE — https://nitter.kareem.one/aiDotEngineer/status/2125952716434538581#m",
-   "url": "https://nitter.kareem.one/BuiltByJustin/status/2126000102737392055#m",
-   "ts": 1795712898,
-   "id": "2126000102737392055#m"
-  },
-  {
    "handle": "simonw",
    "name": "Simon Willison",
    "author": "@simonw",
@@ -518,15 +527,6 @@
    "url": "https://nitter.kareem.one/simonw/status/2125998873252605954#m",
    "ts": 1795712605,
    "id": "2125998873252605954#m"
-  },
-  {
-   "handle": "swyx",
-   "name": "swyx",
-   "author": "@swyx",
-   "text": "see also inv.kareem.one/watch?v=Qe9d9dWy… Link The Revolution vs The Renaissance — Thariq Shihipar, OpenAI At AI Engineer CODE, Thariq Shihipar revisits what he got wrong abo... youtube.com",
-   "url": "https://nitter.kareem.one/swyx/status/2125997076618301786#m",
-   "ts": 1795712176,
-   "id": "2125997076618301786#m"
   },
   {
    "handle": "ZichenWanghere",
