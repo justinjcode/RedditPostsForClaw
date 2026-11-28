@@ -1,19 +1,29 @@
 {
- "generated_at": "2026-11-28T20:35:24Z",
+ "generated_at": "2026-11-28T20:49:17Z",
  "accounts_ok": [
   "Lingling_Wei",
   "TheRundownAI",
   "ZichenWanghere",
-  "bcherny",
   "elonmusk",
   "realDonaldTrump",
   "simonw",
-  "swyx",
   "thsottiaux"
  ],
- "errors": [],
+ "errors": [
+  "@swyx: all instances failed",
+  "@bcherny: all instances failed"
+ ],
  "count": 178,
  "items": [
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "USAID was a regime change operation for global homogenization. Whatever parts of it that vaguely seemed like they might actually help people are still being funded via the State Department. Eric Schmitt (@Eric_Schmitt) The reason the USAID scandal is so devastating for Democrats — and why they want it to go away — is it gets at two narratives at the same time. 1. They care about “affordability.” They don’t. They wasted hundreds of billions on foreign aid that could have helped Americans and they want more. 2. They care about “corruption.” They don’t. This is real corruption. USAID and other foreign aid scams are the biggest money laundering operations in US history. Stay focused. There is lots more to uncover. Video — https://nitter.kareem.one/Eric_Schmitt/status/2126760043047760081#m",
+   "url": "https://nitter.kareem.one/elonmusk/status/2126775898376675646#m",
+   "ts": 1795897862,
+   "id": "2126775898376675646#m"
+  },
   {
    "handle": "swyx",
    "name": "swyx",
@@ -562,15 +572,6 @@
    "url": "https://nitter.kareem.one/TheRundownAI/status/2125915146904039715#m",
    "ts": 1795692643,
    "id": "2125915146904039715#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "New USAID files reveal a Soros-backed group, GDI, was teaching the Biden administration to label stories \"disinformation\" even if they were factually correct. True stories could be flagged as false because they were \"adversarial narratives.\" Then they blacklisted conservative outlets, cutting $200 million in ad revenue. What is this if not the censorship-industrial complex? Chay Bowes (@BowesChay) A massive anti Russian media influence network, funded by USAID is revealed. Evidence, of direct funding of \"Opposition\" media platforms inside Russia, in Europe and the USA. When will the EU be sanctioning the journalists involved? — https://nitter.kareem.one/BowesChay/status/2125650805357158545#m",
-   "url": "https://nitter.kareem.one/BowesChay/status/2125884769246618027#m",
-   "ts": 1795685400,
-   "id": "2125884769246618027#m"
   },
   {
    "handle": "simonw",
