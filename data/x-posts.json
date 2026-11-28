@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T19:17:59Z",
+ "generated_at": "2026-11-28T19:27:06Z",
  "accounts_ok": [
   "Lingling_Wei",
   "TheRundownAI",
@@ -14,6 +14,15 @@
  "errors": [],
  "count": 178,
  "items": [
+  {
+   "handle": "swyx",
+   "name": "swyx",
+   "author": "@swyx",
+   "text": "gmailmcp dax (@thdxr) we are in a stupid phase where companies are trying too hard to keep you safe when using agents for example the official gmail mcp does not expose a tool to send email, only create drafts it is not their job to figure this out for me — https://nitter.kareem.one/thdxr/status/2126728872771072094#m",
+   "url": "https://nitter.kareem.one/swyx/status/2126759034552533027#m",
+   "ts": 1795893841,
+   "id": "2126759034552533027#m"
+  },
   {
    "handle": "elonmusk",
    "name": "Elon Musk",
@@ -535,15 +544,6 @@
    "url": "https://nitter.kareem.one/wananlaaa/status/2125995879970877518#m",
    "ts": 1795711891,
    "id": "2125995879970877518#m"
-  },
-  {
-   "handle": "swyx",
-   "name": "swyx",
-   "author": "@swyx",
-   "text": "smol forge now runs macos/ios CI thanks to @namespacelabs @20thr and boots linux ci in <1s thanks to cloudflare container snapshots by @southpolesteve swyx (@swyx) current end state of forge — https://nitter.kareem.one/swyx/status/2085835071156883685#m",
-   "url": "https://nitter.kareem.one/swyx/status/2125995865525629084#m",
-   "ts": 1795711888,
-   "id": "2125995865525629084#m"
   },
   {
    "handle": "TheRundownAI",
