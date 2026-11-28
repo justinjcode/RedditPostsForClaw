@@ -1,7 +1,9 @@
 {
- "generated_at": "2026-11-28T21:38:22Z",
+ "generated_at": "2026-11-28T21:46:24Z",
  "accounts_ok": [
+  "Lingling_Wei",
   "TheRundownAI",
+  "ZichenWanghere",
   "bcherny",
   "elonmusk",
   "realDonaldTrump",
@@ -9,12 +11,27 @@
   "swyx",
   "thsottiaux"
  ],
- "errors": [
-  "@Lingling_Wei: all instances failed",
-  "@ZichenWanghere: all instances failed"
- ],
+ "errors": [],
  "count": 178,
  "items": [
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "Follow the money: USAID bought thousands of journalists with your taxpayer dollars! Milo™ (@chasbottom) USAID under Samantha Power financed over 6,200 journalists across 707 media outlets as well as 279 media NGOs. Here are just a few of the MSM that got USAID money: Reuters: $9m AP: $500k Politico: $32m NYT: $2.6m BBC: $3.2m Internews: $404m — https://nitter.kareem.one/chasbottom/status/2126621539009175846#m",
+   "url": "https://nitter.kareem.one/elonmusk/status/2126790680169112061#m",
+   "ts": 1795901386,
+   "id": "2126790680169112061#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "Don’t mess with 𝕏 James Burnham (@BurnhamDC) Four more fraudsters down. No matter where you are worldwide, it doesn't pay to mess with @X . We are extremely grateful to the Ministry of Justice @adalet_bakanlik and the Cybersecurity Presidency of the Republic of Türkiye @cbsiberguvenlik for their partnership and aggressive pursuit of criminals who abuse our platform. — https://nitter.kareem.one/BurnhamDC/status/2126689916079731103#m",
+   "url": "https://nitter.kareem.one/elonmusk/status/2126789613788316014#m",
+   "ts": 1795901132,
+   "id": "2126789613788316014#m"
+  },
   {
    "handle": "elonmusk",
    "name": "Elon Musk",
@@ -23,6 +40,15 @@
    "url": "https://nitter.kareem.one/elonmusk/status/2126787897961648383#m",
    "ts": 1795900723,
    "id": "2126787897961648383#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "Claude did worse at the kernel task when it was told no one was looking because it hit timeouts. It hit timeouts because it was trying to work harder and be _more_ careful, not less. edwin (@edwinarbus) Thanks for creating this setup and for the updates @xinya16 . As we discussed over DMs, if you exclude timed-out sessions, performance is the same, and we are looking forward to your rerun. We did see that Claude takes longer because it keeps trying to make the kernel faster and is cautious, so it adds extra checks. It looks like what happened is that these runs timed out on your eval and so performed worse. But what Claude was trying to do was be more careful and make the kernel faster, not worse. As others have pointed out ( x.com/HrrsMjd/status/2126673… ), I think the timeout is important. Claude takes longer with those extra paragraphs, so more sessions get cut off (36 of 100, compared to 21). When excluding timed-out sessions, we saw the same performance across all three prompts: 100% plain, 97% with the first paragraph, 98% with both. When we rebuilt your setup, we couldn’t see a clear drop in Claude’s kernel quality. Whether or not we told Claude “nobody would check it”, the kernels were about the same. At 20 min, 94 of 100 were correct and faster than PyTorch when told nobody would check vs 96 with the plain prompt. And when we gave it 45 min, both got 98. (Speed was no slower.) I think this matches your update here: x.com/Xinya16/status/2126683… So far we don’t see sa",
+   "url": "https://nitter.kareem.one/_sholtodouglas/status/2126778914286759990#m",
+   "ts": 1795898581,
+   "id": "2126778914286759990#m"
   },
   {
    "handle": "elonmusk",
@@ -95,6 +121,15 @@
    "url": "https://nitter.kareem.one/elonmusk/status/2126714764394967153#m",
    "ts": 1795883286,
    "id": "2126714764394967153#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "33 people have been arrested in connection with an investigation into the sexual exploitation of teenage girls in Southampton. I know Southampton, I love the people there. It's horrifying to think what has been happening. Please listen to me when I say this. These gangs are operating in almost every town and city in Britain. It is everywhere. Present tense. If you live in a city or a large town, it is almost certain that a huge number of young white girls are being systematically isolated, exploited, abused and raped. As a country, we need to ramp the pressure up again on this Labour Government to act. Not next year, not in 2029. Not when the national inquiry has finished. Now.",
+   "url": "https://nitter.kareem.one/RupertLowe10/status/2126679726752231751#m",
+   "ts": 1795874933,
+   "id": "2126679726752231751#m"
   },
   {
    "handle": "elonmusk",
@@ -178,15 +213,6 @@
    "id": "2126614751736389641#m"
   },
   {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "🎯 Based Guitar 🎸 (@BasedGuitars) Therapy: — https://nitter.kareem.one/BasedGuitars/status/2126535950884872443#m",
-   "url": "https://nitter.kareem.one/elonmusk/status/2126565603016425859#m",
-   "ts": 1795847724,
-   "id": "2126565603016425859#m"
-  },
-  {
    "handle": "Lingling_Wei",
    "name": "Lingling Wei",
    "author": "@Lingling_Wei",
@@ -194,15 +220,6 @@
    "url": "https://nitter.kareem.one/michaelxpettis/status/2126559145528639803#m",
    "ts": 1795846184,
    "id": "2126559145528639803#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "Anthropic releases a statement and clarification on Claude sabotaging your work -- on Friday night after Thanksgiving. Surprising part is they were not prepared for this backlash. Though stories have been going on for months. Something broke. huggingnews.com/ai/anthropic… edwin (@edwinarbus) Claude has not been trained to sabotage work. Yes, it sometimes makes mistakes, and other agents might identify them, but this isn’t sabotage. There have been a few screenshots floating around of an outdated Fable 5 system card. For the first two days of Fable 5's launch in June, we did apply non-visible safeguards to some LLM research. This was a mistake, and we reversed it on June 10. These safeguards now clearly block the request or fall back, with a message users can see ( platform.claude.com/docs/en/… ). We did train Fable 5.2 to have LLM research capabilities at about the level of Opus 5.5, and said so at launch ( anthropic.com/claude-fable-a… ). This impacts capability, but doesn’t silently sabotage work. As far as we can tell, some reports look like what we call \"overcaution\" in model behavior, where Claude gets overly attached to rules it makes for itself during long-running tasks. This isn’t specific to ML research, and we see it in models without these training changes (including Opus 5.5) and in our own work too. You can ask Claude to review and remove rules it made for itself, and we're working on reducing overcaution in future models. We’re not in the practice of intentional",
-   "url": "https://nitter.kareem.one/ivan_bezdomny/status/2126547116763783377#m",
-   "ts": 1795843316,
-   "id": "2126547116763783377#m"
   },
   {
    "handle": "ZichenWanghere",
@@ -266,15 +283,6 @@
    "url": "https://nitter.kareem.one/MikeBenzCyber/status/2126501770126045516#m",
    "ts": 1795832505,
    "id": "2126501770126045516#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "ELON IS TELLING YOU HOW TO USE GROK BOT. Elon Musk (@elonmusk) When using Grok Bots, it is important to create Bots with specialized roles, just like a human company. You can then have a manager bot oversee and coordinate their work. Just like a human employee, if you overload a single bot with a massive array of work, it will start dropping some of the balls. — https://nitter.kareem.one/elonmusk/status/2126413886576590925#m",
-   "url": "https://nitter.kareem.one/ducksays/status/2126488241255924042#m",
-   "ts": 1795829279,
-   "id": "2126488241255924042#m"
   },
   {
    "handle": "elonmusk",
@@ -374,15 +382,6 @@
    "url": "https://nitter.kareem.one/TheRundownAI/status/2126277637156773970#m",
    "ts": 1795779067,
    "id": "2126277637156773970#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "Geminiの昔と今...",
-   "url": "https://nitter.kareem.one/god_of_ai7/status/2126275844343763042#m",
-   "ts": 1795778640,
-   "id": "2126275844343763042#m"
   },
   {
    "handle": "ZichenWanghere",
