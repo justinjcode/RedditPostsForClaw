@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T11:30:12Z",
+ "generated_at": "2026-11-28T11:35:25Z",
  "accounts_ok": [
   "Lingling_Wei",
   "TheRundownAI",
@@ -8,13 +8,21 @@
   "elonmusk",
   "realDonaldTrump",
   "simonw",
+  "swyx",
   "thsottiaux"
  ],
- "errors": [
-  "@swyx: all instances failed"
- ],
+ "errors": [],
  "count": 179,
  "items": [
+  {
+   "handle": "swyx",
+   "name": "swyx",
+   "author": "@swyx",
+   "text": "theres a lot of disingenuous/wishful thinking on “open catching up to closed” and more recently have heard that a few top open models are benchmaxxed (rank much lower on any private eval) this pretrain pplx estimate probably better reflects reality at least from a pretrain perspective. the good news - open models eventually get there! only 1.5 year behind! the bad news - beet model is opus 4.1/gemini 2.5 tier. posttraining is NOT to be ignored and in fact @jietang has been basically entirely investing in scaling posttraining for glm. but generally intelligent “big model smell” is probably best tracked by pplx anpaure (@anpaure) I found a way to estimate log-perplexity/BPB for all frontier models! Introducing the Anpaure Pretrain Index. Results are shocking: Gemini 3.1 Pro was a Fable 5-level pretrain, Chinese pretrains lag behind US by around 8-12 months, and it now makes sense why Opus 5 was a flop! — https://nitter.kareem.one/anpaure/status/2126423367683363071#m",
+   "url": "https://nitter.kareem.one/swyx/status/2126639634725646659#m",
+   "ts": 1795865374,
+   "id": "2126639634725646659#m"
+  },
   {
    "handle": "elonmusk",
    "name": "Elon Musk",
@@ -653,15 +661,6 @@
    "url": "https://nitter.kareem.one/Lingling_Wei/status/2125658863730925673#m",
    "ts": 1795631540,
    "id": "2125658863730925673#m"
-  },
-  {
-   "handle": "swyx",
-   "name": "swyx",
-   "author": "@swyx",
-   "text": "\"A swarm of agents can produce more work in a single day than a person can review in our lifetime.\" The No AI Slop Manifesto by @dexhorthy , @swyx , @TejasKumar_ and others, born at @aiDotEngineer 's Code Summit, pushes back. Summarized by @philippacsany : realpython.com/no-ai-slop-ma… Link The No AI Slop Manifesto: A Pledge to Own What Agents Ship – Real Python The No AI Slop Manifesto explained: what the slop manifesto says, why it appeared now, and what its beliefs mean for Python developers using AI. realpython.com",
-   "url": "https://nitter.kareem.one/realpython/status/2125649422423843011#m",
-   "ts": 1795629289,
-   "id": "2125649422423843011#m"
   },
   {
    "handle": "simonw",
