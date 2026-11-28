@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T23:17:33Z",
+ "generated_at": "2026-11-28T23:27:38Z",
  "accounts_ok": [
   "Lingling_Wei",
   "TheRundownAI",
@@ -325,6 +325,15 @@
    "handle": "swyx",
    "name": "swyx",
    "author": "@swyx",
+   "text": "ah my aie talk is out! 🧡🧡 AI.Engineer (@aiDotEngineer) Your LLM might be overkill. @michellechen of @Cloudflare on the path from serving giant models to training small decision models, with a CI triage demo that uses fewer calls and tokens. Full Code Summit talk: inv.kareem.one/cYcYfM9Mvwo — https://nitter.kareem.one/aiDotEngineer/status/2126315113565097985#m",
+   "url": "https://nitter.kareem.one/michellechen/status/2126405537600581692#m",
+   "ts": 1795809561,
+   "id": "2126405537600581692#m"
+  },
+  {
+   "handle": "swyx",
+   "name": "swyx",
+   "author": "@swyx",
    "text": "google has a new tibo, spawning just as neon is the hottest frontier model in the world. banked resets and all this is a completely revitalized GDM unlike which we have not seen since basically Gemini 2.5 in my memory. writeup coming @latentspacepod but basically the # of frontier and near-frontier labs has ~doubled every year since 2023 and that’s by far the biggest existence disproof that the bitter lesson is the sole determinant of ai industrial economics. @saranormous calls it model neurodiversity and basically its the single most impt macro factor driving the life/death of agent labs and ai engineering. Eliza Huang (@eliza_huang) wow, didn’t expect a hello world to hit 50k+ views and take me past 1k followers 🥹 to give thanks: i’m cooking up banked reset & fixing papercuts 🧚🏻‍♀️ how can @antigravity be improved? — https://nitter.kareem.one/eliza_huang/status/2125509510630678798#m",
    "url": "https://nitter.kareem.one/swyx/status/2126352854394790172#m",
    "ts": 1795797000,
@@ -518,15 +527,6 @@
    "url": "https://nitter.kareem.one/swyx/status/2125997076618301786#m",
    "ts": 1795712176,
    "id": "2125997076618301786#m"
-  },
-  {
-   "handle": "swyx",
-   "name": "swyx",
-   "author": "@swyx",
-   "text": "not everything going great tho. cloudflare containers way too unreliable to be a base for a ci cd system",
-   "url": "https://nitter.kareem.one/swyx/status/2125996759570895157#m",
-   "ts": 1795712101,
-   "id": "2125996759570895157#m"
   },
   {
    "handle": "ZichenWanghere",
