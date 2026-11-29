@@ -1,17 +1,18 @@
 {
- "generated_at": "2026-11-29T07:08:33Z",
+ "generated_at": "2026-11-29T07:21:03Z",
  "accounts_ok": [
   "Lingling_Wei",
   "TheRundownAI",
   "ZichenWanghere",
-  "bcherny",
   "elonmusk",
   "realDonaldTrump",
   "simonw",
   "swyx",
   "thsottiaux"
  ],
- "errors": [],
+ "errors": [
+  "@bcherny: all instances failed"
+ ],
  "count": 178,
  "items": [
   {
@@ -103,6 +104,15 @@
    "url": "https://nitter.kareem.one/swyx/status/2126892227586863557#m",
    "ts": 1795925597,
    "id": "2126892227586863557#m"
+  },
+  {
+   "handle": "ZichenWanghere",
+   "name": "Zichen Wang",
+   "author": "@ZichenWanghere",
+   "text": "Fascinating @WSJ story on declining open rates in newsletters says that both Substack and Beehiiv have explored a sale over the past year wsj.com/business/media/the-n… Link The Newsletter Bonanza Is Slowing Down Substack is losing executives and top talent, while upstart Beehiiv missed its third-quarter revenue target. wsj.com",
+   "url": "https://nitter.kareem.one/CaseyNewton/status/2126858566946738483#m",
+   "ts": 1795917572,
+   "id": "2126858566946738483#m"
   },
   {
    "handle": "simonw",
@@ -499,15 +509,6 @@
    "url": "https://nitter.kareem.one/zainhas/status/2126134487197340083#m",
    "ts": 1795744938,
    "id": "2126134487197340083#m"
-  },
-  {
-   "handle": "ZichenWanghere",
-   "name": "Zichen Wang",
-   "author": "@ZichenWanghere",
-   "text": "东北女婿要退货 #猫咪 #搞笑视频 Video",
-   "url": "https://nitter.kareem.one/zhi_wang52796/status/2126123204326592902#m",
-   "ts": 1795742248,
-   "id": "2126123204326592902#m"
   },
   {
    "handle": "swyx",
