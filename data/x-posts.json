@@ -1,7 +1,8 @@
 {
- "generated_at": "2026-11-29T08:43:25Z",
+ "generated_at": "2026-11-29T08:47:34Z",
  "accounts_ok": [
   "Lingling_Wei",
+  "TheRundownAI",
   "ZichenWanghere",
   "bcherny",
   "elonmusk",
@@ -10,11 +11,18 @@
   "swyx",
   "thsottiaux"
  ],
- "errors": [
-  "@TheRundownAI: all instances failed"
- ],
+ "errors": [],
  "count": 178,
  "items": [
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "Tesla Model Y is the best-selling car on Earth X Freeze (@XFreeze) Tesla Model Y is now the #2 best-selling car in Europe in 2026, competing against every gasoline, diesel, hybrid and fully electric vehicle 🇪🇺 Europe's best-selling cars from January through October 2026: • #1 Dacia Sandero - 181,080 • #2 Tesla Model Y - 175,862 • #3 Volkswagen Golf - 168,263 Model Y registrations are up 51.6% year over year Now look at the difference in starting prices in Germany: • Dacia Sandero - €13,790 • Tesla Model Y - €39,990 Despite costing nearly THREE TIMES as much as the Dacia Sandero, Tesla Model Y is competing for the title of Europe's best-selling car Model Y has already overtaken the Volkswagen Golf and is just 5,218 vehicles away from reclaiming the #1 spot, with two months of registration data still to come — https://nitter.kareem.one/XFreeze/status/2126716858045018223#m",
+   "url": "https://nitter.kareem.one/elonmusk/status/2126959524456079404#m",
+   "ts": 1795941642,
+   "id": "2126959524456079404#m"
+  },
   {
    "handle": "elonmusk",
    "name": "Elon Musk",
@@ -100,10 +108,10 @@
    "handle": "elonmusk",
    "name": "Elon Musk",
    "author": "@elonmusk",
-   "text": "Money-laundering The Rabbit Hole (@TheRabbitHole) Top countries that received money from USAID — https://nitter.kareem.one/TheRabbitHole/status/2126908086220943721#m",
-   "url": "https://nitter.kareem.one/elonmusk/status/2126924681093554195#m",
-   "ts": 1795933334,
-   "id": "2126924681093554195#m"
+   "text": "There are several cohorts in which around 1% of people do the majority of all the crimes. In Atlanta, 0.2% of the city does 40% of the crime. In New York City, 0.0064% do 44% of the shoplifting! Crémieux (@cremieuxrecueil) My latest article documents that crime is done by VERY FEW people and it explains the consequences of that. Link: cremieux.xyz/p/there-arent-m… — https://nitter.kareem.one/cremieuxrecueil/status/2126924415149789544#m",
+   "url": "https://nitter.kareem.one/cremieuxrecueil/status/2126925103795769563#m",
+   "ts": 1795933435,
+   "id": "2126925103795769563#m"
   },
   {
    "handle": "swyx",
@@ -131,6 +139,15 @@
    "url": "https://nitter.kareem.one/xenocosmography/status/2126898606334750988#m",
    "ts": 1795927118,
    "id": "2126898606334750988#m"
+  },
+  {
+   "handle": "ZichenWanghere",
+   "name": "Zichen Wang",
+   "author": "@ZichenWanghere",
+   "text": "A slow burning story with immense consequence: China's decades-long drive to build a sophisticated national market for trading electricity. Few policies have the same potential to impact climate change and cement China's clean-tech dominance via @FT ft.com/content/7b8a9115-6d0a…",
+   "url": "https://nitter.kareem.one/edwardwhitenz/status/2126896422410911945#m",
+   "ts": 1795926597,
+   "id": "2126896422410911945#m"
   },
   {
    "handle": "swyx",
@@ -176,15 +193,6 @@
    "url": "https://nitter.kareem.one/zerohedge/status/2126848729541996940#m",
    "ts": 1795915226,
    "id": "2126848729541996940#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "A former Pentagon chief digital and artificial intelligence policy analyst told Fox Business viewers this week that a million satellites is a 300 year proposition and about 550 launches per day, and the clip shows exactly how he got there. He took the roughly nine Starlink satellites a day that Falcon 9 delivers and divided a million by that number, which only describes a constellation built with Falcon 9, and the constellation the Federal Communications Commission just approved is designed to launch on Starship. The numbers he used for Falcon 9 are also off. Each Falcon 9 carries 27 Starlink satellites, so even 550 satellites a day comes to about 20 launches, and Starship is designed to carry more than 100 metric tonnes to orbit fully reusable. SpaceX expects up to 60 Starlink V3 satellites per Starship launch and has already deployed 26 on each of its last two flights. SpaceX told the Federal Communications Commission in its September 16 filing that each Starmind satellite will weigh up to 4,000 kilograms, which puts about 25 on a single Starship and means roughly 40,000 launches to deploy the full million over the 14 years the license allows, or about 8 per day on average, against his 550. 1/2 Video",
-   "url": "https://nitter.kareem.one/TeslaLarry/status/2126830844492882074#m",
-   "ts": 1795910962,
-   "id": "2126830844492882074#m"
   },
   {
    "handle": "swyx",
@@ -491,15 +499,6 @@
    "url": "https://nitter.kareem.one/swyx/status/2126201671026180469#m",
    "ts": 1795760955,
    "id": "2126201671026180469#m"
-  },
-  {
-   "handle": "ZichenWanghere",
-   "name": "Zichen Wang",
-   "author": "@ZichenWanghere",
-   "text": "接单咯 Video",
-   "url": "https://nitter.kareem.one/Liuting3r/status/2126154041713701016#m",
-   "ts": 1795749600,
-   "id": "2126154041713701016#m"
   },
   {
    "handle": "swyx",
