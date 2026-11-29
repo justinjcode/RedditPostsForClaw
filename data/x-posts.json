@@ -1,7 +1,9 @@
 {
- "generated_at": "2026-11-29T03:25:56Z",
+ "generated_at": "2026-11-29T03:34:03Z",
  "accounts_ok": [
   "Lingling_Wei",
+  "TheRundownAI",
+  "ZichenWanghere",
   "bcherny",
   "elonmusk",
   "realDonaldTrump",
@@ -9,10 +11,7 @@
   "swyx",
   "thsottiaux"
  ],
- "errors": [
-  "@ZichenWanghere: all instances failed",
-  "@TheRundownAI: all instances failed"
- ],
+ "errors": [],
  "count": 178,
  "items": [
   {
@@ -172,7 +171,7 @@
    "handle": "swyx",
    "name": "swyx",
    "author": "@swyx",
-   "text": "gmailmcp dax (@thdxr) we are in a stupid phase where companies are trying too hard to keep you safe when using agents for example the official gmail mcp does not expose a tool to send email, only create drafts it is not their job to figure this out for me — https://nitter.kareem.one/thdxr/status/2126728872771072094#m",
+   "text": "gmailmcp dax (@thdxr) we are in a stupid phase where companies are trying too hard to keep you safe when using agents for example the official gmail mcp does not expose a tool to send email, only create drafts it is not their job to figure this out for me Community note: Gmail MCP does support sending messages: developers.google.com/workspace/gmai — https://nitter.kareem.one/thdxr/status/2126728872771072094#m",
    "url": "https://nitter.kareem.one/swyx/status/2126759034552533027#m",
    "ts": 1795893841,
    "id": "2126759034552533027#m"
@@ -212,6 +211,15 @@
    "url": "https://nitter.kareem.one/swyx/status/2126727822316376312#m",
    "ts": 1795886400,
    "id": "2126727822316376312#m"
+  },
+  {
+   "handle": "ZichenWanghere",
+   "name": "Zichen Wang",
+   "author": "@ZichenWanghere",
+   "text": "\"老子不養貓\"，他嘴硬了大半年」 獨居老人和貓咪 Video",
+   "url": "https://nitter.kareem.one/wangjianghuiCN/status/2126708150208237685#m",
+   "ts": 1795881709,
+   "id": "2126708150208237685#m"
   },
   {
    "handle": "elonmusk",
@@ -446,15 +454,6 @@
    "url": "https://nitter.kareem.one/swyx/status/2126201671026180469#m",
    "ts": 1795760955,
    "id": "2126201671026180469#m"
-  },
-  {
-   "handle": "ZichenWanghere",
-   "name": "Zichen Wang",
-   "author": "@ZichenWanghere",
-   "text": "命途齐天，一只重伤小猫的翻盘！ Video",
-   "url": "https://nitter.kareem.one/maxiaohui66/status/2126164682914365832#m",
-   "ts": 1795752137,
-   "id": "2126164682914365832#m"
   },
   {
    "handle": "ZichenWanghere",
