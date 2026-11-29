@@ -1,7 +1,8 @@
 {
- "generated_at": "2026-11-29T03:46:31Z",
+ "generated_at": "2026-11-29T03:57:43Z",
  "accounts_ok": [
   "Lingling_Wei",
+  "TheRundownAI",
   "ZichenWanghere",
   "bcherny",
   "elonmusk",
@@ -10,9 +11,7 @@
   "swyx",
   "thsottiaux"
  ],
- "errors": [
-  "@TheRundownAI: all instances failed"
- ],
+ "errors": [],
  "count": 178,
  "items": [
   {
@@ -367,6 +366,15 @@
    "id": "2126405537600581692#m"
   },
   {
+   "handle": "ZichenWanghere",
+   "name": "Zichen Wang",
+   "author": "@ZichenWanghere",
+   "text": "什么？！俺老孙回花果山还得买票？！ 《大圣！》_EP01：大圣游历归来，发现花果山竟然变成了国家5A级旅游景区。 #即梦AI创作者成长计划 #搞笑视频 Video",
+   "url": "https://nitter.kareem.one/zhi_wang52796/status/2126396666332770755#m",
+   "ts": 1795807446,
+   "id": "2126396666332770755#m"
+  },
+  {
    "handle": "swyx",
    "name": "swyx",
    "author": "@swyx",
@@ -401,15 +409,6 @@
    "url": "https://nitter.kareem.one/aiDotEngineer/status/2126315113565097985#m",
    "ts": 1795788002,
    "id": "2126315113565097985#m"
-  },
-  {
-   "handle": "ZichenWanghere",
-   "name": "Zichen Wang",
-   "author": "@ZichenWanghere",
-   "text": "People don’t talk about this much. But since it’s Black Friday I figure it’s a good time. Buying stuff is an underrated life hack for improving mental health. Go on eBay. Find some random gadget, poster, tchotchke, whatever. Just get it. Will lift your mood when it arrives.",
-   "url": "https://nitter.kareem.one/TheStalwart/status/2126304356035145893#m",
-   "ts": 1795785437,
-   "id": "2126304356035145893#m"
   },
   {
    "handle": "TheRundownAI",
