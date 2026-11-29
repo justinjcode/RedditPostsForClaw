@@ -1,7 +1,6 @@
 {
- "generated_at": "2026-11-29T20:45:34Z",
+ "generated_at": "2026-11-29T20:56:59Z",
  "accounts_ok": [
-  "TheRundownAI",
   "ZichenWanghere",
   "bcherny",
   "elonmusk",
@@ -11,10 +10,20 @@
   "thsottiaux"
  ],
  "errors": [
-  "@Lingling_Wei: all instances failed"
+  "@Lingling_Wei: all instances failed",
+  "@TheRundownAI: all instances failed"
  ],
  "count": 178,
  "items": [
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "Made with Grok Imagine Alesia (@sappyalien) I wrote a song about letting AI think for us. Then I let AI make the video. OUTSOURCED THE DOUBT. Music in Suno, directed by Claude, shot with @grok Imagine, lip-sync by HeyGen. Claudia by @anabology Video — https://nitter.kareem.one/sappyalien/status/2125541386997092378#m",
+   "url": "https://nitter.kareem.one/elonmusk/status/2127141042663076324#m",
+   "ts": 1795984919,
+   "id": "2127141042663076324#m"
+  },
   {
    "handle": "elonmusk",
    "name": "Elon Musk",
@@ -131,15 +140,6 @@
    "url": "https://nitter.kareem.one/elonmusk/status/2127100782973702443#m",
    "ts": 1795975320,
    "id": "2127100782973702443#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "Very measurable The Rabbit Hole (@TheRabbitHole) The Woke Mind Virus in the New York Times & Washington Post — https://nitter.kareem.one/TheRabbitHole/status/2127095667621593428#m",
-   "url": "https://nitter.kareem.one/elonmusk/status/2127099655733563424#m",
-   "ts": 1795975052,
-   "id": "2127099655733563424#m"
   },
   {
    "handle": "elonmusk",
