@@ -1,18 +1,17 @@
 {
- "generated_at": "2026-11-29T17:11:06Z",
+ "generated_at": "2026-11-29T17:15:39Z",
  "accounts_ok": [
   "Lingling_Wei",
   "TheRundownAI",
+  "ZichenWanghere",
+  "bcherny",
   "elonmusk",
   "realDonaldTrump",
   "simonw",
   "swyx",
   "thsottiaux"
  ],
- "errors": [
-  "@bcherny: all instances failed",
-  "@ZichenWanghere: all instances failed"
- ],
+ "errors": [],
  "count": 177,
  "items": [
   {
@@ -140,6 +139,15 @@
    "url": "https://nitter.kareem.one/ocak_naufal/status/2126936817245028800#m",
    "ts": 1795936228,
    "id": "2126936817245028800#m"
+  },
+  {
+   "handle": "ZichenWanghere",
+   "name": "Zichen Wang",
+   "author": "@ZichenWanghere",
+   "text": "🥲🥲🥲 Créditos a su autor Video",
+   "url": "https://nitter.kareem.one/ankorinclan/status/2126927687386034586#m",
+   "ts": 1795934051,
+   "id": "2126927687386034586#m"
   },
   {
    "handle": "elonmusk",
@@ -401,15 +409,6 @@
    "url": "https://nitter.kareem.one/swyx/status/2126522209619624047#m",
    "ts": 1795837378,
    "id": "2126522209619624047#m"
-  },
-  {
-   "handle": "ZichenWanghere",
-   "name": "Zichen Wang",
-   "author": "@ZichenWanghere",
-   "text": "The sins of the parents A Princeton neuroscientist’s detention—and an American cable-news segment—show how readily guilt by association has returned on both sides of the Pacific pekingnology.com/p/the-sins-… Link The sins of the parents A Princeton neuroscientist’s detention—and an American cable-news segment—show how readily guilt by association has returned on both sides of the Pacific pekingnology.com",
-   "url": "https://nitter.kareem.one/ZichenWanghere/status/2126501865391304722#m",
-   "ts": 1795832527,
-   "id": "2126501865391304722#m"
   },
   {
    "handle": "swyx",
