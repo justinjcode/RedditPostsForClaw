@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-29T19:17:10Z",
+ "generated_at": "2026-11-29T19:27:09Z",
  "accounts_ok": [
+  "Lingling_Wei",
   "TheRundownAI",
-  "ZichenWanghere",
   "bcherny",
   "elonmusk",
   "realDonaldTrump",
@@ -11,10 +11,19 @@
   "thsottiaux"
  ],
  "errors": [
-  "@Lingling_Wei: all instances failed"
+  "@ZichenWanghere: all instances failed"
  ],
  "count": 178,
  "items": [
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "Fair points Tim Sweeney (@TimSweeneyEpic) AI companies are speedrunning enshittification, anticompetitive policy imposition, attempted regulatory capture for de facto cartelization, media payola, bug blowback, and political blowback. Unlike the smartphone duopoly where bad practices continued for 18 years due to aligned anticompetitive practices, which neither Apple nor Google chose to upset until recently, AI is an intensely competitive market. And though the temptation to collude is strong, there are multiple highly independent players who are hyper competitive by nature, including SpaceXAI, Meta, and the Chinese model labs. All developers must be remain extremely vigilant and vocal. The Anthropic nerfing and Google account ban hell will be good test cases. These are things a duopoly would have continued for decades, but companies will be forced to correct in days (not weeks, months, years, or decades) if developers quickly leave for greener pastures. — https://nitter.kareem.one/TimSweeneyEpic/status/2127109161745895732#m",
+   "url": "https://nitter.kareem.one/elonmusk/status/2127117166172377465#m",
+   "ts": 1795979226,
+   "id": "2127117166172377465#m"
+  },
   {
    "handle": "elonmusk",
    "name": "Elon Musk",
@@ -167,15 +176,6 @@
    "url": "https://nitter.kareem.one/BadDogEgg/status/2127035425311400145#m",
    "ts": 1795959738,
    "id": "2127035425311400145#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "ELON MUSK: \"What I've learned is that legacy media propaganda is very effective at making you believe things that aren't true.\" Send your friends links to 𝕏 so that they know what’s really going on. Video",
-   "url": "https://nitter.kareem.one/cb_doge/status/2126996159411736633#m",
-   "ts": 1795950376,
-   "id": "2126996159411736633#m"
   },
   {
    "handle": "swyx",
