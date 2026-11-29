@@ -1,6 +1,8 @@
 {
- "generated_at": "2026-11-29T04:14:44Z",
+ "generated_at": "2026-11-29T04:22:43Z",
  "accounts_ok": [
+  "Lingling_Wei",
+  "TheRundownAI",
   "ZichenWanghere",
   "bcherny",
   "elonmusk",
@@ -9,12 +11,18 @@
   "swyx",
   "thsottiaux"
  ],
- "errors": [
-  "@Lingling_Wei: all instances failed",
-  "@TheRundownAI: all instances failed"
- ],
+ "errors": [],
  "count": 178,
  "items": [
+  {
+   "handle": "swyx",
+   "name": "swyx",
+   "author": "@swyx",
+   "text": "mildly disagree in that ive been finding imagegen models more \"creative\" and \"aesthetic\" in offering design iterations on existing ui (vs 0 to 1 as simon and claude design emphasize in here). as you might imagine, brownfield is the majority of \"normal\" app work. a simple intuition is that imagen-for-design has constant-cost for generating new image assets and doing spatial reasoning Simon Willison (@simonw) Code-driven AI illustrations are more useful than images from dedicated image models: simonwillison.net/2026/Nov/2… I thought Anthropic had a product gap: no equivalent to Nano Banana or ChatGPT Images They closed it: their text-output models got really good at design through code Link Code-driven AI illustrations are more useful than images from dedicated image models An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative “design” than their predecessors. … simonwillison.net — https://nitter.kareem.one/simonw/status/2126735062469370191#m",
+   "url": "https://nitter.kareem.one/swyx/status/2126892227586863557#m",
+   "ts": 1795925597,
+   "id": "2126892227586863557#m"
+  },
   {
    "handle": "simonw",
    "name": "Simon Willison",
@@ -509,15 +517,6 @@
    "url": "https://nitter.kareem.one/Steve_Yegge/status/2126056111988244795#m",
    "ts": 1795726251,
    "id": "2126056111988244795#m"
-  },
-  {
-   "handle": "swyx",
-   "name": "swyx",
-   "author": "@swyx",
-   "text": "Everyone’s talking about GTM Engineering, so @swyx and I sat down with @jeffbarg (Head of AI, @clay ) to discuss how @clay builds go-to-market agents. We get into: ⚬ why Clay's lead-qualification evals have been saturated for a year ⚬ how you could score all 40M companies in Clay's dataset for about $1,500 ⚬ why Clay doesn't want its own agent to beat Clay + @claudeai Code ⚬ why Clay's users hate the model selector ⚬ how @OpenAI cancelled Clay's ChatGPT Apps launch 2 days out - after spending 25% of their resources on it ...and much, much more. Enjoy! Timestamps 0:00 Intro 0:55 Meet Jeff Barg, Head of AI at Clay 3:27 What a GTM engineer actually is 8:21 Selling Avenue to Clay at 5 people 16:10 An AI-forward company with zero people on AI 18:45 Claygents vs. Sculptor 24:49 Why Clay rebuilt its agent around a coding agent 27:48 When post-training and open-weight models pay off 30:35 Qualifying every company in the world for $1,500 32:40 Where you still need frontier intelligence 34:16 Why users hate the model selector 37:09 How Clay evals its agent 42:15 No Temporal, no LangGraph: Clay's hand-rolled stack 45:44 What broke when agents scaled 48:26 Why Clay's agent shouldn't beat Clay + Claude Code 54:26 OpenAI cancelled Clay's launch two days out 1:00:11 Workflows: from user backlash to agent-built 1:09:59 Why agents still can't debug their own traces Link in the comments. Video",
-   "url": "https://nitter.kareem.one/realbasilchatha/status/2126041706655056010#m",
-   "ts": 1795722817,
-   "id": "2126041706655056010#m"
   },
   {
    "handle": "simonw",
