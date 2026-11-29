@@ -1,8 +1,6 @@
 {
- "generated_at": "2026-11-29T08:11:59Z",
+ "generated_at": "2026-11-29T08:27:08Z",
  "accounts_ok": [
-  "Lingling_Wei",
-  "ZichenWanghere",
   "bcherny",
   "elonmusk",
   "realDonaldTrump",
@@ -11,6 +9,8 @@
   "thsottiaux"
  ],
  "errors": [
+  "@Lingling_Wei: all instances failed",
+  "@ZichenWanghere: all instances failed",
   "@TheRundownAI: all instances failed"
  ],
  "count": 178,
