@@ -1,9 +1,8 @@
 {
- "generated_at": "2026-11-29T07:46:58Z",
+ "generated_at": "2026-11-29T07:55:27Z",
  "accounts_ok": [
   "Lingling_Wei",
   "TheRundownAI",
-  "ZichenWanghere",
   "bcherny",
   "elonmusk",
   "realDonaldTrump",
@@ -11,7 +10,9 @@
   "swyx",
   "thsottiaux"
  ],
- "errors": [],
+ "errors": [
+  "@ZichenWanghere: all instances failed"
+ ],
  "count": 178,
  "items": [
   {
@@ -40,6 +41,15 @@
    "url": "https://nitter.kareem.one/elonmusk/status/2126931585404486025#m",
    "ts": 1795934981,
    "id": "2126931585404486025#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "USAID: It did a few good things to hide a whole lot of horrible things. It was a slush fund for the far left. Elon Musk (@elonmusk) Money-laundering — https://nitter.kareem.one/elonmusk/status/2126924681093554195#m",
+   "url": "https://nitter.kareem.one/BasedMikeLee/status/2126925921701789953#m",
+   "ts": 1795933630,
+   "id": "2126925921701789953#m"
   },
   {
    "handle": "elonmusk",
@@ -382,15 +392,6 @@
    "url": "https://nitter.kareem.one/ZichenWanghere/status/2126501865391304722#m",
    "ts": 1795832527,
    "id": "2126501865391304722#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "White people who apologize for the actions of their ancestors to appease the people who hate them are the biggest cowards and pussies on earth.",
-   "url": "https://nitter.kareem.one/Sassygal1971/status/2126497401259086207#m",
-   "ts": 1795831463,
-   "id": "2126497401259086207#m"
   },
   {
    "handle": "swyx",
