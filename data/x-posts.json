@@ -1,7 +1,6 @@
 {
- "generated_at": "2026-11-29T14:35:57Z",
+ "generated_at": "2026-11-29T14:48:06Z",
  "accounts_ok": [
-  "Lingling_Wei",
   "TheRundownAI",
   "ZichenWanghere",
   "bcherny",
@@ -11,9 +10,20 @@
   "swyx",
   "thsottiaux"
  ],
- "errors": [],
+ "errors": [
+  "@Lingling_Wei: all instances failed"
+ ],
  "count": 177,
  "items": [
+  {
+   "handle": "ZichenWanghere",
+   "name": "Zichen Wang",
+   "author": "@ZichenWanghere",
+   "text": "CCG @CCG_org is hosting Harvard’s William C. Kirby this Wednesday (Dec 2, 3–4:30 pm) for the launch of the Chinese edition of his Empires of Ideas (《大学之道》) and a conversation on the future of higher education, AI, & U.S.–China educational exchanges. ccgupdate.org/p/invitation-t… Link Invitation to Book Launch & Roundtable: William C. Kirby’s Empires of Ideas Comes to Chinese Readers The December 2, English-language event will explore university reform, artificial intelligence and China-U.S. educational exchanges. ccgupdate.org",
+   "url": "https://nitter.kareem.one/ZichenWanghere/status/2127048834639712575#m",
+   "ts": 1795962935,
+   "id": "2127048834639712575#m"
+  },
   {
    "handle": "elonmusk",
    "name": "Elon Musk",
@@ -922,15 +932,6 @@
    "url": "https://nitter.kareem.one/alexbward/status/2125050597510660286#m",
    "ts": 1795486518,
    "id": "2125050597510660286#m"
-  },
-  {
-   "handle": "ZichenWanghere",
-   "name": "Zichen Wang",
-   "author": "@ZichenWanghere",
-   "text": "东北喵一家 论家庭地位 你有多少零花？ #搞笑视频 Video",
-   "url": "https://nitter.kareem.one/zhi_wang52796/status/2125042167513285057#m",
-   "ts": 1795484508,
-   "id": "2125042167513285057#m"
   },
   {
    "handle": "simonw",
