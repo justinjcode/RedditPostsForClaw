@@ -1,6 +1,7 @@
 {
- "generated_at": "2026-11-29T20:56:59Z",
+ "generated_at": "2026-11-29T21:08:37Z",
  "accounts_ok": [
+  "TheRundownAI",
   "ZichenWanghere",
   "bcherny",
   "elonmusk",
@@ -10,8 +11,7 @@
   "thsottiaux"
  ],
  "errors": [
-  "@Lingling_Wei: all instances failed",
-  "@TheRundownAI: all instances failed"
+  "@Lingling_Wei: all instances failed"
  ],
  "count": 178,
  "items": [
@@ -167,15 +167,6 @@
    "url": "https://nitter.kareem.one/ZichenWanghere/status/2127048834639712575#m",
    "ts": 1795962935,
    "id": "2127048834639712575#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "BREAKING: United Airlines now has Starlink installed on 735 aircraft! • 53% of daily flights with Starlink • 48% of its fleet equipped • Full rollout targeted by the end of 2027 SpaceX is bringing fast, reliable Wi-Fi to more passengers, making flying even better with Starlink. Video",
-   "url": "https://nitter.kareem.one/cb_doge/status/2127044049941025002#m",
-   "ts": 1795961794,
-   "id": "2127044049941025002#m"
   },
   {
    "handle": "ZichenWanghere",
@@ -761,6 +752,15 @@
    "url": "https://nitter.kareem.one/TheRundownAI/status/2125552768467288153#m",
    "ts": 1795606245,
    "id": "2125552768467288153#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "I wrote a song about letting AI think for us. Then I let AI make the video. OUTSOURCED THE DOUBT. Music in Suno, directed by Claude, shot with @grok Imagine, lip-sync by HeyGen. Claudia by @anabology Video",
+   "url": "https://nitter.kareem.one/sappyalien/status/2125541386997092378#m",
+   "ts": 1795603531,
+   "id": "2125541386997092378#m"
   },
   {
    "handle": "ZichenWanghere",
