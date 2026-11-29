@@ -1,7 +1,8 @@
 {
- "generated_at": "2026-11-29T06:53:32Z",
+ "generated_at": "2026-11-29T06:58:56Z",
  "accounts_ok": [
   "Lingling_Wei",
+  "TheRundownAI",
   "ZichenWanghere",
   "bcherny",
   "elonmusk",
@@ -10,11 +11,27 @@
   "swyx",
   "thsottiaux"
  ],
- "errors": [
-  "@TheRundownAI: all instances failed"
- ],
+ "errors": [],
  "count": 178,
  "items": [
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "🎯 Spencer Pratt (@spencerpratt) The branding on USAID is just brilliant. The AID stands for “Agency for International Development”,but it makes you think it’s money for actual “aid”, as if it were all just medicine & food for starving peasants, when it was actually subversion, propaganda, and NGO money laundering. A lot of boomers and millennial types have been one-shotted by the brand name, alone. Now you can’t cut funding to this subversive CIA cutout without your liberal auntie thinking you’re a Nazi slapping food out of the mouths of starving children. — https://nitter.kareem.one/spencerpratt/status/2126652909672681709#m",
+   "url": "https://nitter.kareem.one/elonmusk/status/2126931738324832577#m",
+   "ts": 1795935017,
+   "id": "2126931738324832577#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "USAID was a scam. Anything that seemed even remotely good was transferred to the State Department. DogeDesigner (@cb_doge) ELON MUSK: “What we found with USAID cuts, and by the way, they haven’t all been cut, the parts of USAID that we found to be even slightly useful were transferred to the State Department. So they’ve not been deleted, they’ve simply been transferred to the State Department. But many times over with USAID and other organizations, when they said, oh, well, this is going to help children or it’s going to help some disease eradication or something like that. And then when we asked for any evidence whatsoever, I say, well, please connect us with this group of children so we can talk to them and understand more about their issue. We get nothing. Where are they if they’re in trouble? We’d like to talk to them and talk to their caregivers. And then we get nothing as a response because what we find is an enormous amount of fraud and graft.” Video — https://nitter.kareem.one/cb_doge/status/2126778250357838324#m",
+   "url": "https://nitter.kareem.one/elonmusk/status/2126931585404486025#m",
+   "ts": 1795934981,
+   "id": "2126931585404486025#m"
+  },
   {
    "handle": "elonmusk",
    "name": "Elon Musk",
@@ -181,28 +198,10 @@
    "handle": "elonmusk",
    "name": "Elon Musk",
    "author": "@elonmusk",
-   "text": "Don’t mess with 𝕏 James Burnham (@BurnhamDC) Four more fraudsters down. No matter where you are worldwide, it doesn't pay to mess with @X . We are extremely grateful to the Ministry of Justice @adalet_bakanlik and the Cybersecurity Presidency of the Republic of Türkiye @cbsiberguvenlik for their partnership and aggressive pursuit of criminals who abuse our platform. — https://nitter.kareem.one/BurnhamDC/status/2126689916079731103#m",
-   "url": "https://nitter.kareem.one/elonmusk/status/2126789613788316014#m",
-   "ts": 1795901132,
-   "id": "2126789613788316014#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
    "text": "“USAID? The nice sounding agency that helps people?” reality: Elon Musk (@elonmusk) Exactly. They caused a lot of death. — https://nitter.kareem.one/elonmusk/status/2126644063525089628#m",
    "url": "https://nitter.kareem.one/ArthurMacwaters/status/2126787812913734029#m",
    "ts": 1795900703,
    "id": "2126787812913734029#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "Claude did worse at the kernel task when it was told no one was looking because it hit timeouts. It hit timeouts because it was trying to work harder and be _more_ careful, not less. edwin (@edwinarbus) Thanks for creating this setup and for the updates @xinya16 . As we discussed over DMs, if you exclude timed-out sessions, performance is the same, and we are looking forward to your rerun. We did see that Claude takes longer because it keeps trying to make the kernel faster and is cautious, so it adds extra checks. It looks like what happened is that these runs timed out on your eval and so performed worse. But what Claude was trying to do was be more careful and make the kernel faster, not worse. As others have pointed out ( x.com/HrrsMjd/status/2126673… ), I think the timeout is important. Claude takes longer with those extra paragraphs, so more sessions get cut off (36 of 100, compared to 21). When excluding timed-out sessions, we saw the same performance across all three prompts: 100% plain, 97% with the first paragraph, 98% with both. When we rebuilt your setup, we couldn’t see a clear drop in Claude’s kernel quality. Whether or not we told Claude “nobody would check it”, the kernels were about the same. At 20 min, 94 of 100 were correct and faster than PyTorch when told nobody would check vs 96 with the plain prompt. And when we gave it 45 min, both got 98. (Speed was no slower.) I think this matches your update here: x.com/Xinya16/status/2126683… So far we don’t see sa",
-   "url": "https://nitter.kareem.one/_sholtodouglas/status/2126778914286759990#m",
-   "ts": 1795898581,
-   "id": "2126778914286759990#m"
   },
   {
    "handle": "swyx",
