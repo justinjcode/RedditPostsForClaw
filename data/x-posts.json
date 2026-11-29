@@ -1,7 +1,8 @@
 {
- "generated_at": "2026-11-29T01:48:34Z",
+ "generated_at": "2026-11-29T01:58:16Z",
  "accounts_ok": [
-  "Lingling_Wei",
+  "TheRundownAI",
+  "ZichenWanghere",
   "bcherny",
   "elonmusk",
   "realDonaldTrump",
@@ -10,11 +11,19 @@
   "thsottiaux"
  ],
  "errors": [
-  "@ZichenWanghere: all instances failed",
-  "@TheRundownAI: all instances failed"
+  "@Lingling_Wei: all instances failed"
  ],
  "count": 178,
  "items": [
+  {
+   "handle": "simonw",
+   "name": "Simon Willison",
+   "author": "@simonw",
+   "text": "Round tripping vector graphics through an image model to add details for the final version is a neat trick - I've heard similar tips for rendering a 3D environment (a virtual studio) in Blender and then using those to guide a video generation model Calvin Laughlin (@laughlincalvin) Heavily agree that for the most part \"code is all you need\": you can get your desired output in code alone, no diffusion models. Where I think diffusion still earns its place is the actual rendering. In Blender you can block out a previs pretty fast, but making it look \"good\" takes a lot of lighting, materials, and render time. Same goes for code-drawn images like these. Diffusion does that last step quickly and easily. Take @simonw 's final output, throw it into ChatGPT with \"keep all details the same, but make it look like it wasn't generated with code\", and you get mostly the same content without the pure-code artifacts. Want to change something? Change it in code and rerun the pass! The layout stays locked even if the finish varies a bit :) Seems like it's all about communicating intent. Code gives you way more control than pure prompting, and it's visual, so you're showing the model what you want instead of describing it. Code for control, diffusion as the cheap renderer on top? — https://nitter.kareem.one/laughlincalvin/status/2126840216224997705#m",
+   "url": "https://nitter.kareem.one/simonw/status/2126853663989887400#m",
+   "ts": 1795916403,
+   "id": "2126853663989887400#m"
+  },
   {
    "handle": "swyx",
    "name": "swyx",
@@ -1085,15 +1094,6 @@
    "url": "https://nitter.kareem.one/thsottiaux/status/2123861214644347122#m",
    "ts": 1795202947,
    "id": "2123861214644347122#m"
-  },
-  {
-   "handle": "simonw",
-   "name": "Simon Willison",
-   "author": "@simonw",
-   "text": "So is Gemini 4 Neon better than Gemini 4 Carbon for some tasks then? And is Gemini 4 Argon effectively retired? They didn't include it in the comparison graphic on the Neon announcement post blog.google/innovation-and-a…",
-   "url": "https://nitter.kareem.one/simonw/status/2123808432830701909#m",
-   "ts": 1795190363,
-   "id": "2123808432830701909#m"
   },
   {
    "handle": "thsottiaux",
