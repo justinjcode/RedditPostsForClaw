@@ -1,20 +1,29 @@
 {
- "generated_at": "2026-11-29T06:13:32Z",
+ "generated_at": "2026-11-29T06:34:12Z",
  "accounts_ok": [
-  "Lingling_Wei",
   "TheRundownAI",
-  "ZichenWanghere",
-  "bcherny",
   "elonmusk",
   "realDonaldTrump",
-  "simonw",
+  "swyx",
   "thsottiaux"
  ],
  "errors": [
-  "@swyx: all instances failed"
+  "@simonw: all instances failed",
+  "@bcherny: all instances failed",
+  "@Lingling_Wei: all instances failed",
+  "@ZichenWanghere: all instances failed"
  ],
  "count": 178,
  "items": [
+  {
+   "handle": "swyx",
+   "name": "swyx",
+   "author": "@swyx",
+   "text": "claude + cloudflare + namespace = <3 claude.ai/artifact/URkd4yNLP… nice",
+   "url": "https://nitter.kareem.one/swyx/status/2126922536336425038#m",
+   "ts": 1795932823,
+   "id": "2126922536336425038#m"
+  },
   {
    "handle": "elonmusk",
    "name": "Elon Musk",
@@ -509,15 +518,6 @@
    "url": "https://nitter.kareem.one/swyx/status/2126106139582677088#m",
    "ts": 1795738179,
    "id": "2126106139582677088#m"
-  },
-  {
-   "handle": "swyx",
-   "name": "swyx",
-   "author": "@swyx",
-   "text": "another good one is nitter.kareem.one/dharmesh/status/212575… - when you refound in public, there's a few good things here: 1. critical feedback from people who aren't paid to say yes to you 2. you are putting a human face on an otherwise corporate feel 3. turn an \"incumbent\" into an \"underdog\" story twitter \"isn't real\" (99% of your customers won't actually ever even see your tweets, though 80% of your influencers might) so its actually a pretty safe space to think in public as long as you stay inside overton dharmesh (@dharmesh) Notes From the HubSpot Refounding, Day 14 (Wed, Nov 25): I've been spending a lot of time today *thinking* about strategy and market opportunity. Here's what's rattling around in my brain: Agentic Coding has been a massive use case for AI and has produced a ton of economic value for the companies that built those products. I'm not surprised, because the output of agentic coding is...code. And that code (software) can be used to do economically valuable things -- including *selling* that software and getting revenue. The value is amplified because historically it has been hard and expensive to create software. Historically, humans have had to write code manually. Like cave people! Not any more, we have the tools so humans can be more productive and produce better software faster. Now, time for a logical leap... Another thing that is economically valuable and hard to create is...growth. And by growth, I mean in the business sense. Making sales/revenue",
-   "url": "https://nitter.kareem.one/swyx/status/2126072968761721013#m",
-   "ts": 1795730270,
-   "id": "2126072968761721013#m"
   },
   {
    "handle": "simonw",
