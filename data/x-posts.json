@@ -1,9 +1,8 @@
 {
- "generated_at": "2026-11-30T11:28:49Z",
+ "generated_at": "2026-11-30T11:37:56Z",
  "accounts_ok": [
   "Lingling_Wei",
   "TheRundownAI",
-  "ZichenWanghere",
   "bcherny",
   "elonmusk",
   "realDonaldTrump",
@@ -11,9 +10,20 @@
   "swyx",
   "thsottiaux"
  ],
- "errors": [],
+ "errors": [
+  "@ZichenWanghere: all instances failed"
+ ],
  "count": 178,
  "items": [
+  {
+   "handle": "TheRundownAI",
+   "name": "The Rundown AI",
+   "author": "@TheRundownAI",
+   "text": "Top stories in AI today: - Encryption may be AI's next math target - The Rundown Roundtable: Our AI use cases - Let Claude check and fix your code before it ships - Aschenbrenner stays all-in on AI despite losses Read more: therundownai.beehiiv.com/p/e… Link Encryption may be AI's next math target AI may soon crack the math behind encryption, the system guarding bank balances and private messages. Here's what's rumored and why it matters for security. therundownai.beehiiv.com",
+   "url": "https://nitter.kareem.one/TheRundownAI/status/2127364758781255860#m",
+   "ts": 1796038257,
+   "id": "2127364758781255860#m"
+  },
   {
    "handle": "elonmusk",
    "name": "Elon Musk",
@@ -1120,15 +1130,6 @@
    "url": "https://nitter.kareem.one/bcherny/status/2124961485801836573#m",
    "ts": 1795465272,
    "id": "2124961485801836573#m"
-  },
-  {
-   "handle": "TheRundownAI",
-   "name": "The Rundown AI",
-   "author": "@TheRundownAI",
-   "text": "NEW: OpenAI launched OpenWorks, a free program that pairs small businesses in 20 U.S. cities with a local AI helper OpenAI pays as much as $8,000 a month. Small business owners also get 3 months of ChatGPT Business. Companies with venture money, software makers and private equity-owned firms can't apply. Video",
-   "url": "https://nitter.kareem.one/TheRundownAI/status/2124939632349794367#m",
-   "ts": 1795460062,
-   "id": "2124939632349794367#m"
   },
   {
    "handle": "thsottiaux",
