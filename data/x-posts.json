@@ -1,7 +1,6 @@
 {
- "generated_at": "2026-11-30T15:19:58Z",
+ "generated_at": "2026-11-30T15:28:55Z",
  "accounts_ok": [
-  "Lingling_Wei",
   "TheRundownAI",
   "ZichenWanghere",
   "bcherny",
@@ -11,9 +10,20 @@
   "swyx",
   "thsottiaux"
  ],
- "errors": [],
+ "errors": [
+  "@Lingling_Wei: all instances failed"
+ ],
  "count": 178,
  "items": [
+  {
+   "handle": "ZichenWanghere",
+   "name": "Zichen Wang",
+   "author": "@ZichenWanghere",
+   "text": "As the article, which most people commenting on it clearly haven't read, explains, the chips in question trace back to a Taiwanese company and there is no evidence whatsoever that Megaspeed or Alice Huang had anything to do with how they were able to obtain them. Jonathan Swan (@jonathanvswan) The Bloomberg investigative team unearths new details about Nvidia's powerful Blackwell chips turning up at a China site tied to Jensen Huang's mistress. The Blackwell chips have always been illegal to ship to China without a U.S. license. — https://nitter.kareem.one/jonathanvswan/status/2126670709363458521#m",
+   "url": "https://nitter.kareem.one/phl43/status/2127414126817190244#m",
+   "ts": 1796050027,
+   "id": "2127414126817190244#m"
+  },
   {
    "handle": "ZichenWanghere",
    "name": "Zichen Wang",
@@ -805,15 +815,6 @@
    "url": "https://nitter.kareem.one/alexbward/status/2125618267528306938#m",
    "ts": 1795621861,
    "id": "2125618267528306938#m"
-  },
-  {
-   "handle": "ZichenWanghere",
-   "name": "Zichen Wang",
-   "author": "@ZichenWanghere",
-   "text": "太真实了 Video",
-   "url": "https://nitter.kareem.one/oncedeity/status/2125605431003459970#m",
-   "ts": 1795618801,
-   "id": "2125605431003459970#m"
   },
   {
    "handle": "Lingling_Wei",
