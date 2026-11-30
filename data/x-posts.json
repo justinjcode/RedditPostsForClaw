@@ -1,6 +1,7 @@
 {
- "generated_at": "2026-11-30T16:21:26Z",
+ "generated_at": "2026-11-30T16:32:47Z",
  "accounts_ok": [
+  "Lingling_Wei",
   "TheRundownAI",
   "ZichenWanghere",
   "bcherny",
@@ -10,11 +11,18 @@
   "swyx",
   "thsottiaux"
  ],
- "errors": [
-  "@Lingling_Wei: all instances failed"
- ],
+ "errors": [],
  "count": 178,
  "items": [
+  {
+   "handle": "Lingling_Wei",
+   "name": "Lingling Wei",
+   "author": "@Lingling_Wei",
+   "text": "Xi Jinping has amassed more personal power than any Chinese leader since Mao Zedong. But the purges that have solidified his grip have also left his government afraid to act. on.wsj.com/4zVUguZ",
+   "url": "https://nitter.kareem.one/WSJ/status/2127432353303728142#m",
+   "ts": 1796054373,
+   "id": "2127432353303728142#m"
+  },
   {
    "handle": "elonmusk",
    "name": "Elon Musk",
@@ -313,15 +321,6 @@
    "id": "2127197327870062690#m"
   },
   {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "🚨 ROUTINE GREATNESS A Falcon 9 just sent 11,000 pounds of cargo to the International Space Station. Then it flew itself back and landed upright in Florida, seven and a half minutes after liftoff. This booster has now flown NINE times. Remember when the experts said reusable rockets were a fantasy? Now landing one is so normal it barely makes the news. That's what American engineering looks like when someone is actually allowed to build. Elon and SpaceX keep making the impossible boring. America is winning space, and it isn't close. SpaceX (@SpaceX) Falcon 9’s first stage lands at LZ-40 Video — https://nitter.kareem.one/SpaceX/status/2127069024223703375#m",
-   "url": "https://nitter.kareem.one/GuntherEagleman/status/2127192031801799112#m",
-   "ts": 1795997076,
-   "id": "2127192031801799112#m"
-  },
-  {
    "handle": "simonw",
    "name": "Simon Willison",
    "author": "@simonw",
@@ -347,6 +346,15 @@
    "url": "https://nitter.kareem.one/rhensing/status/2127160526908105203#m",
    "ts": 1795989565,
    "id": "2127160526908105203#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "Video",
+   "url": "https://nitter.kareem.one/justinbieber/status/2127150860119707719#m",
+   "ts": 1795987260,
+   "id": "2127150860119707719#m"
   },
   {
    "handle": "ZichenWanghere",
@@ -1292,15 +1300,6 @@
    "url": "https://nitter.kareem.one/WSJ/status/2123000819884646597#m",
    "ts": 1794997813,
    "id": "2123000819884646597#m"
-  },
-  {
-   "handle": "Lingling_Wei",
-   "name": "Lingling Wei",
-   "author": "@Lingling_Wei",
-   "text": "Trump and Xi will meet in Shenzhen Thursday. In today’s @ForeignAffairs , I argue that the so-called “detente” they struck a year ago is now under severe strain. Busan is cracking over rare earths, a new Democratic Congress will check Trump, and the Nvidia scandal is triggering new export controls. After a year of calm, we may be in for a period of tension. Beijing has used the detente to press its advantage. It is locking in its industrial leadership, coercing its neighbors, and keeping rare earth flows tight to keep the U.S. on a tight leash. Meanwhile, the U.S. has been accommodating. But Beijing is overreaching. If the United States believes Beijing will throttle rare earths no matter what it does, there is little reason for continued restraint. With the trade truce expiring January 10, time is running out for the two leaders to extend or preserve it. The meeting in Shenzhen, and the next one in Miami in December, are the last few opportunities to stabilize. -- A summary of the key points: 1) Chinese scholars see the current detente as temporary. Chen Dongxiao calls the detente a “tactical truce.” Wu Xinbo said it was “tactical stability” that is “neither sustainable nor solid.” And Shen Weizhong, a former Chinese foreign ministry official, says: “The more time we have, the better prepared we might be towards a final showdown on Taiwan or maybe another trade war.” 2) Chinese scholars believe China’s strength built the detente, not diplomacy. Wang Yong called the trade war",
-   "url": "https://nitter.kareem.one/RushDoshi/status/2122832791473971491#m",
-   "ts": 1794957752,
-   "id": "2122832791473971491#m"
   },
   {
    "handle": "bcherny",
