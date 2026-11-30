@@ -1,6 +1,7 @@
 {
- "generated_at": "2026-11-30T15:28:55Z",
+ "generated_at": "2026-11-30T15:37:17Z",
  "accounts_ok": [
+  "Lingling_Wei",
   "TheRundownAI",
   "ZichenWanghere",
   "bcherny",
@@ -10,11 +11,27 @@
   "swyx",
   "thsottiaux"
  ],
- "errors": [
-  "@Lingling_Wei: all instances failed"
- ],
+ "errors": [],
  "count": 178,
  "items": [
+  {
+   "handle": "TheRundownAI",
+   "name": "The Rundown AI",
+   "author": "@TheRundownAI",
+   "text": "Read more: robotnews.therundown.ai/p/th… Link This robot is wired to living human brain cells San Francisco startup OpenMind's humanoid robot Iris uses living human brain cells to help set its mood. Plus: how well language models control robots. robotnews.therundown.ai",
+   "url": "https://nitter.kareem.one/TheRundownAI/status/2127424982980391310#m",
+   "ts": 1796052616,
+   "id": "2127424982980391310#m"
+  },
+  {
+   "handle": "TheRundownAI",
+   "name": "The Rundown AI",
+   "author": "@TheRundownAI",
+   "text": "Top stories in robotics today: - Meet Iris, a humanoid wired to living neurons - How good are today’s models at controlling robots? - Tesla goes shopping for Optimus parts in Germany - Robot dog goes on a solo hike in the Swiss Alps",
+   "url": "https://nitter.kareem.one/TheRundownAI/status/2127424977792028869#m",
+   "ts": 1796052615,
+   "id": "2127424977792028869#m"
+  },
   {
    "handle": "ZichenWanghere",
    "name": "Zichen Wang",
@@ -986,24 +1003,6 @@
    "url": "https://nitter.kareem.one/Lingling_Wei/status/2125213031164727489#m",
    "ts": 1795525245,
    "id": "2125213031164727489#m"
-  },
-  {
-   "handle": "TheRundownAI",
-   "name": "The Rundown AI",
-   "author": "@TheRundownAI",
-   "text": "Read more: therundownai.beehiiv.com/p/j… Link Jensen Huang returns to Nvidia Jensen Huang returns as Nvidia CEO after weeks of turmoil, plus Claude's desktop app goes beyond the browser in this week's AI newsletter. therundownai.beehiiv.com",
-   "url": "https://nitter.kareem.one/TheRundownAI/status/2125190288310182166#m",
-   "ts": 1795519823,
-   "id": "2125190288310182166#m"
-  },
-  {
-   "handle": "TheRundownAI",
-   "name": "The Rundown AI",
-   "author": "@TheRundownAI",
-   "text": "Top stories in AI today: - Jensen Huang is back at Nvidia - Meta's AI chief: superintelligence is ‘arriving’ - Go beyond the browser with the Claude desktop app - OpenAI pays locals to bring AI to small businesses",
-   "url": "https://nitter.kareem.one/TheRundownAI/status/2125190282710790299#m",
-   "ts": 1795519822,
-   "id": "2125190282710790299#m"
   },
   {
    "handle": "thsottiaux",
