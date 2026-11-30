@@ -1,19 +1,29 @@
 {
- "generated_at": "2026-11-30T17:27:29Z",
+ "generated_at": "2026-11-30T17:41:18Z",
  "accounts_ok": [
   "Lingling_Wei",
   "TheRundownAI",
-  "ZichenWanghere",
   "bcherny",
   "elonmusk",
   "realDonaldTrump",
-  "simonw",
   "swyx",
   "thsottiaux"
  ],
- "errors": [],
+ "errors": [
+  "@simonw: all instances failed",
+  "@ZichenWanghere: all instances failed"
+ ],
  "count": 178,
  "items": [
+  {
+   "handle": "TheRundownAI",
+   "name": "The Rundown AI",
+   "author": "@TheRundownAI",
+   "text": "NEW: Anthropic CEO Dario Amodei says training on the company's next major model got pushed from November to January, and will delay further if its safety work isn't ready. The biggest reveals from his new essay, titled \"We Must Pace the Frontier, Part 2\": - Over 100 more staff are moving off the teams that make Claude smarter and onto safety and security, including some of the most senior leads - Anthropic patched 18,000+ security holes in its own systems - Some model launches slipped because its misuse filters weren't good enough yet - For their first 14 days, new models won't be used to help build their successors - He wants a law with a 60 to 90 day version of that wait, plus government power to block both releases and internal training runs Amodei still isn't calling for a pause: \"I continue to think that stopping or pausing AI development is both infeasible and undesirable... I believe it is possible to build AI safely (if we ever came to believe differently, we would stop).\"",
+   "url": "https://nitter.kareem.one/TheRundownAI/status/2127456567368814905#m",
+   "ts": 1796060146,
+   "id": "2127456567368814905#m"
+  },
   {
    "handle": "elonmusk",
    "name": "Elon Musk",
@@ -985,15 +995,6 @@
    "url": "https://nitter.kareem.one/TheRundownAI/status/2125250782580584516#m",
    "ts": 1795534246,
    "id": "2125250782580584516#m"
-  },
-  {
-   "handle": "TheRundownAI",
-   "name": "The Rundown AI",
-   "author": "@TheRundownAI",
-   "text": "Top stories in tech today: - CrowdStrike buys Zscaler for $44B - Nothing puts a recorder in its earbuds - Meta rethinks its 2030 net-zero goal - Amazon turns its boxes into lobbying tools",
-   "url": "https://nitter.kareem.one/TheRundownAI/status/2125250776440164632#m",
-   "ts": 1795534245,
-   "id": "2125250776440164632#m"
   },
   {
    "handle": "Lingling_Wei",
