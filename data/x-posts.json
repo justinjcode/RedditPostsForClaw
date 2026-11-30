@@ -1,7 +1,6 @@
 {
- "generated_at": "2026-11-30T05:55:37Z",
+ "generated_at": "2026-11-30T06:16:21Z",
  "accounts_ok": [
-  "Lingling_Wei",
   "TheRundownAI",
   "ZichenWanghere",
   "bcherny",
@@ -11,9 +10,20 @@
   "swyx",
   "thsottiaux"
  ],
- "errors": [],
+ "errors": [
+  "@Lingling_Wei: all instances failed"
+ ],
  "count": 178,
  "items": [
+  {
+   "handle": "swyx",
+   "name": "swyx",
+   "author": "@swyx",
+   "text": "ii dont have to establish my pro ai credentials here, AND i know “the street” is too bearish, but it is their job to do the math. “past predicts future” charts are childish, ignorant and you can do/deserve better en.wikipedia.org/wiki/Minsky… talk to a finance guy for 2 seconds Link Minsky moment - Wikipedia en.wikipedia.org",
+   "url": "https://nitter.kareem.one/swyx/status/2127281826184265814#m",
+   "ts": 1796018485,
+   "id": "2127281826184265814#m"
+  },
   {
    "handle": "elonmusk",
    "name": "Elon Musk",
@@ -589,15 +599,6 @@
    "url": "https://nitter.kareem.one/TheRundownAI/status/2126277637156773970#m",
    "ts": 1795779067,
    "id": "2126277637156773970#m"
-  },
-  {
-   "handle": "swyx",
-   "name": "swyx",
-   "author": "@swyx",
-   "text": "no way",
-   "url": "https://nitter.kareem.one/zainhas/status/2126134487197340083#m",
-   "ts": 1795744938,
-   "id": "2126134487197340083#m"
   },
   {
    "handle": "simonw",
