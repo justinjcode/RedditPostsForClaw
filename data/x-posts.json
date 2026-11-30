@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-11-30T01:59:29Z",
+ "generated_at": "2026-11-30T02:12:24Z",
  "accounts_ok": [
   "TheRundownAI",
   "ZichenWanghere",
   "bcherny",
   "elonmusk",
   "realDonaldTrump",
+  "simonw",
   "swyx",
   "thsottiaux"
  ],
  "errors": [
-  "@simonw: all instances failed",
   "@Lingling_Wei: all instances failed"
  ],
  "count": 178,
@@ -59,6 +59,15 @@
    "url": "https://nitter.kareem.one/lennysan/status/2127183361907245554#m",
    "ts": 1795995009,
    "id": "2127183361907245554#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "Colossus 2 is now connected to the TVA grid. Welcome aboard, @SpaceX ! ⚡ With large-scale battery storage on site, the project brings American energy and technology together to help the U.S. lead in Super Intelligence while keeping the grid reliable and power affordable for people across the Tennessee Valley. Elon Musk (@elonmusk) Connecting @SpaceX Colossus 2 to TVA at half a megavolt! ⚡️ This will provide almost a gigawatt of additional power. Video — https://nitter.kareem.one/elonmusk/status/2127108500866126131#m",
+   "url": "https://nitter.kareem.one/TVAnews/status/2127183212132925751#m",
+   "ts": 1795994973,
+   "id": "2127183212132925751#m"
   },
   {
    "handle": "elonmusk",
@@ -122,15 +131,6 @@
    "url": "https://nitter.kareem.one/elonmusk/status/2127137766521647351#m",
    "ts": 1795984138,
    "id": "2127137766521647351#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "Nice of Bill Nix to write me this letter DogeDesigner (@cb_doge) Elon Musk’s technical brilliance impressed the Stanford professor he once planned to work with. In 2022, Stanford professor Bill Nix wrote to Elon after hearing him discuss battery technology. He called Elon’s explanation of the problems with using silicon in lithium batteries “spot on.” Elon's predictions for lithium-ion batteries all came true. Nix had met Elon in 1995 and was the professor Elon planned to work with at Stanford. — https://nitter.kareem.one/cb_doge/status/2127105913467334795#m",
-   "url": "https://nitter.kareem.one/elonmusk/status/2127137074759217313#m",
-   "ts": 1795983973,
-   "id": "2127137074759217313#m"
   },
   {
    "handle": "elonmusk",
