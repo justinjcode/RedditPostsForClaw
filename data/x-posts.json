@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T19:08:43Z",
+ "generated_at": "2026-11-30T19:16:20Z",
  "accounts_ok": [
   "Lingling_Wei",
   "TheRundownAI",
@@ -14,6 +14,15 @@
  "errors": [],
  "count": 178,
  "items": [
+  {
+   "handle": "TheRundownAI",
+   "name": "The Rundown AI",
+   "author": "@TheRundownAI",
+   "text": "NEW: OpenAI would \"rather never build superintelligence\" than build one people can't control, Sam Altman and Greg Brockman wrote today, calling for industry-wide caps on how far AI may surpass human intelligence. The proposed gauge is perplexity, a score recently introcuded by chief scientist Jakub Pachocki, that OpenAI calls \"our closest approximation of model IQ.\"",
+   "url": "https://nitter.kareem.one/TheRundownAI/status/2127479402380345409#m",
+   "ts": 1796065590,
+   "id": "2127479402380345409#m"
+  },
   {
    "handle": "Lingling_Wei",
    "name": "Lingling Wei",
@@ -994,15 +1003,6 @@
    "url": "https://nitter.kareem.one/TheRundownAI/status/2125268812379365780#m",
    "ts": 1795538545,
    "id": "2125268812379365780#m"
-  },
-  {
-   "handle": "TheRundownAI",
-   "name": "The Rundown AI",
-   "author": "@TheRundownAI",
-   "text": "Read more: tech.therundown.ai/p/cyberse… Link Cybersecurity gets a $44B merger PLUS: Nothing to launch its AI mystery product tech.therundown.ai",
-   "url": "https://nitter.kareem.one/TheRundownAI/status/2125250782580584516#m",
-   "ts": 1795534246,
-   "id": "2125250782580584516#m"
   },
   {
    "handle": "Lingling_Wei",
