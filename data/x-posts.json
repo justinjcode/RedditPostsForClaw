@@ -1,6 +1,8 @@
 {
- "generated_at": "2026-11-30T23:29:56Z",
+ "generated_at": "2026-11-30T23:35:43Z",
  "accounts_ok": [
+  "Lingling_Wei",
+  "TheRundownAI",
   "ZichenWanghere",
   "bcherny",
   "elonmusk",
@@ -9,12 +11,18 @@
   "swyx",
   "thsottiaux"
  ],
- "errors": [
-  "@Lingling_Wei: all instances failed",
-  "@TheRundownAI: all instances failed"
- ],
+ "errors": [],
  "count": 178,
  "items": [
+  {
+   "handle": "TheRundownAI",
+   "name": "The Rundown AI",
+   "author": "@TheRundownAI",
+   "text": "NEW: Anthropic just published the encryption papers that sparked rumors an AI lab had broken the security protecting the internet. Unreleased Claude models did find a new way to attack the encryption built to survive quantum computers, but only on paper. Anthropic: \"The results do not have practical, real-world consequences for today's security systems.\" Anthropic (@AnthropicAI) Today, we released a set of theoretical papers on lattice cryptography—a method of protecting data with extremely complex encryption, using math problems thought to be unsolvable even by quantum computers. This is part of our ongoing work on evaluating our models and on making cryptographic security harder to attack. The results do not have practical, real-world consequences for today’s security systems. The main result from one paper is an algorithm that, in theory, solves some of the math problems behind two “post-quantum” standards (ML-KEM and ML-DSA) on quantum computers asymptotically faster than previously-known methods. But it does so only for very large key sizes (much larger than are used in reality; key size is the length of the data string used when protecting or verifying information). For real-world key sizes, the method is still dramatically slower than the methods that already exist. We tested whether it could be extended to pose a practical threat to widely-deployed security schemes—it could not. We still believe that ML-KEM and ML-DSA are two of the strongest public key algorithms ava",
+   "url": "https://nitter.kareem.one/TheRundownAI/status/2127545437598986749#m",
+   "ts": 1796081334,
+   "id": "2127545437598986749#m"
+  },
   {
    "handle": "elonmusk",
    "name": "Elon Musk",
@@ -995,15 +1003,6 @@
    "url": "https://nitter.kareem.one/TheRundownAI/status/2125283931691901167#m",
    "ts": 1795542149,
    "id": "2125283931691901167#m"
-  },
-  {
-   "handle": "TheRundownAI",
-   "name": "The Rundown AI",
-   "author": "@TheRundownAI",
-   "text": "NEW: Music platform Tidal is pulling all fully AI-made songs off its app on Dec. 9 and blocking new ones, the first big streamer to draw a hard line on AI music. The company said 43% of the songs submitted over the last 90 days were entirely AI-generated.",
-   "url": "https://nitter.kareem.one/TheRundownAI/status/2125268812379365780#m",
-   "ts": 1795538545,
-   "id": "2125268812379365780#m"
   },
   {
    "handle": "Lingling_Wei",
