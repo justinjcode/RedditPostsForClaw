@@ -1,8 +1,6 @@
 {
- "generated_at": "2026-11-30T07:06:10Z",
+ "generated_at": "2026-11-30T07:27:48Z",
  "accounts_ok": [
-  "Lingling_Wei",
-  "TheRundownAI",
   "ZichenWanghere",
   "bcherny",
   "elonmusk",
@@ -11,7 +9,10 @@
   "swyx",
   "thsottiaux"
  ],
- "errors": [],
+ "errors": [
+  "@Lingling_Wei: all instances failed",
+  "@TheRundownAI: all instances failed"
+ ],
  "count": 178,
  "items": [
   {
@@ -76,6 +77,15 @@
    "url": "https://nitter.kareem.one/SpaceX/status/2127259535353995654#m",
    "ts": 1796013170,
    "id": "2127259535353995654#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "Starlink already connects 100% of rural schools in Mexico’s Tamaulipas state, while the ~700 schools still waiting for internet are ALL in urban areas 🇲🇽 Here's where the state's school internet rollout stands: • Rural schools — 100% connected through Starlink across all 43 municipalities • February 2024 — Program launched to connect 1,365 rural schools across 40 municipalities • Urban schools still waiting — Around 700 • January 2027 — Target for 100% statewide school connectivity • 3,000 tablets to be rotated among schools for online math and reading The remote rural classrooms that are usually the last to get internet already have high-speed access, while hundreds of city schools are still waiting Starlink has eliminated the geographical disadvantage for rural schools across an entire Mexican state, bringing students online without having to wait for traditional internet infrastructure to reach them",
+   "url": "https://nitter.kareem.one/XFreeze/status/2127258488296571318#m",
+   "ts": 1796012920,
+   "id": "2127258488296571318#m"
   },
   {
    "handle": "elonmusk",
@@ -193,15 +203,6 @@
    "url": "https://nitter.kareem.one/TVAnews/status/2127183212132925751#m",
    "ts": 1795994973,
    "id": "2127183212132925751#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "USAID funded 6,000+ journalists, 700+ media outlets, and 270+ media NGOs in 2023 ALONE. They gave: - $2.6 million to the New York Times - $500k to the Associated Press - $9 million to Reuters - $3.2 million to the BBC - $32 million to Politico I always wondered how these “news organizations” paid for staff, flights, and studios meanwhile I was sizing my backpack to avoid the extra $40 on my Spirit flight and brought my mom to film because I couldn’t afford a cameraman. These “news organizations” are government-funded propaganda machines meant to cover for government corruption and push agendas. It makes sense now why they were so upset and investigated me before any fraud in our government. This is why the media hates 𝕏 and independent journalists because it frees people from their “news.”",
-   "url": "https://nitter.kareem.one/nickshirleyy/status/2127182335334568213#m",
-   "ts": 1795994764,
-   "id": "2127182335334568213#m"
   },
   {
    "handle": "elonmusk",
