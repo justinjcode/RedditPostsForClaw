@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-11-30T05:11:28Z",
+ "generated_at": "2026-11-30T05:23:15Z",
  "accounts_ok": [
+  "Lingling_Wei",
   "TheRundownAI",
-  "ZichenWanghere",
   "bcherny",
   "elonmusk",
   "realDonaldTrump",
   "simonw",
+  "swyx",
   "thsottiaux"
  ],
  "errors": [
-  "@swyx: all instances failed",
-  "@Lingling_Wei: all instances failed"
+  "@ZichenWanghere: all instances failed"
  ],
  "count": 178,
  "items": [
@@ -23,6 +23,15 @@
    "url": "https://nitter.kareem.one/elonmusk/status/2127266074580426900#m",
    "ts": 1796014729,
    "id": "2127266074580426900#m"
+  },
+  {
+   "handle": "swyx",
+   "name": "swyx",
+   "author": "@swyx",
+   "text": "wild Jared Sleeper (@JaredSleeper) As of yesterday, Google seems to have the largest share of spend on OpenRouter. This is the third frontier lab leadership change since the summer, and a really impressive come-from-behind on @GoogleDeepMind 's part. — https://nitter.kareem.one/JaredSleeper/status/2127103164960616589#m",
+   "url": "https://nitter.kareem.one/swyx/status/2127263202841182681#m",
+   "ts": 1796014044,
+   "id": "2127263202841182681#m"
   },
   {
    "handle": "Lingling_Wei",
@@ -572,15 +581,6 @@
    "url": "https://nitter.kareem.one/TheRundownAI/status/2126277637156773970#m",
    "ts": 1795779067,
    "id": "2126277637156773970#m"
-  },
-  {
-   "handle": "swyx",
-   "name": "swyx",
-   "author": "@swyx",
-   "text": "beating cursor and t3code on day 0. strong start Mitchell Hashimoto (@mitchellh) Rex is live in the App Store. It requires a Rex Server running on another device so maybe a hint that a full public release is imminent… in the meantime enjoy the startup animation and screenshots. 😎 apps.apple.com/us/app/rex-by… — https://nitter.kareem.one/mitchellh/status/2126047712596631876#m",
-   "url": "https://nitter.kareem.one/swyx/status/2126201671026180469#m",
-   "ts": 1795760955,
-   "id": "2126201671026180469#m"
   },
   {
    "handle": "swyx",
