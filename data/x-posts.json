@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-30T02:28:02Z",
+ "generated_at": "2026-11-30T02:39:35Z",
  "accounts_ok": [
+  "Lingling_Wei",
   "TheRundownAI",
-  "ZichenWanghere",
   "bcherny",
   "elonmusk",
   "realDonaldTrump",
@@ -11,10 +11,28 @@
   "thsottiaux"
  ],
  "errors": [
-  "@Lingling_Wei: all instances failed"
+  "@ZichenWanghere: all instances failed"
  ],
  "count": 178,
  "items": [
+  {
+   "handle": "swyx",
+   "name": "swyx",
+   "author": "@swyx",
+   "text": "tweeting this chart on thanksgiving week is wild. semi (@SemioticRivalry) I haven't seen anyone discuss how crazy this graph is. This capabilities vs revenue trend is pretty consistent over a few years, yet Wall Street buyside thinks that it very suddenly goes horizontal in 2027. If you disagree, you should probably buy AI stocks immediately! — https://nitter.kareem.one/SemioticRivalry/status/2127122734761332941#m",
+   "url": "https://nitter.kareem.one/swyx/status/2127227032551792874#m",
+   "ts": 1796005421,
+   "id": "2127227032551792874#m"
+  },
+  {
+   "handle": "Lingling_Wei",
+   "name": "Lingling Wei",
+   "author": "@Lingling_Wei",
+   "text": "Xi has amassed more personal power than any Chinese leader since Mao Zedong, elevating him to among the most formidable leaders on the world stage. But the purges that has solidified Xi’s grip—and struck so much fear into the Chinese government that key parts of it have become reluctant to act. “The fear is unmistakable.” wsj.com/world/china/xi-jinpi… Link Xi Jinping Has Made His Government Afraid to Govern The leader’s purges have struck so much fear into Chinese officials that they’re reluctant to act, even on the most pressing issues wsj.com",
+   "url": "https://nitter.kareem.one/Lingling_Wei/status/2127226321176563909#m",
+   "ts": 1796005251,
+   "id": "2127226321176563909#m"
+  },
   {
    "handle": "simonw",
    "name": "Simon Willison",
@@ -646,15 +664,6 @@
    "id": "2125780941373419765#m"
   },
   {
-   "handle": "swyx",
-   "name": "swyx",
-   "author": "@swyx",
-   "text": "Sensational talk on Gemini 4's post training by @melvinjohnsonp Watch it and it's no surprise the Gemini 4 series (esp Gemini 4 Neon) is sooooo good. Also... I find it crazy Melvin didn't even mention Neon in the talk! So all of this was said knowing there was another element coming! 🧵",
-   "url": "https://nitter.kareem.one/mrdbourke/status/2125770995097371070#m",
-   "ts": 1795658274,
-   "id": "2125770995097371070#m"
-  },
-  {
    "handle": "TheRundownAI",
    "name": "The Rundown AI",
    "author": "@TheRundownAI",
@@ -1283,15 +1292,6 @@
    "url": "https://nitter.kareem.one/anissagardizy8/status/2122796624082612339#m",
    "ts": 1794949129,
    "id": "2122796624082612339#m"
-  },
-  {
-   "handle": "Lingling_Wei",
-   "name": "Lingling Wei",
-   "author": "@Lingling_Wei",
-   "text": "gift link wsj.com/world/china/alice-hu… Link Alice Huang’s Husband Built a Data-Center Empire Backed by the Chinese State Kang Wei developed the business while his wife was involved with Nvidia’s then-CEO. wsj.com Lingling Wei 魏玲灵 (@Lingling_Wei) While Alice Huang was cultivating a personal relationship with Jensen Huang, her husband was involved in building billions of dollars' worth of data-center capacity in China. The two tracks run side by side for years. wsj.com/world/china/alice-hu… via @WSJ Link Alice Huang’s Husband Built a Data-Center Empire Backed by the Chinese State Kang Wei developed the business while his wife was involved with Nvidia’s then-CEO. wsj.com — https://nitter.kareem.one/Lingling_Wei/status/2122517110874140702#m",
-   "url": "https://nitter.kareem.one/lrozen/status/2122517507672256682#m",
-   "ts": 1794882582,
-   "id": "2122517507672256682#m"
   },
   {
    "handle": "bcherny",
