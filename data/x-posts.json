@@ -1,20 +1,29 @@
 {
- "generated_at": "2026-11-30T00:52:16Z",
+ "generated_at": "2026-11-30T01:05:21Z",
  "accounts_ok": [
-  "Lingling_Wei",
   "TheRundownAI",
   "ZichenWanghere",
   "bcherny",
   "elonmusk",
   "realDonaldTrump",
+  "simonw",
   "swyx",
   "thsottiaux"
  ],
  "errors": [
-  "@simonw: all instances failed"
+  "@Lingling_Wei: all instances failed"
  ],
  "count": 178,
  "items": [
+  {
+   "handle": "simonw",
+   "name": "Simon Willison",
+   "author": "@simonw",
+   "text": "This conversation was a ton of fun! We talked coding agents, Deep Blue, vibe game development, AI-assisted security research, recursive self-improvement, and snuck in an update on kākāpō breeding season Lenny Rachitsky (@lennysan) Simon Willison ( @simonw ) has been a software engineer for 27 years. In the last 6 months, 98% of his code was written by AI. Yet he’s never worked harder—or felt more intellectually exhausted. In his second visit to the podcast, we discuss: 🔸 \"Deep Blue\": the existential angst hitting engineers and mathematicians 🔸 \"AI mania\": the can’t-put-the-AI-down state he’s in right now 🔸 Why every engineer now needs a marketing co-founder 🔸 Why prompt injection might actually be solved 🔸 How AI cracked game development, and the one-line prompt for vibe coding your first game Listen now 👇 inv.kareem.one/izuAcwXLDso Link Coding is solved: Now what do we do? | Simon Willison Simon Willison’s first visit to the podcast was a crowd favorite, a... youtube.com — https://nitter.kareem.one/lennysan/status/2127139254367338638#m",
+   "url": "https://nitter.kareem.one/simonw/status/2127200261739618540#m",
+   "ts": 1795999038,
+   "id": "2127200261739618540#m"
+  },
   {
    "handle": "elonmusk",
    "name": "Elon Musk",
@@ -41,6 +50,15 @@
    "url": "https://nitter.kareem.one/elonmusk/status/2127188426923331619#m",
    "ts": 1795996216,
    "id": "2127188426923331619#m"
+  },
+  {
+   "handle": "simonw",
+   "name": "Simon Willison",
+   "author": "@simonw",
+   "text": "\"These tools are giving me jetpacks. You’d have thought they’d be making my work easier. I’m finding the exact opposite. I've never felt so challenged intellectually, and I am working so much harder now. Just everything is difficult. And I realized it's because all of the easy stuff is done. To use a term that LLMs love, all of the decisions I make are now load-bearing decisions. All that is left is the hard stuff. It’s exhausting.\" @simonw Video Lenny Rachitsky (@lennysan) Simon Willison ( @simonw ) has been a software engineer for 27 years. In the last 6 months, 98% of his code was written by AI. Yet he’s never worked harder—or felt more intellectually exhausted. In his second visit to the podcast, we discuss: 🔸 \"Deep Blue\": the existential angst hitting engineers and mathematicians 🔸 \"AI mania\": the can’t-put-the-AI-down state he’s in right now 🔸 Why every engineer now needs a marketing co-founder 🔸 Why prompt injection might actually be solved 🔸 How AI cracked game development, and the one-line prompt for vibe coding your first game Listen now 👇 inv.kareem.one/izuAcwXLDso Link Coding is solved: Now what do we do? | Simon Willison Simon Willison’s first visit to the podcast was a crowd favorite, a... youtube.com — https://nitter.kareem.one/lennysan/status/2127139254367338638#m",
+   "url": "https://nitter.kareem.one/lennysan/status/2127183361907245554#m",
+   "ts": 1795995009,
+   "id": "2127183361907245554#m"
   },
   {
    "handle": "elonmusk",
@@ -1166,24 +1184,6 @@
    "url": "https://nitter.kareem.one/thsottiaux/status/2124277855131664869#m",
    "ts": 1795302282,
    "id": "2124277855131664869#m"
-  },
-  {
-   "handle": "simonw",
-   "name": "Simon Willison",
-   "author": "@simonw",
-   "text": "Here's the full comparison grid for Gemini 4 Carbon, Neon and Hydrogen across all of their reasoning levels static.simonwillison.net/sta…",
-   "url": "https://nitter.kareem.one/simonw/status/2124223349769609407#m",
-   "ts": 1795289287,
-   "id": "2124223349769609407#m"
-  },
-  {
-   "handle": "simonw",
-   "name": "Simon Willison",
-   "author": "@simonw",
-   "text": "Gemini 4 tip: the difference between Gemini 4 Hydrogen on \"high\" thinking effort and that same model on \"xhigh\" is VERY significant Here's the high v.s. the xhigh pelican - high cost 3.99 cents and used 5,311 output tokens, xhigh cost 23.61 cents and used 31,477 output tokens",
-   "url": "https://nitter.kareem.one/simonw/status/2124217876777464269#m",
-   "ts": 1795287982,
-   "id": "2124217876777464269#m"
   },
   {
    "handle": "thsottiaux",
