@@ -1,8 +1,6 @@
 {
- "generated_at": "2026-11-30T23:17:09Z",
+ "generated_at": "2026-11-30T23:29:56Z",
  "accounts_ok": [
-  "Lingling_Wei",
-  "TheRundownAI",
   "ZichenWanghere",
   "bcherny",
   "elonmusk",
@@ -11,9 +9,21 @@
   "swyx",
   "thsottiaux"
  ],
- "errors": [],
+ "errors": [
+  "@Lingling_Wei: all instances failed",
+  "@TheRundownAI: all instances failed"
+ ],
  "count": 178,
  "items": [
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "Banger 😂 RandomSprint🧭 (@RandomSprint) Honey, what are the kids' social security numbers? An African prince wants to give them money. No, it's real. He made a fortune in America. Tons of stuff. Banking. Rockets. Flying cars. I promise. It's real. The President set it up for our kids. — https://nitter.kareem.one/RandomSprint/status/2127381477792854127#m",
+   "url": "https://nitter.kareem.one/elonmusk/status/2127541454490730841#m",
+   "ts": 1796080385,
+   "id": "2127541454490730841#m"
+  },
   {
    "handle": "swyx",
    "name": "swyx",
@@ -535,15 +545,6 @@
    "url": "https://nitter.kareem.one/swyx/status/2126892227586863557#m",
    "ts": 1795925597,
    "id": "2126892227586863557#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "How come MacKenzie Bezos didn't end world hunger???? She doesn't even have a company to run to distract her",
-   "url": "https://nitter.kareem.one/GenericSnarky/status/2126883598942851568#m",
-   "ts": 1795923540,
-   "id": "2126883598942851568#m"
   },
   {
    "handle": "ZichenWanghere",
