@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T00:17:57Z",
+ "generated_at": "2026-11-30T00:52:16Z",
  "accounts_ok": [
   "Lingling_Wei",
   "TheRundownAI",
@@ -7,13 +7,23 @@
   "bcherny",
   "elonmusk",
   "realDonaldTrump",
-  "simonw",
   "swyx",
   "thsottiaux"
  ],
- "errors": [],
+ "errors": [
+  "@simonw: all instances failed"
+ ],
  "count": 178,
  "items": [
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "🚨 ROUTINE GREATNESS A Falcon 9 just sent 11,000 pounds of cargo to the International Space Station. Then it flew itself back and landed upright in Florida, seven and a half minutes after liftoff. This booster has now flown NINE times. Remember when the experts said reusable rockets were a fantasy? Now landing one is so normal it barely makes the news. That's what American engineering looks like when someone is actually allowed to build. Elon and SpaceX keep making the impossible boring. America is winning space, and it isn't close. SpaceX (@SpaceX) Falcon 9’s first stage lands at LZ-40 Video — https://nitter.kareem.one/SpaceX/status/2127069024223703375#m",
+   "url": "https://nitter.kareem.one/GuntherEagleman/status/2127192031801799112#m",
+   "ts": 1795997076,
+   "id": "2127192031801799112#m"
+  },
   {
    "handle": "elonmusk",
    "name": "Elon Musk",
@@ -108,28 +118,10 @@
    "handle": "elonmusk",
    "name": "Elon Musk",
    "author": "@elonmusk",
-   "text": "😂 Elon Musk (@elonmusk) Connecting @SpaceX Colossus 2 to TVA at half a megavolt! ⚡️ This will provide almost a gigawatt of additional power. Video — https://nitter.kareem.one/elonmusk/status/2127108500866126131#m",
-   "url": "https://nitter.kareem.one/elonmusk/status/2127136700820238827#m",
-   "ts": 1795983884,
-   "id": "2127136700820238827#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
    "text": "Video",
    "url": "https://nitter.kareem.one/alananewhouse/status/2127135695940509738#m",
    "ts": 1795983644,
    "id": "2127135695940509738#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "ELON MUSK: “A lot of people believe that the earth can't sustain this level of human population, which is utterly untrue. It may seem in a crowded city that there are a lot of people, but actually if you look down on an airplane and , am I over a person at any given point in time when you're on an airplane? The answer is 99.9% of the time, no. Like if you flew from LA to New York and say your job is to drop a ball on someone and hit them, you would fail. So, all of the humans on earth can fit on one floor in the city of New York. The cross-sectional area of all humans, 8 billion humans, is small. So, we have this totally wrong idea that the earth is overpopulated when in fact it is underpopulated.” Video Elon Musk (@elonmusk) Not accurate. You can fit all humans on Earth in the city of New York. There is plenty of room. There are vast stretches of land with amazing beaches, great weather and no people. You can just look on Google and zoom in on the coastline. What you can’t do is give everyone a beach house within work distance of LA, for example, which is why Malibu is so expensive. Go further up the California coast and there is plenty of room. — https://nitter.kareem.one/elonmusk/status/2127122775810949552#m",
-   "url": "https://nitter.kareem.one/cb_doge/status/2127127345656111212#m",
-   "ts": 1795981653,
-   "id": "2127127345656111212#m"
   },
   {
    "handle": "ZichenWanghere",
@@ -148,6 +140,15 @@
    "url": "https://nitter.kareem.one/KanekoaTheGreat/status/2127104198395445718#m",
    "ts": 1795976135,
    "id": "2127104198395445718#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "Falcon 9 launches its fifth @northropgrumman Cygnus cargo mission to the @Space_Station",
+   "url": "https://nitter.kareem.one/SpaceX/status/2127103736019566868#m",
+   "ts": 1795976025,
+   "id": "2127103736019566868#m"
   },
   {
    "handle": "elonmusk",
