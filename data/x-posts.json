@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-30T08:12:04Z",
+ "generated_at": "2026-11-30T08:29:19Z",
  "accounts_ok": [
+  "Lingling_Wei",
   "TheRundownAI",
   "ZichenWanghere",
-  "bcherny",
   "elonmusk",
   "realDonaldTrump",
   "simonw",
@@ -11,7 +11,7 @@
   "thsottiaux"
  ],
  "errors": [
-  "@Lingling_Wei: all instances failed"
+  "@bcherny: all instances failed"
  ],
  "count": 178,
  "items": [
@@ -545,15 +545,6 @@
    "url": "https://nitter.kareem.one/zhi_wang52796/status/2126396666332770755#m",
    "ts": 1795807446,
    "id": "2126396666332770755#m"
-  },
-  {
-   "handle": "swyx",
-   "name": "swyx",
-   "author": "@swyx",
-   "text": "google has a new tibo, spawning just as neon is the hottest frontier model in the world. banked resets and all this is a completely revitalized GDM unlike which we have not seen since basically Gemini 2.5 in my memory. writeup coming @latentspacepod but basically the # of frontier and near-frontier labs has ~doubled every year since 2023 and that’s by far the biggest existence disproof that the bitter lesson is the sole determinant of ai industrial economics. @saranormous calls it model neurodiversity and basically its the single most impt macro factor driving the life/death of agent labs and ai engineering. Eliza Huang (@eliza_huang) wow, didn’t expect a hello world to hit 50k+ views and take me past 1k followers 🥹 to give thanks: i’m cooking up banked reset & fixing papercuts 🧚🏻‍♀️ how can @antigravity be improved? — https://nitter.kareem.one/eliza_huang/status/2125509510630678798#m",
-   "url": "https://nitter.kareem.one/swyx/status/2126352854394790172#m",
-   "ts": 1795797000,
-   "id": "2126352854394790172#m"
   },
   {
    "handle": "TheRundownAI",
@@ -1337,6 +1328,15 @@
    "url": "https://nitter.kareem.one/bcherny/status/2119873095129550880#m",
    "ts": 1794252105,
    "id": "2119873095129550880#m"
+  },
+  {
+   "handle": "swyx",
+   "name": "swyx",
+   "author": "@swyx",
+   "text": "Voice mode in Antigravity powered by the Gemini Live model is here!🎤🚀 It started as a quick prototype after catching up with @kevinhou22 at the @aiDotEngineer speaker’s lounge Seeing dogfooders across product, marketing, and engineering jumping into hour+ long sessions internally has been amazing! We’re really entering the world of Jarvis🤖. Lots of exciting research and product investments on our end coming . DM is open for feedback!!! Kevin Hou (@kevinhou22) Today’s launch: voice mode in antigravity 🗣️ Talk to your agents naturally and even interrupt to steer. You might even find yourself saying thank you :) Let us know what you think — DMs always open Video — https://nitter.kareem.one/kevinhou22/status/2118777476885389424#m",
+   "url": "https://nitter.kareem.one/valeriawu_/status/2118843884822470983#m",
+   "ts": 1794006723,
+   "id": "2118843884822470983#m"
   },
   {
    "handle": "bcherny",
