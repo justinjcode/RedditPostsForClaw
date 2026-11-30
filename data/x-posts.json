@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-11-30T03:26:08Z",
+ "generated_at": "2026-11-30T03:40:59Z",
  "accounts_ok": [
-  "Lingling_Wei",
+  "TheRundownAI",
   "ZichenWanghere",
   "bcherny",
   "elonmusk",
@@ -11,7 +11,7 @@
   "thsottiaux"
  ],
  "errors": [
-  "@TheRundownAI: all instances failed"
+  "@Lingling_Wei: all instances failed"
  ],
  "count": 178,
  "items": [
@@ -32,6 +32,15 @@
    "url": "https://nitter.kareem.one/Lingling_Wei/status/2127226321176563909#m",
    "ts": 1796005251,
    "id": "2127226321176563909#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "Grok Bot likes every story and post it sees on Facebook, Instagram, and LinkedIn on my behalf. Now I can delete those apps from my phone and stop them from tracking me. All my friends and I are happy and satisfied.",
+   "url": "https://nitter.kareem.one/satofishi/status/2127216632137470384#m",
+   "ts": 1796002941,
+   "id": "2127216632137470384#m"
   },
   {
    "handle": "elonmusk",
@@ -1607,15 +1616,6 @@
    "url": "https://nitter.kareem.one/bunjavascript/status/2110692261508079721#m",
    "ts": 1792063224,
    "id": "2110692261508079721#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "I sometimes wonder if part of the reason late-stage Rome was sacked was because they couldn’t get a permit in time to marshal the legions",
-   "url": "https://nitter.kareem.one/elonmusk/status/2067668243985137664#m",
-   "ts": 1781805499,
-   "id": "2067668243985137664#m"
   }
  ]
 }
