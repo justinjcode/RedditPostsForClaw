@@ -1,17 +1,18 @@
 {
- "generated_at": "2026-11-30T16:39:26Z",
+ "generated_at": "2026-11-30T16:51:01Z",
  "accounts_ok": [
   "Lingling_Wei",
-  "TheRundownAI",
   "ZichenWanghere",
-  "bcherny",
   "elonmusk",
   "realDonaldTrump",
   "simonw",
   "swyx",
   "thsottiaux"
  ],
- "errors": [],
+ "errors": [
+  "@bcherny: all instances failed",
+  "@TheRundownAI: all instances failed"
+ ],
  "count": 178,
  "items": [
   {
@@ -22,6 +23,15 @@
    "url": "https://nitter.kareem.one/WSJ/status/2127432353303728142#m",
    "ts": 1796054373,
    "id": "2127432353303728142#m"
+  },
+  {
+   "handle": "Lingling_Wei",
+   "name": "Lingling Wei",
+   "author": "@Lingling_Wei",
+   "text": "The @WSJ has an excellent series on \"the Economics of Growing Old\" that I have been encouraging people to check out. Even if elder care is not yet on your radar, it is worth your time: wsj.com/personal-finance/the… Link The Economics of Growing Old Older people are the new center of gravity in the American economy, and they’re changing everything we know about aging. wsj.com",
+   "url": "https://nitter.kareem.one/meridithmcgraw/status/2127432189306441892#m",
+   "ts": 1796054334,
+   "id": "2127432189306441892#m"
   },
   {
    "handle": "elonmusk",
@@ -1282,15 +1292,6 @@
    "url": "https://nitter.kareem.one/AaronBack/status/2123050067359895724#m",
    "ts": 1795009555,
    "id": "2123050067359895724#m"
-  },
-  {
-   "handle": "Lingling_Wei",
-   "name": "Lingling Wei",
-   "author": "@Lingling_Wei",
-   "text": "Xi Jinping returns the favor that Trump afforded him earlier this year at Joint Base Andrews — greeting Trump on the tarmac in Shenzhen: Jack Posobiec (@JackPosobiec) BREAKING: Xi Jinping personally greets President Trump at Air Force One in Shenzhen, China with massive fanfare @RealAmVoice @HumanEvents Video — https://nitter.kareem.one/JackPosobiec/status/2122980240674988381#m",
-   "url": "https://nitter.kareem.one/JulianGewirtz/status/2123021799784919349#m",
-   "ts": 1795002815,
-   "id": "2123021799784919349#m"
   },
   {
    "handle": "Lingling_Wei",
