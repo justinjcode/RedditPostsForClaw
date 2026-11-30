@@ -1,18 +1,17 @@
 {
- "generated_at": "2026-11-30T17:22:25Z",
+ "generated_at": "2026-11-30T17:27:29Z",
  "accounts_ok": [
+  "Lingling_Wei",
   "TheRundownAI",
   "ZichenWanghere",
+  "bcherny",
   "elonmusk",
   "realDonaldTrump",
   "simonw",
+  "swyx",
   "thsottiaux"
  ],
- "errors": [
-  "@swyx: all instances failed",
-  "@bcherny: all instances failed",
-  "@Lingling_Wei: all instances failed"
- ],
+ "errors": [],
  "count": 178,
  "items": [
   {
@@ -70,6 +69,15 @@
    "id": "2127427450988892245#m"
   },
   {
+   "handle": "swyx",
+   "name": "swyx",
+   "author": "@swyx",
+   "text": "It's been fascinating watching how established companies adapt to the AI era. @swyx has been tweeting about how certain SaaS companies are \"refounding\" (e.g. Zapier, HubSpot), but @canva had the resources to build their own models — not so much a refounding as a recentering perhaps. It'll be interesting to see if that helps Canva gain momentum again. As I note in this piece, I'm one of many former Canva users who now relies on tools like Claude Design for most of my graphics work. But I like this direction for Canva; even tho they're middling at the moment in image model benchmarks, they have the user data and evals to quickly become a leader. Check out my post, incl interview with Canva's head of AI research. latent.space/p/canva/",
+   "url": "https://nitter.kareem.one/ricmac/status/2127425821895700536#m",
+   "ts": 1796052816,
+   "id": "2127425821895700536#m"
+  },
+  {
    "handle": "TheRundownAI",
    "name": "The Rundown AI",
    "author": "@TheRundownAI",
@@ -86,6 +94,15 @@
    "url": "https://nitter.kareem.one/TheRundownAI/status/2127424977792028869#m",
    "ts": 1796052615,
    "id": "2127424977792028869#m"
+  },
+  {
+   "handle": "Lingling_Wei",
+   "name": "Lingling Wei",
+   "author": "@Lingling_Wei",
+   "text": "WSJ has done a good job. When it comes to China, you can’t go without reading the WSJ. Xi Jinping has amassed more personal power than any Chinese leader since Mao Zedong. But the purges that have solidified his grip have also left his government afraid to act. wsj.com/world/china/xi-jinpi… @WSJ 🎁 Link Xi Jinping Has Made His Government Afraid to Govern The leader’s purges have struck so much fear into Chinese officials that they’re reluctant to act, even on the most pressing issues. wsj.com",
+   "url": "https://nitter.kareem.one/Bunyamin_Atmaca/status/2127422372093350076#m",
+   "ts": 1796051993,
+   "id": "2127422372093350076#m"
   },
   {
    "handle": "elonmusk",
@@ -626,15 +643,6 @@
    "url": "https://nitter.kareem.one/swyx/status/2126522235334832346#m",
    "ts": 1795837384,
    "id": "2126522235334832346#m"
-  },
-  {
-   "handle": "swyx",
-   "name": "swyx",
-   "author": "@swyx",
-   "text": "AI.Engineer (@aiDotEngineer) 1M views. Time to rethink your Claude Code setup. @lydiahallie of @AnthropicAI on what to remove from CLAUDE.md, what permissions should enforce, and how agents can verify their work. Welcome to the club, Lydia. inv.kareem.one/vlfCjWuv4es — https://nitter.kareem.one/aiDotEngineer/status/2125001456105517122#m",
-   "url": "https://nitter.kareem.one/swyx/status/2126522209619624047#m",
-   "ts": 1795837378,
-   "id": "2126522209619624047#m"
   },
   {
    "handle": "swyx",
@@ -1283,15 +1291,6 @@
    "url": "https://nitter.kareem.one/thsottiaux/status/2123612433923051976#m",
    "ts": 1795143633,
    "id": "2123612433923051976#m"
-  },
-  {
-   "handle": "Lingling_Wei",
-   "name": "Lingling Wei",
-   "author": "@Lingling_Wei",
-   "text": "Heard on the Street: Nvidia's interim CEO has a daunting job. She also has a tremendous head start.",
-   "url": "https://nitter.kareem.one/AaronBack/status/2123050067359895724#m",
-   "ts": 1795009555,
-   "id": "2123050067359895724#m"
   },
   {
    "handle": "Lingling_Wei",
