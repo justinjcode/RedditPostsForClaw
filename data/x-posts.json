@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-30T04:47:59Z",
+ "generated_at": "2026-11-30T04:56:28Z",
  "accounts_ok": [
+  "Lingling_Wei",
   "TheRundownAI",
-  "ZichenWanghere",
   "bcherny",
   "elonmusk",
   "realDonaldTrump",
@@ -11,10 +11,19 @@
   "thsottiaux"
  ],
  "errors": [
-  "@Lingling_Wei: all instances failed"
+  "@ZichenWanghere: all instances failed"
  ],
  "count": 178,
  "items": [
+  {
+   "handle": "Lingling_Wei",
+   "name": "Lingling Wei",
+   "author": "@Lingling_Wei",
+   "text": "Xi Jinping has amassed more personal power than any Chinese leader since Mao Zedong. But the purges that have solidified his grip have also left his government afraid to act. on.wsj.com/4Ct10mI Link Xi Jinping Has Made His Government Afraid to Govern The leader’s purges have struck so much fear into Chinese officials that they’re reluctant to act, even on the most pressing issues wsj.com",
+   "url": "https://nitter.kareem.one/WSJ/status/2127259870864789602#m",
+   "ts": 1796013250,
+   "id": "2127259870864789602#m"
+  },
   {
    "handle": "swyx",
    "name": "swyx",
@@ -1301,15 +1310,6 @@
    "url": "https://nitter.kareem.one/Lingling_Wei/status/2122800712094773701#m",
    "ts": 1794950104,
    "id": "2122800712094773701#m"
-  },
-  {
-   "handle": "Lingling_Wei",
-   "name": "Lingling Wei",
-   "author": "@Lingling_Wei",
-   "text": "NEW: SEC Is Probing Nvidia Amid Departure of CEO Jensen Huang The civil investigation adds to the crisis facing Nvidia, whose shares have fallen more than 10% since Huang was ousted. w/ @davidamichaels and @RWhelanWSJ for @WSJ More: wsj.com/business/sec-is-prob… Link Exclusive | SEC Is Probing Nvidia Amid Departure of CEO Jensen Huang The regulator’s civil probe is looking at whether the company violated investor-disclosure laws. wsj.com",
-   "url": "https://nitter.kareem.one/anissagardizy8/status/2122796624082612339#m",
-   "ts": 1794949129,
-   "id": "2122796624082612339#m"
   },
   {
    "handle": "bcherny",
