@@ -1,20 +1,362 @@
 {
- "generated_at": "2026-12-01T02:46:35Z",
+ "generated_at": "2026-12-01T20:01:52Z",
  "accounts_ok": [
+  "Lingling_Wei",
   "TheRundownAI",
   "ZichenWanghere",
   "bcherny",
   "elonmusk",
   "realDonaldTrump",
-  "simonw",
   "swyx",
   "thsottiaux"
  ],
  "errors": [
-  "@Lingling_Wei: all instances failed"
+  "@simonw: all instances failed"
  ],
- "count": 178,
+ "count": 179,
  "items": [
+  {
+   "handle": "TheRundownAI",
+   "name": "The Rundown AI",
+   "author": "@TheRundownAI",
+   "text": "NEW: Nvidia unveiled Kyber Galaxy, a version of its Vera Rubin AI servers for data centers in orbit, co-designed with SpaceX for its solar-powered satellites.",
+   "url": "https://nitter.kareem.one/TheRundownAI/status/2127853308606140622#m",
+   "ts": 1796154737,
+   "id": "2127853308606140622#m"
+  },
+  {
+   "handle": "swyx",
+   "name": "swyx",
+   "author": "@swyx",
+   "text": "ok i know im kind of late to the bandwagon but holy shit gemini neon is the best performance engineer i've ever seen. fast, knowledgeable, comprehensive. 2 prompts: - \"find speed issues\" - \"fix for perf and perceived perf\" and its basically unlimited for $200/mo lol. only gripe i have is CUA is still kinda ass compared to Codex",
+   "url": "https://nitter.kareem.one/swyx/status/2127851987467444559#m",
+   "ts": 1796154422,
+   "id": "2127851987467444559#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "The New York Times is pure propaganda Captain Eli (@TheCaptainEli) The New York Times built an entire column on a funding decision Elon never made. Nicholas Kristof's November 28 column says Elon \"slashed humanitarian aid\" and that he found \"the graveyards filling because of his recklessness.\" The heart of the piece is a maternity clinic in Halbul that closed after the US stopped funding the UN Population Fund. So who stopped it? The State Department, on May 8, 2025, under the Kemp-Kasten amendment. That's a 1985 law presidents have used to withhold UNFPA money in 20 of the past 41 fiscal years, according to KFF. Trump did the exact same thing in his first term, years before anyone had heard of DOGE. Then Congress permanently canceled the money in the July 2025 rescissions package. Elon had already left the White House in May. Kristof also skips the people who actually run South Sudan. A UN human rights commission reported in September 2025 that the government took in more than $23 billion from oil exports between 2011 and 2024, while clinics went without basics and people went hungry. The report's title is \"Plundering a Nation.\" Not one of those rulers gets called reckless in the Times. The American who never had a vote on a single budget line does. He even concedes nobody knows the real toll, then leans on a model estimate of 780,000 deaths anyway. A guess dressed up as a body count. Elon answered him this morning: \"By his own math, he murders hundreds of children per day b",
+   "url": "https://nitter.kareem.one/elonmusk/status/2127825665865191718#m",
+   "ts": 1796148146,
+   "id": "2127825665865191718#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "Construction update for @Tesla ’s new $10 billion solar manufacturing plant in Texas. Tesla also plans to build a $3 billion polysilicon refinery nearby, which will help the company build a vertically integrated solar manufacturing supply chain in America. Pretty amazing how many huge projects Tesla and SpaceX have underway in Texas right now. S.E. Robinson, Jr. (@SERobinsonJr) TESLA CRYSTAL SUN: Fort Bend County, TX - November 28th, 2026 It was a beautiful windy day at Tesla's $10.1 billion Project Crystal Sun solar-cell and panel factory in Fort Bend County, Texas. Earthworks continue as the main clearings expand and become leveled for future foundation work. Of note, last week news dropped that Tesla has proposed a $3.1 billion polysilicon plant in Nueces County near Robstown, TX. This is right down the highway from the Tesla Lithium Refinery. Polysilicon is the ultra-high-purity silicon used to make solar cells and is the \"upstream component\" of Tesla’s domestic solar manufacturing. Vertical Integration! Please subscribe here and to my YouTube channel to support the content. Thank you and enjoy! Video — https://nitter.kareem.one/SERobinsonJr/status/2127816117729083658#m",
+   "url": "https://nitter.kareem.one/SawyerMerritt/status/2127824424908865788#m",
+   "ts": 1796147850,
+   "id": "2127824424908865788#m"
+  },
+  {
+   "handle": "TheRundownAI",
+   "name": "The Rundown AI",
+   "author": "@TheRundownAI",
+   "text": "RELEASED: Google DeepMind introduced CellGemma, an open AI model that forecasts how a drug will change a human cell. Tests have already backed one of its cancer predictions: in lab-grown cells, an immune-cell therapy wiped out thyroid cancer cells pretreated with drugs CellGemma picked. The picks came from over a million simulations covering 15,000 drugs and nearly 20,000 human genes. Video",
+   "url": "https://nitter.kareem.one/TheRundownAI/status/2127821148641546315#m",
+   "ts": 1796147069,
+   "id": "2127821148641546315#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "TESLA CRYSTAL SUN: Fort Bend County, TX - November 28th, 2026 It was a beautiful windy day at Tesla's $10.1 billion Project Crystal Sun solar-cell and panel factory in Fort Bend County, Texas. Earthworks continue as the main clearings expand and become leveled for future foundation work. Of note, last week news dropped that Tesla has proposed a $3.1 billion polysilicon plant in Nueces County near Robstown, TX. This is right down the highway from the Tesla Lithium Refinery. Polysilicon is the ultra-high-purity silicon used to make solar cells and is the \"upstream component\" of Tesla’s domestic solar manufacturing. Vertical Integration! Please subscribe here and to my YouTube channel to support the content. Thank you and enjoy! Video",
+   "url": "https://nitter.kareem.one/SERobinsonJr/status/2127816117729083658#m",
+   "ts": 1796145870,
+   "id": "2127816117729083658#m"
+  },
+  {
+   "handle": "TheRundownAI",
+   "name": "The Rundown AI",
+   "author": "@TheRundownAI",
+   "text": "NEW: Tacit introduced headphones that let people write and prompt AI by mouthing words, with no sound or typing. The earcups use radio waves to follow the wearer's lips, jaw and tongue. The first pairs cost $499 and ship in fall 2027 in the U.S., pending FCC approval. Video",
+   "url": "https://nitter.kareem.one/TheRundownAI/status/2127809017699242008#m",
+   "ts": 1796144177,
+   "id": "2127809017699242008#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "Elon Musk explains how Rome forgot how to build aqueducts, how Asimov's Foundation inspired him to preserve humanity's knowledge in space, how Constantinople's scrolls sparked the Renaissance, and why we must reach the stars before the next dark age: \"Right now, we're at peak civilization, at least from a technological standpoint... But there's always some chance of a major natural disaster or a world war... or some superintelligence goes wrong and destroys us all. It's not 0% probability.\" \"At one point Rome could build these incredible structures, aqueducts... and then they forgot how to do all these things. We had 500 years there of floundering in mud. That's a long time.\" \"If you knew there's going to be a dark age, what actions could you take to shorten the dark age?... That's why I think we probably want to take... all the knowledge of Earth and preserve it in some way on the Moon, on Mars, and in deep space.\" \"With the fall of Constantinople... a whole bunch of scholars came to Western Europe and brought a bunch of scrolls with them. That's part of what ushered in the Renaissance.\" \"We need to maximize the future light cone of consciousness on this upcycle. Not have to wait for some potential future upcycle, which may or may not happen. I think we need to strike while the iron's hot.\" Full interview: nitter.kareem.one/tabletmag/status/21277… Video Tablet Magazine (@tabletmag) Everyone is asking what artificial intelligence will become. But what about us? In the premier",
+   "url": "https://nitter.kareem.one/KanekoaTheGreat/status/2127803701922529577#m",
+   "ts": 1796142909,
+   "id": "2127803701922529577#m"
+  },
+  {
+   "handle": "Lingling_Wei",
+   "name": "Lingling Wei",
+   "author": "@Lingling_Wei",
+   "text": "\"Megaspeed, the Singapore firm once controlled by Alice Huang and now at the ​centre of a chip-smuggling scandal, recorded $13.3 billion in contracts for Nvidia AI hardware subject to US export controls on China, including transactions with a subsidiary of ‌tech giant Alibaba\"",
+   "url": "https://nitter.kareem.one/alexbward/status/2127794954571497633#m",
+   "ts": 1796140824,
+   "id": "2127794954571497633#m"
+  },
+  {
+   "handle": "TheRundownAI",
+   "name": "The Rundown AI",
+   "author": "@TheRundownAI",
+   "text": "Read more: tech.therundown.ai/p/spacex-… Link SpaceX and Tesla near $4T merger PLUS: Smart contact lenses may be your next wearable tech.therundown.ai",
+   "url": "https://nitter.kareem.one/TheRundownAI/status/2127787631790481853#m",
+   "ts": 1796139078,
+   "id": "2127787631790481853#m"
+  },
+  {
+   "handle": "TheRundownAI",
+   "name": "The Rundown AI",
+   "author": "@TheRundownAI",
+   "text": "Top stories in tech today: - Tesla and SpaceX negotiate record merger - Wearables of the future: smart lenses and bandages - Apple brings back (RED) after a 3-year hiatus - Jensen Huang faces Congress with new controls",
+   "url": "https://nitter.kareem.one/TheRundownAI/status/2127787624257433762#m",
+   "ts": 1796139076,
+   "id": "2127787624257433762#m"
+  },
+  {
+   "handle": "Lingling_Wei",
+   "name": "Lingling Wei",
+   "author": "@Lingling_Wei",
+   "text": "The Nvidia/Megaspeed story is moving fast. I've put everything reported so far into one timeline. It runs from Kang Wei's decade-long ties to Jensen Huang to today's Reuters story on $ 13.3B in Megaspeed contract approvals. The sequence is what matters. Commerce asked Nvidia for its Megaspeed records in May 2025. Nvidia blocked the company a month later but disclosed the block only last month. Over $800M of Nvidia hardware still reached Megaspeed afterward. With Huang and Nvidia's general counsel on the Hill this week, these are the questions I'd put on the record. Full 17-slide timeline on LinkedIn: lnkd.in/p/eBprzNKJ",
+   "url": "https://nitter.kareem.one/MartijnRasser/status/2127786794477314443#m",
+   "ts": 1796138878,
+   "id": "2127786794477314443#m"
+  },
+  {
+   "handle": "Lingling_Wei",
+   "name": "Lingling Wei",
+   "author": "@Lingling_Wei",
+   "text": "The Jensen Huang saga is the moment Washington’s China policy gets truly bipartisan again, in a way Beijing hasn’t had to deal with during Trump’s second term. “Huang’s behavior connects the Democrats’ anti-corruption agenda with the China agenda,” said Evan Medeiros, “raising the profile of Trump’s accommodating position toward China.” wsj.com/world/china/beijing-… Link Beijing Thinks It Has Trump Handled. It’s About to Learn His Limits. Plus, tariff proposals threaten a fragile U.S.-China trade truce, and Xi’s purges have left Chinese officials paralyzed by fear. wsj.com",
+   "url": "https://nitter.kareem.one/Lingling_Wei/status/2127782520070529199#m",
+   "ts": 1796137859,
+   "id": "2127782520070529199#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "Starlink saves lives X Freeze (@XFreeze) Starlink just helped rescuers locate two men stranded overnight in the snow in Kazakhstan, in an area with ZERO mobile coverage Their vehicle became trapped in a snowdrift about 15 km from Bozaygyr in the Akmola region The absence of mobile connectivity made locating the stranded vehicle particularly difficult, but the rescue team had Starlink installed on its own vehicle Using Starlink, rescuers located the two men, reached them in all-terrain vehicles, towed their car out of the snow and brought both men to safety Neither required medical attention Having Starlink installed on emergency response vehicles is proving incredibly valuable in rescue operations across remote areas where conventional communication networks don't reach Starlink saves lives ❤️ — https://nitter.kareem.one/XFreeze/status/2127664365029499378#m",
+   "url": "https://nitter.kareem.one/elonmusk/status/2127773957495595124#m",
+   "ts": 1796135818,
+   "id": "2127773957495595124#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "Earth is very tiny compared to space SpaceX Super Intelligence (@SpaceXSI) The most economically compelling place to put compute will be space. We are excited to partner with NVIDIA to lay the foundation for space-based compute at massive scale. — https://nitter.kareem.one/SpaceXSI/status/2127749329909911850#m",
+   "url": "https://nitter.kareem.one/elonmusk/status/2127769606098219479#m",
+   "ts": 1796134780,
+   "id": "2127769606098219479#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "Performance is significantly higher than a standard Vera Rubin rack. How much higher? You’ll see. X Freeze (@XFreeze) SpaceX and NVIDIA have officially unveiled their jointly developed supercomputer designed to bring Super Intelligence (SI) compute into space at massive scale Meet Kyber Galaxy, a space-qualified computing platform based on NVIDIA's Vera Rubin NVL72 architecture, specifically engineered for orbital data centers. The engineering behind it: • 72 NVIDIA Rubin GPUs and 36 Vera CPUs connected through NVLink as a unified computing system • One-third the size and weight of its terrestrial counterpart • Approximately 500 kg per computing system • Compact, cableless and radiation-tolerant architecture • Automatic recovery from radiation-induced errors • Integrated into 100% solar-powered SpaceX satellites in low Earth orbit • Liquid cooling loops and deployable radiators to dissipate heat into space • The same CUDA software ecosystem across Earth and orbit Elon Musk: \"The most economically compelling place to put compute will be space\" Elon explained that achieving full Starship reusability will enable SpaceX to deploy its Starmind satellites at a previously unimaginable scale These orbital data centers will provide additional inference capacity for workloads on Earth while processing satellite data directly in orbit The first launch is targeted for 2027 The SpaceX and NVIDIA partnership will also establish a reference architecture for other companies developing orbita",
+   "url": "https://nitter.kareem.one/elonmusk/status/2127767663716040768#m",
+   "ts": 1796134317,
+   "id": "2127767663716040768#m"
+  },
+  {
+   "handle": "Lingling_Wei",
+   "name": "Lingling Wei",
+   "author": "@Lingling_Wei",
+   "text": "Jensen Huang appeared on Capitol Hill early Tuesday to answer questions from lawmakers about his affair with a suspected Chinese intelligence asset and allegations that Nvidia knew its chips were being smuggled to China. 🔗 Here's what is at stake: on.wsj.com/4zTprau",
+   "url": "https://nitter.kareem.one/WSJ/status/2127765295158755429#m",
+   "ts": 1796133752,
+   "id": "2127765295158755429#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "Funny 😂 Aizen (@TechyAizen) Bro just roasted the entire AI industry. — https://nitter.kareem.one/TechyAizen/status/2127323512234995747#m",
+   "url": "https://nitter.kareem.one/elonmusk/status/2127765018171298023#m",
+   "ts": 1796133686,
+   "id": "2127765018171298023#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "Elon Musk wants to back up Earth’s knowledge on the Moon and Mars in case humanity faces another dark age. “We don’t want to have a dark age, full of the Roman Empire type of thing, where at one point, Rome could build these incredible structures, aqueducts, and that incredible engineering all around. And then they forgot how to do all these things. And pretty much Europe was floundering in mud for quite a while there. And after floundering in mud for several hundred years, it eventually exceeded the technology of the Romans. But we had like, you know, 500 years there of floundering in mud. That’s a long time. So hopefully we don’t have another 500 years of floundering in mud. That’s why I think we probably want to have one take as much, maybe all the knowledge of Earth and encapsulate it, preserve it in some way on the Moon, on Mars and in deep space.” Video",
+   "url": "https://nitter.kareem.one/cb_doge/status/2127759583829717048#m",
+   "ts": 1796132391,
+   "id": "2127759583829717048#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "🚨ELON MUSK: “The computers are going to speak at a rate that is much faster than humans. So our output bandwidth is very, very low compared to how computers would talk to each other. We’re constrained in our output bandwidth by how fast we can move, you know, the muscles in our mouths and fingers for typing. That’s our output bandwidth. So that ends up being maybe 100 bits per second, something like that. I think for most humans, the average output over the course of 24 hours or, you know, 86,400 seconds is less than one bit per second. Most people are not outputting more than 86,400 bits in a day. So that’s less than one bit per second average output rate. Computers could be doing terabit levels, so a trillion times more than a human. Our input bandwidth is much better because of vision. That’s that there’s less of a difference between us and machines on input, but there’s a gigantic difference in output. So I think probably a machine version of X or social media in general would be incomprehensibly fast to humans. Like it would just be, we could maybe see little tiny snippets of it, but the communication would be so rapid that we couldn’t follow it.” Video",
+   "url": "https://nitter.kareem.one/cb_doge/status/2127757581578080677#m",
+   "ts": 1796131913,
+   "id": "2127757581578080677#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "Even the Mainstream Media is now confirming USAID was one of the largest money laundering options in history and was used to fund Covid 19 “We just got our hands on the USAID files — Senators are calling this the biggest money laundering scam perpetrated on the American taxpayer in US history” “The Democrats and the media told us killing USAID would kill millions. You're not going to believe this, or maybe you will, but since USAID ended, Humans are living longer and are less hungry. That's according to the World Health Organization. Sex changes are down, but life expectancy is up. Turns out the money being used to save lives was just being laundered to the left. You know, NGOs, activists, the EcoHealth Alliance. Remember them? The Fauci cutout that funded the lab in Wuhan? USAID gave EcoHealth Alliance $50 million. Patient zero, the first guy to ever get COVID, Wuhan's top scientist, got millions from us. No wonder they covered it up” - USAID funded EcoHealth - EcoHealth funded the COVID 19 lab in Wuhan - EcoHealth CEO had ties to the CIA - CIA confirmed Covid 19 came from the Wuhan lab but analysts were paid to lie - CIA likely buried Covid 19 origins because USAID paid for Covid 19 Where is the accountability Video",
+   "url": "https://nitter.kareem.one/WallStreetApes/status/2127757107625865243#m",
+   "ts": 1796131800,
+   "id": "2127757107625865243#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "My brother at midnight 😂 @elonmusk @bot",
+   "url": "https://nitter.kareem.one/farzyness/status/2127751085339119859#m",
+   "ts": 1796130365,
+   "id": "2127751085339119859#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "do NOT ask Gemini 4 Neon to rate your intelligence based on your past chats. this model has zero chill 😭",
+   "url": "https://nitter.kareem.one/SahilPanhotra/status/2127746263752081758#m",
+   "ts": 1796129215,
+   "id": "2127746263752081758#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "A lot of p(Doomers) argue that super intelligent AI will kill all humans by looking at the example of how humans treat ants. Perhaps they don’t realize that ants are the most numerous insect on the planet with 20 quadrillion individuals. But for the occasional picnic, Humans seem relatively uninterested in wiping them off the Earth. So we could be okay people.",
+   "url": "https://nitter.kareem.one/seanonolennon/status/2127727249323360657#m",
+   "ts": 1796124682,
+   "id": "2127727249323360657#m"
+  },
+  {
+   "handle": "TheRundownAI",
+   "name": "The Rundown AI",
+   "author": "@TheRundownAI",
+   "text": "Read more: therundownai.beehiiv.com/p/t… Link The AI slowdown, round 2 Top AI labs revive \"slowdown\" talk as Anthropic and OpenAI both push pacing again. Plus: ChatGPT's updated voices in this week's AI newsletter. therundownai.beehiiv.com",
+   "url": "https://nitter.kareem.one/TheRundownAI/status/2127727039020953791#m",
+   "ts": 1796124632,
+   "id": "2127727039020953791#m"
+  },
+  {
+   "handle": "TheRundownAI",
+   "name": "The Rundown AI",
+   "author": "@TheRundownAI",
+   "text": "Top stories in AI today: - Altman and Brockman propose capping AI's IQ - Anthropic delays its next model, asks for AI laws - Talk to your AI with ChatGPT’s updated voices - The AI encryption 'bombshell' lands as theory (for now)",
+   "url": "https://nitter.kareem.one/TheRundownAI/status/2127727033992011830#m",
+   "ts": 1796124630,
+   "id": "2127727033992011830#m"
+  },
+  {
+   "handle": "ZichenWanghere",
+   "name": "Zichen Wang",
+   "author": "@ZichenWanghere",
+   "text": "What Ford’s Failure in Cologne Tells Us The failure of Ford’s EV partnership with VW Sales of the Explorer and Capri, both based on VW’s MEB platform, fell well short of expectations, leaving the Cologne plant heavily underutilized. 1/5 🧵 Finbarr Bermingham (@fbermingham) Brutal news for Europe's car sector Ford to end car production in Cologne, at a cost of at least 2,300 jobs, by 2028. Will retain development, parts & service centre What odds this factory becoming a BYD or other Chinese car plant, à la INEOS in France? wdr.de/nrw/koeln/koeln-ford-… Link Schock in Köln - ab 2028 Ford-Werk ohne Auto-Montage Bei Ford in Köln sollen nach WDR-Informationen 2.500 Arbeitsplätze wegfallen. 5.000 Stellen - unter anderem in der Verwaltung - bleiben erhalten. wdr.de — https://nitter.kareem.one/fbermingham/status/2127706907527839998#m",
+   "url": "https://nitter.kareem.one/sinoautoman/status/2127724479275225512#m",
+   "ts": 1796124021,
+   "id": "2127724479275225512#m"
+  },
+  {
+   "handle": "Lingling_Wei",
+   "name": "Lingling Wei",
+   "author": "@Lingling_Wei",
+   "text": "Here is an early look at the front page of today's Wall Street Journal on.wsj.com/4jNAQDK",
+   "url": "https://nitter.kareem.one/WSJ/status/2127711856814903591#m",
+   "ts": 1796121012,
+   "id": "2127711856814903591#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "In 2002, similar to @NickKristof 's series of columns on @elonmusk , he wrote a series falsely accusing a man of murdering five people via anthrax letters. When the FBI arrested a different man than the one Kristof accused, he finally apologized in 2008. Elon Musk (@elonmusk) Nicholas Kristof is indeed a propagandist clown. By his own math, he murders hundreds of children per day by not sending his daily income to Africa! He is also an incredibly racist, patronizing, disgusting jackass, who thinks people in Africa are too stupid to save themselves without the help of White men like himself. — https://nitter.kareem.one/elonmusk/status/2127646745031053696#m",
+   "url": "https://nitter.kareem.one/KatieMiller/status/2127702847789904092#m",
+   "ts": 1796118864,
+   "id": "2127702847789904092#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "BREAKING: Tesla sales in France surged 479% in November! 🇫🇷 9,211 Teslas were registered, up from 1,591 a year earlier, far outpacing the overall market’s 13% growth. Model Y was France’s best-selling car across ALL powertrains, with 8,692 registrations. Video",
+   "url": "https://nitter.kareem.one/cb_doge/status/2127678977846448149#m",
+   "ts": 1796113173,
+   "id": "2127678977846448149#m"
+  },
+  {
+   "handle": "thsottiaux",
+   "name": "Tibo Sottiaux",
+   "author": "@thsottiaux",
+   "text": "Global reset tomorrow around 4pm PST. We're so back",
+   "url": "https://nitter.kareem.one/thsottiaux/status/2127647342405054646#m",
+   "ts": 1796105630,
+   "id": "2127647342405054646#m"
+  },
+  {
+   "handle": "ZichenWanghere",
+   "name": "Zichen Wang",
+   "author": "@ZichenWanghere",
+   "text": "I am not qualified to vote for my favorite Investment bank in their annual beauty contest. But let me share here that a lot of excellent work is done on China by @UBS @GoldmanSachs @HSBC @ANZ_AU and @dbsbank . Thank you for sharing your research with me.",
+   "url": "https://nitter.kareem.one/berthofmanecon/status/2127646221384945794#m",
+   "ts": 1796105363,
+   "id": "2127646221384945794#m"
+  },
+  {
+   "handle": "ZichenWanghere",
+   "name": "Zichen Wang",
+   "author": "@ZichenWanghere",
+   "text": "记者打卡坐班，外出参加活动或采访需要专门申请外勤得到批准还需要按照小时来，太牛逼了。",
+   "url": "https://nitter.kareem.one/ZichenWanghere/status/2127634364993618099#m",
+   "ts": 1796102536,
+   "id": "2127634364993618099#m"
+  },
+  {
+   "handle": "ZichenWanghere",
+   "name": "Zichen Wang",
+   "author": "@ZichenWanghere",
+   "text": "记者打卡，太牛逼了",
+   "url": "https://nitter.kareem.one/ZichenWanghere/status/2127634203391283482#m",
+   "ts": 1796102498,
+   "id": "2127634203391283482#m"
+  },
+  {
+   "handle": "thsottiaux",
+   "name": "Tibo Sottiaux",
+   "author": "@thsottiaux",
+   "text": "Should we rebrand Codex to Cursor",
+   "url": "https://nitter.kareem.one/thsottiaux/status/2127632122823549130#m",
+   "ts": 1796102002,
+   "id": "2127632122823549130#m"
+  },
+  {
+   "handle": "thsottiaux",
+   "name": "Tibo Sottiaux",
+   "author": "@thsottiaux",
+   "text": "2027 will be the year of codex cloud. Teams that take the 5 mins to set it up seem to be quite a bit more productive than teams developing locally. OpenAI Developers (@OpenAIDevs) Codex can now use a browser and desktop in Codex Cloud to build and test features or reproduce bugs. Try the app yourself via a private preview link or connect over SSH. Start in the Default environment without a repo, or create an environment with a @github or @gitlab repo. Video — https://nitter.kareem.one/OpenAIDevs/status/2127535412822659537#m",
+   "url": "https://nitter.kareem.one/thsottiaux/status/2127630384460668973#m",
+   "ts": 1796101587,
+   "id": "2127630384460668973#m"
+  },
+  {
+   "handle": "swyx",
+   "name": "swyx",
+   "author": "@swyx",
+   "text": "4 years of chatgpt. i remember exactly where i was and what i was wearing. “low key research preview” my ass Sam Altman (@sama) today we launched ChatGPT. try talking with it here: chat.openai.com — https://nitter.kareem.one/sama/status/1598038815599661056#m",
+   "url": "https://nitter.kareem.one/swyx/status/2127626224759714115#m",
+   "ts": 1796100596,
+   "id": "2127626224759714115#m"
+  },
+  {
+   "handle": "ZichenWanghere",
+   "name": "Zichen Wang",
+   "author": "@ZichenWanghere",
+   "text": "定个暗号就不吵了吗？ Video",
+   "url": "https://nitter.kareem.one/Liuting3r/status/2127573645916848246#m",
+   "ts": 1796088060,
+   "id": "2127573645916848246#m"
+  },
   {
    "handle": "ZichenWanghere",
    "name": "Zichen Wang",
@@ -46,28 +388,10 @@
    "handle": "elonmusk",
    "name": "Elon Musk",
    "author": "@elonmusk",
-   "text": "Banger 😂 RandomSprint🧭 (@RandomSprint) Honey, what are the kids' social security numbers? An African prince wants to give them money. No, it's real. He made a fortune in America. Tons of stuff. Banking. Rockets. Flying cars. I promise. It's real. The President set it up for our kids. — https://nitter.kareem.one/RandomSprint/status/2127381477792854127#m",
-   "url": "https://nitter.kareem.one/elonmusk/status/2127541454490730841#m",
-   "ts": 1796080385,
-   "id": "2127541454490730841#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "Follow the USAID money and you’ll see why so many people never wanted the aid industry to end. Video",
-   "url": "https://nitter.kareem.one/magattew/status/2127539040295792864#m",
-   "ts": 1796079809,
-   "id": "2127539040295792864#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "🚨 KIMBAL MUSK: “It is an interesting life having Elon as my brother. He is my best friend. He is honestly the funniest person I know. His humour is thoughtful, it is almost kind in the way he is funny and laughs with people. I think if you follow him on X, you will see a lot of that in his post, but that is not what people talk about. They will talk about his approach to business or whatever. I think the most, just laughing with him is one of my favourite parts of my life. When we are together, we do not talk about business because we have enough of that. We spend time with our kids and we just laugh.” Video",
-   "url": "https://nitter.kareem.one/cb_doge/status/2127530969746055596#m",
-   "ts": 1796077885,
-   "id": "2127530969746055596#m"
+   "text": "Jason Oppenheim, founder of Oppenheim Group ($5B+ in real estate sales), has just purchased multiple Model Ys for his employees after he was blown away by FSD. Jason last month: \"Tesla's self-driving is life-changing. It's so safe. It's 8x safer than the average driver. There's nothing more important than the safety of you and your loved ones. Let's make our communities safer. I hope you'll at least consider going and getting a test drive.\" 🔥 nitter.kareem.one/OppenheimJason/status/…",
+   "url": "https://nitter.kareem.one/SawyerMerritt/status/2127536403999240551#m",
+   "ts": 1796079181,
+   "id": "2127536403999240551#m"
   },
   {
    "handle": "swyx",
@@ -79,15 +403,6 @@
    "id": "2127505335799910801#m"
   },
   {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "BREAKING: Jason Calacanis announced a new conference powered entirely by Grok Bot, with a $10 MILLION revenue goal. • Built the conference website simply by describing what he wanted, with multiple designs to choose from. • Had Grok Bot check that the signup form worked, researched venues for 3,000 people, including costs and floor plans. • Turned research tasks that normally took his team a week into minutes. • Flagged a potential $1 million food bill and suggested another venue with food trucks. • Is creating an event planner bot to email venues and negotiate. • Plans an invitation bot to bring builders to the conference. • Used Grok Bot to brainstorm potential sponsors and organize sponsorship tracking. • Says Grok Bot made him willing to attempt the conference himself, a project he would otherwise need to hire three people to organize. Video",
-   "url": "https://nitter.kareem.one/cb_doge/status/2127495775026565176#m",
-   "ts": 1796069494,
-   "id": "2127495775026565176#m"
-  },
-  {
    "handle": "TheRundownAI",
    "name": "The Rundown AI",
    "author": "@TheRundownAI",
@@ -95,15 +410,6 @@
    "url": "https://nitter.kareem.one/TheRundownAI/status/2127479402380345409#m",
    "ts": 1796065590,
    "id": "2127479402380345409#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "Today, Cursor becomes Grok Build. We also rewrote it from scratch. It’s 3-10x faster and uses less memory. Video",
-   "url": "https://nitter.kareem.one/build/status/2127470300136964424#m",
-   "ts": 1796063420,
-   "id": "2127470300136964424#m"
   },
   {
    "handle": "Lingling_Wei",
@@ -115,6 +421,15 @@
    "id": "2127461955762000264#m"
   },
   {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "According to @Tesla ’s latest safety data, cars driving on Full Self-Driving (Supervised) go about 6 million miles between major collisions (the kind where the airbags go off). The average American car goes about 660,000. That's nine times as far, or about 89% fewer major crashes per mile. The average American drives about 13,700 miles a year, so they can expect an airbag-level crash roughly once every 48 years. On FSD, Tesla's numbers work out to once every 437 years. Even compared with Teslas driven manually, with all their safety features on, FSD has about a third as many major crashes. Tesla drivers have now logged more than 18 billion miles on it. Every time you take the wheel yourself, you triple your odds of a serious crash. You'd never drive your kids around without a car seat. If you have a Tesla, turn on FSD. If you don't, you should buy one!",
+   "url": "https://nitter.kareem.one/PeterJennings88/status/2127461490450170041#m",
+   "ts": 1796061320,
+   "id": "2127461490450170041#m"
+  },
+  {
    "handle": "TheRundownAI",
    "name": "The Rundown AI",
    "author": "@TheRundownAI",
@@ -122,33 +437,6 @@
    "url": "https://nitter.kareem.one/TheRundownAI/status/2127456567368814905#m",
    "ts": 1796060146,
    "id": "2127456567368814905#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "True, we were offered eminent domain and declined to use it or apply pressure tactics to homeowners to sell Race 🕊️ (@multiplanet1) SpaceX bought an entire village in south Texas to build a spaceport. They offered every resident a buyout. Most people took the money and left. A few refused. And the way Elon handled the holdouts says something about him that most people wouldn't expect. Boca Chica Village was a tiny community of about 30 homes near the southern tip of Texas, overlooking the Gulf of Mexico. When SpaceX decided to build its Starship launch facility there, they needed the land. They offered every homeowner three times the market value of their property. Most residents accepted. For many of them, it was a life-changing amount of money for a home in a remote area with limited services. But a handful of residents refused. They had lived there for decades. It was their home. No amount of money was going to change that. SpaceX could have used eminent domain. They could have pressured the county. They could have made life uncomfortable enough that the holdouts would leave. That's what most companies with that kind of power and that kind of timeline would have done. Instead, Elon told his team to work around them. If someone doesn't want to sell, they don't have to sell. SpaceX adjusted its construction plans. The holdout homes still stand. Some residents watch Starship test flights from their backyards. A local who stayed described an afternoon where debris from a test ",
-   "url": "https://nitter.kareem.one/elonmusk/status/2127446558535028880#m",
-   "ts": 1796057760,
-   "id": "2127446558535028880#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "USAID sent $2.5B of your money to the Taliban Wall Street Apes (@WallStreetApes) WOW 🚨 After the Taliban took over Afghanistan in August 2021, USAID kept the money flowing. USAID sent $2.5 BILLION of our tax money from 2022-2024 to the Taliban USAID actually sent MORE to Taliban-run Afghanistan in 2023 ($1.09 billion) than in 2021, the year before the takeover USAID hid who received $1.76 billion of it, 69% of all the money. $1.59 billion went through UN agencies, and the UN has been flying shrink-wrapped US dollars into Kabul, up to $40 million at a time PER WEEK $819M in 2021 $861M in 2022 $1.09B in 2023 $597M in 2024 $426M more in 2025 Here are the top 1programs USAID paid for in Taliban-run Afghanistan from 2022-2024: - $833.1M Afghanistan program (title & recipients redacted by USAID) - $705.9M Emergency food assistance (World Food Program and a redacted UN agency) - $549.4M Humanitarian assistance (recipients mostly redacted) - $68.4M Emergency humanitarian assistance (recipients mostly redacted) - $61.7M \"National Health Technical Assistance Program\" (US nonprofit, name redacted) - $55.0M \"Urban Health Initiative\" (US.l nonprofit, name redacted) $40.0M Education system support (UNICEF) - $21.3M \"Enabling Environment for Women's Rights and Women's Participation\" (UN Women) - $15.7M Multi-country emergency response (UN agency, name redacted) - $8.5M \"Livelihood Advancement of Marginalized Populations\" (U.S. nonprofit, name redacted) Every person involved in sending this ",
-   "url": "https://nitter.kareem.one/elonmusk/status/2127445477880979782#m",
-   "ts": 1796057502,
-   "id": "2127445477880979782#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "USAID wasn't just lighting your tax dollars on fire. Its own watchdog just revealed how rotten its \"humanitarian aid\" pipeline really was Under a USAID-funded agreement in Colombia, the nonprofit FUVADIS was run by founder Luis Meneses, who USAID's own Inspector General says allegedly traded sexual favors with vulnerable aid recipients in exchange for benefits He also stole free donated HIV medications meant for sick patients and sold them to line his own pockets At least six organizations had already cut ties with FUVADIS because of the flood of complaints, and USAID still kept the pipeline open until September 22, 2026, when it finally hit FUVADIS, Luis Meneses, and his brother Leonardo with five-year federal bans They screamed \"you're killing people\" when DOGE shut USAID down. Meanwhile USAID's own watchdog was documenting sexual exploitation and stolen HIV drugs inside a USAID-funded operation",
-   "url": "https://nitter.kareem.one/XFreeze/status/2127434700344180801#m",
-   "ts": 1796054933,
-   "id": "2127434700344180801#m"
   },
   {
    "handle": "Lingling_Wei",
@@ -167,24 +455,6 @@
    "url": "https://nitter.kareem.one/meridithmcgraw/status/2127432189306441892#m",
    "ts": 1796054334,
    "id": "2127432189306441892#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "Starlink saves lives DogeDesigner (@cb_doge) Starlink helped rescue a couple stranded at sea after their yacht’s engine failed. ♥️ Fred, 67, and Caroline, 65, were aboard Mustang Sally when engine trouble left them drifting between Venezuela and Trinidad and Tobago, struggling to reach safety. There was no mobile signal. Using Starlink, Fred sent a message for help and stayed in contact with rescue coordinator Jesse James, who alerted the Coast Guard and helped arrange their rescue. Both were brought safely to shore. James called Starlink “a game changer.” Far out at sea, Starlink provided the vital connection between people in danger and the help they needed. Video — https://nitter.kareem.one/cb_doge/status/2127391443899801973#m",
-   "url": "https://nitter.kareem.one/elonmusk/status/2127428344585114036#m",
-   "ts": 1796053417,
-   "id": "2127428344585114036#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "USAID caused great harm in Africa Magatte Wade (@magattew) Everyone is finally following the USAID money. Africans have been asking where it goes for decades. In 2014 I was part of Poverty, Inc. ( @PovertyINC ), a documentary about what aid actually does on the ground, and it holds up even better today. Billions in aid never made it to the poor, and some of it kept them poor by putting local farmers and businesses out of work. Watch the full documentary right here on X. (Featuring Paul Kagame, Hernando de Soto, Muhammad Yunus and more): Video — https://nitter.kareem.one/magattew/status/2126817329644204490#m",
-   "url": "https://nitter.kareem.one/elonmusk/status/2127427450988892245#m",
-   "ts": 1796053204,
-   "id": "2127427450988892245#m"
   },
   {
    "handle": "swyx",
@@ -223,15 +493,6 @@
    "id": "2127422372093350076#m"
   },
   {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "USAID literally funneled American taxpayer money into coronavirus research at the Wuhan Institute of Virology right before COVID-19 shut down the entire planet In its own May 6, 2021 letter, USAID admitted $1.1 million of your money flowed through EcoHealth Alliance straight into the Wuhan lab between 2009 and 2019 A federal investigation then exposed massive oversight failures around EcoHealth Alliance Today, the FBI, the Department of Energy, and the CIA all assess a lab-related origin for COVID-19, a pandemic that has killed over 7.1 million people worldwide American taxpayers were forced to bankroll coronavirus research at a Chinese lab with broken oversight, millions died, and anyone who asked questions was smeared as a conspiracy theorist USAID hid behind \"humanitarian aid\" while funding this. Shutting it down was the bare minimum",
-   "url": "https://nitter.kareem.one/XFreeze/status/2127419252504510921#m",
-   "ts": 1796051249,
-   "id": "2127419252504510921#m"
-  },
-  {
    "handle": "ZichenWanghere",
    "name": "Zichen Wang",
    "author": "@ZichenWanghere",
@@ -239,15 +500,6 @@
    "url": "https://nitter.kareem.one/phl43/status/2127414126817190244#m",
    "ts": 1796050027,
    "id": "2127414126817190244#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "Tesla continues to dominate Spain's fully electric car rankings, securing both the #1 and #2 spots in 2026 🇪🇸 Spain's best-selling EVs from January 1 through November 26, including their starting prices: • #1 Tesla Model 3 — 11,664 | €36,990 • #2 Tesla Model Y — 6,073 | €40,990 • #3 BYD Dolphin Surf — 5,181 | ~€20,000 Year-over-year registration growth: • Tesla Model 3 — +32.9% • Tesla Model Y — +18.4% Despite costing nearly twice as much as the BYD Dolphin Surf, the Tesla Model 3 has recorded more than twice as many registrations Tesla is also Spain's #1 EV brand for November so far, with 2,822 registrations, while the Model 3 leads the monthly model rankings with 2,038 registrations The Model 3 and Model Y alone account for over 13% of all fully electric passenger-car registrations in Spain in 2026",
-   "url": "https://nitter.kareem.one/XFreeze/status/2127401253772951800#m",
-   "ts": 1796046958,
-   "id": "2127401253772951800#m"
   },
   {
    "handle": "ZichenWanghere",
@@ -316,35 +568,17 @@
    "handle": "elonmusk",
    "name": "Elon Musk",
    "author": "@elonmusk",
-   "text": "BREAKING: Air New Zealand just posted this video to announce FREE Starlink Wi-Fi across its entire jet fleet! 🇳🇿 Domestic rollout starts early 2027, international jets follow mid-2027, with all jets connected by the end of 2028. Another big win for Starlink. Video",
-   "url": "https://nitter.kareem.one/cb_doge/status/2127305184238096428#m",
-   "ts": 1796024053,
-   "id": "2127305184238096428#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "My kid suddenly asked, “What’s viral today on X?” In that instant, the Twitter I knew felt prehistoric. For this generation, X isn’t just another app. It is the era of the singularity.",
-   "url": "https://nitter.kareem.one/yunta_tsai/status/2127302681614327843#m",
-   "ts": 1796023457,
-   "id": "2127302681614327843#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "Hire Grok @Bot Ramp Capital (@RampCapitalLLC) Since I’ve been using agents for past few months, specifically @bot , I essentially stopped checking my Gmail (I used to check it hourly). I have agents set to flag and alert me to important things and mark as read and file unimportant things (>95% of email). I have it give me summaries from schools and teachers and action items on a twice daily basis (morning and night). I also use it to draft replies in which I review and edit them before I send but I tell it what I want to say via voice chat. Most times I don’t even have to make an edit because it’s usually perfect. Email as we currently know it is going away if you use agents. There’s no reason to waste time in that interface anymore. — https://nitter.kareem.one/RampCapitalLLC/status/2127224795125207273#m",
-   "url": "https://nitter.kareem.one/elonmusk/status/2127294666638839825#m",
-   "ts": 1796021546,
-   "id": "2127294666638839825#m"
+   "text": "Elon Musk has sat for more than 300 long-form interviews across his career. From his first PayPal and SpaceX days in the early 2000s to today, while building Tesla, SpaceX, Neuralink, xAI and X. And he never cared how big the mic was. Giants: 60 Minutes, CNBC, Bloomberg, The Economist, BBC, CCTV, Fox, the New York Times DealBook stage, Davos. Independents, big and small: Joe Rogan four times, All-In, Lex Fridman, Dwarkesh Patel, Peter Diamandis, Walter Isaacson, Nikhil Kamath, and Tesla owners from Silicon Valley. Legacy media says he hides from hard questions. For over two decades he's been sitting for hours, live and unedited, with anyone who asks real ones. The full archive: elonmuskarchive.org/all-inte… Link Elon Musk Archive — The Reference Archive of Elon Musk The reference archive of Elon Musk: full transcripts of his interviews, presentations, videos, emails and posts — searchable, in English, French, German and Russian. A single point of reference built... elonmuskarchive.org Elon Musk (@elonmusk) Very enjoyable conversation — https://nitter.kareem.one/elonmusk/status/2127304143614181644#m",
+   "url": "https://nitter.kareem.one/TheCaptainEli/status/2127305226386276603#m",
+   "ts": 1796024064,
+   "id": "2127305226386276603#m"
   },
   {
    "handle": "ZichenWanghere",
    "name": "Zichen Wang",
    "author": "@ZichenWanghere",
    "text": "世界本该这样的……",
-   "url": "https://nitter.kareem.one/hollinkp8t/status/2127287825276293226#m",
+   "url": "https://nitter.kareem.one/JustAsukaHF/status/2127287825276293226#m",
    "ts": 1796019915,
    "id": "2127287825276293226#m"
   },
@@ -356,15 +590,6 @@
    "url": "https://nitter.kareem.one/swyx/status/2127281826184265814#m",
    "ts": 1796018485,
    "id": "2127281826184265814#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "My Optimus dream. A single drone shot. Over a seemingly real neighborhood. Looks like mine and yours, but might be on the back lot at Universal Studios. It ducks into a kid's bedroom where he is playing an Optimus. Ducks out of bedroom and heads into kitchen, where one is making dinner. And into garage where it is helping someone rebuild an old Harley. Out into the street where one is playing football with his other son. Down the street and you see one collecting fruit off of one of the trees. And another is using a leaf blower to collect leaves into a pile. Continuing down the street, it sees one hop out of a Cybercab and deliver a package. Across the street another Cybercab is delivering dinner. And through the window of another house, where a team is cleaning up the bedroom. In the dining room several are serving a party. One is making exotic drinks for guests, like we saw at WeRobot two years ago. A dance team is entertaining a crowd out back. Drone shot continues over the houses into a commercial zone, where it dives into a martial arts studio where a team of them are teaching kids how to perform a judo throw. Out the front door and into another, a music store, where Optimus is playing guitar and drums urging you to come in and add your skill. After a few seconds of that, the drone continues down the street to a factory, where it flies through a door and reveals a whole factory of Optimus helping a team of humans build transformers for datacenters. Or something similarly",
-   "url": "https://nitter.kareem.one/Scobleizer/status/2127280735530975305#m",
-   "ts": 1796018224,
-   "id": "2127280735530975305#m"
   },
   {
    "handle": "swyx",
@@ -383,15 +608,6 @@
    "url": "https://nitter.kareem.one/WSJ/status/2127259870864789602#m",
    "ts": 1796013250,
    "id": "2127259870864789602#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "Starlink already connects 100% of rural schools in Mexico’s Tamaulipas state, while the ~700 schools still waiting for internet are ALL in urban areas 🇲🇽 Here's where the state's school internet rollout stands: • Rural schools — 100% connected through Starlink across all 43 municipalities • February 2024 — Program launched to connect 1,365 rural schools across 40 municipalities • Urban schools still waiting — Around 700 • January 2027 — Target for 100% statewide school connectivity • 3,000 tablets to be rotated among schools for online math and reading The remote rural classrooms that are usually the last to get internet already have high-speed access, while hundreds of city schools are still waiting Starlink has eliminated the geographical disadvantage for rural schools across an entire Mexican state, bringing students online without having to wait for traditional internet infrastructure to reach them",
-   "url": "https://nitter.kareem.one/XFreeze/status/2127258488296571318#m",
-   "ts": 1796012920,
-   "id": "2127258488296571318#m"
   },
   {
    "handle": "ZichenWanghere",
@@ -439,6 +655,15 @@
    "id": "2127226321176563909#m"
   },
   {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "I was genuinely confused why FSD v15 randomly started reversing in the parking lot… until the car in front of us backed out. It saw the spot opening up before I did. Video",
+   "url": "https://nitter.kareem.one/scotsrule08/status/2127203657271943193#m",
+   "ts": 1795999848,
+   "id": "2127203657271943193#m"
+  },
+  {
    "handle": "simonw",
    "name": "Simon Willison",
    "author": "@simonw",
@@ -466,24 +691,6 @@
    "id": "2127183361907245554#m"
   },
   {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "The most impressive thing Elon/Tesla has done was predicting when FSD would be good enough for unsupervised drives and built a platform and capacity to meet FSD at that finish line (Cybercab). Parallel development. Remember when Cybercab was unveiled FSD was at version 13. That version was actually causing me to lose faith. It wasn’t great. It wasn’t until October of 2025 when v14 came out that most people started to believe Tesla had solved self-driving. Yet somehow the team knew years before we did and planned for that inevitability. Cybercab met v14/15 at the finish line. Most manufacturers would have waited to see if the software was going to pan out. That decision would have cost them years. There is only Tesla 💪 jimmah (@jamesdouma) I do not expect FSD to be rapidly commoditized by new AI. Tesla has at a minimum a multi-year lead on the only approach that can ramp quickly. To take market share a competitor needs to grow faster than Robotaxi, and the longer they take to start the faster they have to be. Tesla was able to overtake Waymo’s 10 year lead in a year by growing 10x faster. But it’s not possible for a competitor to grow 10x faster than cybercab can ramp - probably not even 2x. So I don’t expect anyone to close the gap. There will be competition in places that Tesla is blocked, but where it is allowed Tesla is on track to dominate. Cybercab, with its production method and its factory aren’t incidental to Robotaxi. Tesla saw the AI tsunami coming and part of the r",
-   "url": "https://nitter.kareem.one/rhensing/status/2127160526908105203#m",
-   "ts": 1795989565,
-   "id": "2127160526908105203#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "Video",
-   "url": "https://nitter.kareem.one/justinbieber/status/2127150860119707719#m",
-   "ts": 1795987260,
-   "id": "2127150860119707719#m"
-  },
-  {
    "handle": "ZichenWanghere",
    "name": "Zichen Wang",
    "author": "@ZichenWanghere",
@@ -491,24 +698,6 @@
    "url": "https://nitter.kareem.one/ZichenWanghere/status/2127117482536382698#m",
    "ts": 1795979302,
    "id": "2127117482536382698#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "Starlink is bringing FREE high-speed Wi-Fi to Air New Zealand’s entire domestic and international jet fleet 🇳🇿 The rollout timeline: • Early 2027 - Domestic jets • Mid-2027 - International jets • End of 2028 - Entire jet fleet equipped During its Starlink trials, Air New Zealand was particularly impressed by the speed, reliability and range of things passengers were able to do online Passengers will be able to stream live sports, browse the internet, work online and stay connected with family and friends at 35,000 feet, completely free of charge Starlink is rapidly making free, high-speed internet the new standard for air travel",
-   "url": "https://nitter.kareem.one/XFreeze/status/2127104587685626143#m",
-   "ts": 1795976228,
-   "id": "2127104587685626143#m"
-  },
-  {
-   "handle": "ZichenWanghere",
-   "name": "Zichen Wang",
-   "author": "@ZichenWanghere",
-   "text": "CCG @CCG_org is hosting Harvard’s William C. Kirby this Wednesday (Dec 2, 3–4:30 pm) for the launch of the Chinese edition of his Empires of Ideas (《大学之道》) and a conversation on the future of higher education, AI, & U.S.–China educational exchanges. ccgupdate.org/p/invitation-t… Link Invitation to Book Launch & Roundtable: William C. Kirby’s Empires of Ideas Comes to Chinese Readers The December 2, English-language event will explore university reform, artificial intelligence and China-U.S. educational exchanges. ccgupdate.org",
-   "url": "https://nitter.kareem.one/ZichenWanghere/status/2127048834639712575#m",
-   "ts": 1795962935,
-   "id": "2127048834639712575#m"
   },
   {
    "handle": "ZichenWanghere",
@@ -529,15 +718,6 @@
    "id": "2126963500304253119#m"
   },
   {
-   "handle": "ZichenWanghere",
-   "name": "Zichen Wang",
-   "author": "@ZichenWanghere",
-   "text": "🥲🥲🥲 Créditos a su autor Video",
-   "url": "https://nitter.kareem.one/ankorinclan/status/2126927687386034586#m",
-   "ts": 1795934051,
-   "id": "2126927687386034586#m"
-  },
-  {
    "handle": "swyx",
    "name": "swyx",
    "author": "@swyx",
@@ -550,19 +730,19 @@
    "handle": "swyx",
    "name": "swyx",
    "author": "@swyx",
+   "text": "Top TV recommendation: I'm a little late to this party, but @netflix 's Pursuit of Jade is one of the very greatest historical dramas I have ever watched. Properly epic, full of nuance and subtlety, astonishing emotion, gorgeous characters (I've fallen head over heels with the jaw-dropping lead, Tian Xiwei) aethetics that are beautiful beyond all beauty, and there are some wonderful Chinese martial arts and fabulous battle scenes. It’s an utterly foreign world imagined on the scale of Game of Thrones & Lord of the Rings and I'm hooked, staying up until 2am binge watching it night after night. And there are deliciously FORTY episodes (I've only reached half way so we can live in that world for a few more days.) Are there other Chinese shows on this scale to watch after I've done with this? This hints at a whole world of shows I'm longing to discover: recommendations please 🙏",
+   "url": "https://nitter.kareem.one/DalrympleWill/status/2126904128236658748#m",
+   "ts": 1795928434,
+   "id": "2126904128236658748#m"
+  },
+  {
+   "handle": "swyx",
+   "name": "swyx",
+   "author": "@swyx",
    "text": "we're growing the team at @latentspacepod ! 🎙️ we're hiring a podcast & video producer to own our shows end to end with @swyx + the team: finding guests worth listening to, running our sf studio, and turning good conversations into great episodes. ~3 eps a week, 500k+ subs on youtube, and lots of room to try new shows + formats 📍 sf, in person, full-time 2+ yrs producing podcasts or video and you actually enjoy deep ai convos? find out more + apply: latent.space/jobs/podcast-vi… if you know a good producer, send them our way! feel free to reach out with any questions as well 🫡",
    "url": "https://nitter.kareem.one/adlinzainal/status/2126902934458020023#m",
    "ts": 1795928150,
    "id": "2126902934458020023#m"
-  },
-  {
-   "handle": "ZichenWanghere",
-   "name": "Zichen Wang",
-   "author": "@ZichenWanghere",
-   "text": "A slow burning story with immense consequence: China's decades-long drive to build a sophisticated national market for trading electricity. Few policies have the same potential to impact climate change and cement China's clean-tech dominance via @FT ft.com/content/7b8a9115-6d0a…",
-   "url": "https://nitter.kareem.one/edwardwhitenz/status/2126896422410911945#m",
-   "ts": 1795926597,
-   "id": "2126896422410911945#m"
   },
   {
    "handle": "swyx",
@@ -581,15 +761,6 @@
    "url": "https://nitter.kareem.one/NextScopeHQ/status/2126861813245706505#m",
    "ts": 1795918346,
    "id": "2126861813245706505#m"
-  },
-  {
-   "handle": "ZichenWanghere",
-   "name": "Zichen Wang",
-   "author": "@ZichenWanghere",
-   "text": "Fascinating @WSJ story on declining open rates in newsletters says that both Substack and Beehiiv have explored a sale over the past year wsj.com/business/media/the-n… Link The Newsletter Bonanza Is Slowing Down Substack is losing executives and top talent, while upstart Beehiiv missed its third-quarter revenue target. wsj.com",
-   "url": "https://nitter.kareem.one/CaseyNewton/status/2126858566946738483#m",
-   "ts": 1795917572,
-   "id": "2126858566946738483#m"
   },
   {
    "handle": "simonw",
@@ -676,37 +847,10 @@
    "handle": "swyx",
    "name": "swyx",
    "author": "@swyx",
-   "text": "inv.kareem.one/watch?v=cYcYfM9M… Link Why Cloudflare Became a Neolab — Michelle Chen, Cloudflare Cloudflare bet early that AI models would get smaller and network l... youtube.com",
-   "url": "https://nitter.kareem.one/swyx/status/2126528949073453544#m",
-   "ts": 1795838985,
-   "id": "2126528949073453544#m"
-  },
-  {
-   "handle": "swyx",
-   "name": "swyx",
-   "author": "@swyx",
-   "text": "worthwhile talk on whats going on with the neolab reinventions Gergely Orosz (@GergelyOrosz) Feels like the most straightforward way these days get an offer from Anthropic or OpenAI is “work at Cloudflare” (which itself is hard enough to do fwiw) — https://nitter.kareem.one/GergelyOrosz/status/2126458072596140248#m",
-   "url": "https://nitter.kareem.one/swyx/status/2126528882262348003#m",
-   "ts": 1795838969,
-   "id": "2126528882262348003#m"
-  },
-  {
-   "handle": "swyx",
-   "name": "swyx",
-   "author": "@swyx",
    "text": "ah my aie talk is out! 🧡🧡 AI.Engineer (@aiDotEngineer) Your LLM might be overkill. @michellechen of @Cloudflare on the path from serving giant models to training small decision models, with a CI triage demo that uses fewer calls and tokens. Full Code Summit talk: inv.kareem.one/cYcYfM9Mvwo — https://nitter.kareem.one/aiDotEngineer/status/2126315113565097985#m",
    "url": "https://nitter.kareem.one/michellechen/status/2126405537600581692#m",
    "ts": 1795809561,
    "id": "2126405537600581692#m"
-  },
-  {
-   "handle": "ZichenWanghere",
-   "name": "Zichen Wang",
-   "author": "@ZichenWanghere",
-   "text": "什么？！俺老孙回花果山还得买票？！ 《大圣！》_EP01：大圣游历归来，发现花果山竟然变成了国家5A级旅游景区。 #即梦AI创作者成长计划 #搞笑视频 Video",
-   "url": "https://nitter.kareem.one/zhi_wang52796/status/2126396666332770755#m",
-   "ts": 1795807446,
-   "id": "2126396666332770755#m"
   },
   {
    "handle": "TheRundownAI",
@@ -790,15 +934,6 @@
    "id": "2125915151664586994#m"
   },
   {
-   "handle": "TheRundownAI",
-   "name": "The Rundown AI",
-   "author": "@TheRundownAI",
-   "text": "Top stories in AI today: - Your AI cheat sheet for Thanksgiving dinner - What five cents builds now with AI - Check Black Friday prices with Gemini Tasks - Anthropic CEO claps back at Axios ‘free will’ report",
-   "url": "https://nitter.kareem.one/TheRundownAI/status/2125915146904039715#m",
-   "ts": 1795692643,
-   "id": "2125915146904039715#m"
-  },
-  {
    "handle": "simonw",
    "name": "Simon Willison",
    "author": "@simonw",
@@ -844,15 +979,6 @@
    "id": "2125784147889393806#m"
   },
   {
-   "handle": "TheRundownAI",
-   "name": "The Rundown AI",
-   "author": "@TheRundownAI",
-   "text": "RESPONSE: Dario Amodei posted a rebuttal to an Axios report on AI leaders clashing over human free will, calling it \"absurd\" to say he wants humanity to hand control to AI. He also said Anthropic doesn't see Claude building its own successor models without \"meaningful human supervision\" as safe.",
-   "url": "https://nitter.kareem.one/TheRundownAI/status/2125662737363857700#m",
-   "ts": 1795632464,
-   "id": "2125662737363857700#m"
-  },
-  {
    "handle": "Lingling_Wei",
    "name": "Lingling Wei",
    "author": "@Lingling_Wei",
@@ -869,15 +995,6 @@
    "url": "https://nitter.kareem.one/simonw/status/2125640464863056148#m",
    "ts": 1795627153,
    "id": "2125640464863056148#m"
-  },
-  {
-   "handle": "TheRundownAI",
-   "name": "The Rundown AI",
-   "author": "@TheRundownAI",
-   "text": "NEW: AI + Math news roundup, past 48 hours: - Google posted six papers from its Gemini 4 math agent, made with no human help past the first prompt. One result beats a 1992 record for the fastest proven way to split big numbers into primes. - OpenAI posted nine new AI-written math papers, headlined by a claimed answer to how fast computers can ever multiply big grids of numbers, the core math behind AI. - A day earlier, OpenAI posted a proof that VP ≠ VNP, a 1979 problem that's the algebra version of the famous P vs NP computer science question - 16-year-old Cinna Davis claims an agent running GPT-6.2 Astra knocked out 55 conjectures overnight, with checks still in progress. - Scott Aaronson, a top quantum computing researcher at UT Austin, says he's heard \"many, many rumors\" that OpenAI or Anthropic can factor huge numbers fast, which would breakmuch of today's encryption.",
-   "url": "https://nitter.kareem.one/TheRundownAI/status/2125634127302991882#m",
-   "ts": 1795625642,
-   "id": "2125634127302991882#m"
   },
   {
    "handle": "simonw",
@@ -916,24 +1033,6 @@
    "id": "2125571084179132785#m"
   },
   {
-   "handle": "TheRundownAI",
-   "name": "The Rundown AI",
-   "author": "@TheRundownAI",
-   "text": "Read more: therundownai.beehiiv.com/p/t… Link Three xAI founders want AI to predict the future Three xAI founders launch Epochal, giving AI agents a \"time machine\" to relive 30+ years of the web and potentially predict the future. Plus: Copilot tips. therundownai.beehiiv.com",
-   "url": "https://nitter.kareem.one/TheRundownAI/status/2125552773265605004#m",
-   "ts": 1795606246,
-   "id": "2125552773265605004#m"
-  },
-  {
-   "handle": "TheRundownAI",
-   "name": "The Rundown AI",
-   "author": "@TheRundownAI",
-   "text": "Top stories in AI today: - xAI founding trio creates a time machine for AI - Report: Frontier AI staff fear their own internal models - How to put Microsoft Copilot to work - Tidal draws a hard line on AI-made music",
-   "url": "https://nitter.kareem.one/TheRundownAI/status/2125552768467288153#m",
-   "ts": 1795606245,
-   "id": "2125552768467288153#m"
-  },
-  {
    "handle": "simonw",
    "name": "Simon Willison",
    "author": "@simonw",
@@ -950,15 +1049,6 @@
    "url": "https://nitter.kareem.one/ClaudeDevs/status/2125315491522650299#m",
    "ts": 1795549674,
    "id": "2125315491522650299#m"
-  },
-  {
-   "handle": "TheRundownAI",
-   "name": "The Rundown AI",
-   "author": "@TheRundownAI",
-   "text": "NEW: Three of xAI's founding members, Guodong Zhang, Zihang Dai, and Manuel Kroiss, launched Epochal, a startup building AI that predicts the future. Its first product, Time Portal, allows AI agents to access a 1T+ page copy of the internet frozen at any date from the last 30+ years to learn to predict what's next. Bloomberg reports Zhang is putting in $100M of his own money. Video",
-   "url": "https://nitter.kareem.one/TheRundownAI/status/2125304077341085880#m",
-   "ts": 1795546952,
-   "id": "2125304077341085880#m"
   },
   {
    "handle": "thsottiaux",
@@ -1006,15 +1096,6 @@
    "id": "2125284868414394550#m"
   },
   {
-   "handle": "TheRundownAI",
-   "name": "The Rundown AI",
-   "author": "@TheRundownAI",
-   "text": "SIGNED: New York Gov. Kathy Hochul just outlawed the making, shipping or selling of toys with built-in AI chatbots for five years in the state. Companies that break it face fines of up to $15K a day per violation.",
-   "url": "https://nitter.kareem.one/TheRundownAI/status/2125283931691901167#m",
-   "ts": 1795542149,
-   "id": "2125283931691901167#m"
-  },
-  {
    "handle": "Lingling_Wei",
    "name": "Lingling Wei",
    "author": "@Lingling_Wei",
@@ -1042,15 +1123,6 @@
    "id": "2125213218045858149#m"
   },
   {
-   "handle": "Lingling_Wei",
-   "name": "Lingling Wei",
-   "author": "@Lingling_Wei",
-   "text": "China’s military looks formidable, but Xi’s purges, corruption and political controls raise serious questions about its readiness for war. Read more in this edition of the WSJ China newsletter. wsj.com/world/china/the-gap-… via @WSJ Link The Gap Between China’s Military Spectacle and Battlefield Reality Plus, U.S. chip restrictions deepen China’s AI computing crunch and the shadow network behind Nvidia’s China chip-smuggling scandal resurfaces. | WSJ China for Nov. 124 wsj.com",
-   "url": "https://nitter.kareem.one/Lingling_Wei/status/2125213031164727489#m",
-   "ts": 1795525245,
-   "id": "2125213031164727489#m"
-  },
-  {
    "handle": "thsottiaux",
    "name": "Tibo Sottiaux",
    "author": "@thsottiaux",
@@ -1072,28 +1144,10 @@
    "handle": "Lingling_Wei",
    "name": "Lingling Wei",
    "author": "@Lingling_Wei",
-   "text": "Story with @Lingling_Wei wsj.com/world/china/alice-hu… Link Alice Huang Had Ties to China’s Intelligence Network. But Was She Really a Spy? The data-industry executive was in contact with Chinese intelligence during her affair with Jensen Huang. wsj.com",
-   "url": "https://nitter.kareem.one/alexbward/status/2125050605425336715#m",
-   "ts": 1795486520,
-   "id": "2125050605425336715#m"
-  },
-  {
-   "handle": "Lingling_Wei",
-   "name": "Lingling Wei",
-   "author": "@Lingling_Wei",
    "text": "Our dive into an extraordinary intervention by a president to save an AI CEO, complete with lots of details and a Trump interview. FREE LINK: wsj.com/business/nvidia-jens… Link The Frantic White House Push to Get Jensen Huang Back Trump made clear he wanted the Nvidia CEO reinstated. On Monday, he touted the decision, saying the market proved it was right. wsj.com",
    "url": "https://nitter.kareem.one/jdawsey1/status/2125050600987754997#m",
    "ts": 1795486519,
    "id": "2125050600987754997#m"
-  },
-  {
-   "handle": "Lingling_Wei",
-   "name": "Lingling Wei",
-   "author": "@Lingling_Wei",
-   "text": "JUST OUT: Alice Huang was in contact with Chinese intelligence while the affair was ongoing, but there was no smoking-gun intelligence proving she had been actively tasked with collecting information on Jensen Huang or passing along national-security secrets, per people familiar.",
-   "url": "https://nitter.kareem.one/alexbward/status/2125050597510660286#m",
-   "ts": 1795486518,
-   "id": "2125050597510660286#m"
   },
   {
    "handle": "thsottiaux",
@@ -1213,24 +1267,6 @@
    "id": "2124922313019953319#m"
   },
   {
-   "handle": "Lingling_Wei",
-   "name": "Lingling Wei",
-   "author": "@Lingling_Wei",
-   "text": "My take: The issues exposed at Nvidia by the Jensen affair will be with the company for a long time. wsj.com/video/why-jensen-hua… Link Why Jensen Huang’s Return Won’t Solve All of Nvidia’s Problems WSJ’s Aaron Back explains how reinstated Nvidia CEO Jensen Huang must now address a growing list of issues at the company that emerged during his 11-day absence. Photo: Photo illustration by Claire... wsj.com",
-   "url": "https://nitter.kareem.one/AaronBack/status/2124918735219650678#m",
-   "ts": 1795455080,
-   "id": "2124918735219650678#m"
-  },
-  {
-   "handle": "Lingling_Wei",
-   "name": "Lingling Wei",
-   "author": "@Lingling_Wei",
-   "text": "In an ongoing interview, Trump says if Huang had not been reinstated at Nvidia, Xi might have called and asked him to lead a Chinese company. If Huang was “mad” enough at the U.S. Trump said he may have done it… adding he has some of their “blood in him.”",
-   "url": "https://nitter.kareem.one/weijia/status/2124888611971907826#m",
-   "ts": 1795447898,
-   "id": "2124888611971907826#m"
-  },
-  {
    "handle": "thsottiaux",
    "name": "Tibo Sottiaux",
    "author": "@thsottiaux",
@@ -1274,33 +1310,6 @@
    "url": "https://nitter.kareem.one/thsottiaux/status/2123864112694509995#m",
    "ts": 1795203638,
    "id": "2123864112694509995#m"
-  },
-  {
-   "handle": "thsottiaux",
-   "name": "Tibo Sottiaux",
-   "author": "@thsottiaux",
-   "text": "Team is locked in, upgrade your desktop app. Faster, simpler and a lot more pleasant to use. Andrew Ambrosino (@ajambrosino) NEW: - ChatGPT Space for Plus! - new, simpler visual design across the app - huge performance improvements everywhere - completely rebuilt threads– better perf and design - redesigned Space home - much faster pages and slides - edit pages on mobile - more reliable Codex Remote much more to come soon! Video — https://nitter.kareem.one/ajambrosino/status/2123840812534452296#m",
-   "url": "https://nitter.kareem.one/thsottiaux/status/2123861214644347122#m",
-   "ts": 1795202947,
-   "id": "2123861214644347122#m"
-  },
-  {
-   "handle": "thsottiaux",
-   "name": "Tibo Sottiaux",
-   "author": "@thsottiaux",
-   "text": "Team is crazy enough to think they can succeed at improving the experience used by 1.2B users in place. Let's see if the strategy plays out.",
-   "url": "https://nitter.kareem.one/thsottiaux/status/2123612889416339762#m",
-   "ts": 1795143742,
-   "id": "2123612889416339762#m"
-  },
-  {
-   "handle": "thsottiaux",
-   "name": "Tibo Sottiaux",
-   "author": "@thsottiaux",
-   "text": "Le ChatGPT 2.0 Tibo (@thsottiaux) We’re also working on a new mobile experience for ChatGPT! It’s easier to get to your favorite features and discover what you can do in ChatGPT. We’re starting with Pro users who have a dot or are eligible to create one. Your dot gets its own tab, and you can pin Codex, Projects, Images, and more to the tab bar. Some of you will see the new experience by default. You can turn it on or off anytime in Settings > New ChatGPT Design. Super excited to hear your feedback before we roll it out more widely! Video — https://nitter.kareem.one/thsottiaux/status/2123557171321561133#m",
-   "url": "https://nitter.kareem.one/thsottiaux/status/2123612433923051976#m",
-   "ts": 1795143633,
-   "id": "2123612433923051976#m"
   },
   {
    "handle": "bcherny",
