@@ -1,7 +1,6 @@
 {
- "generated_at": "2026-12-05T17:55:01Z",
+ "generated_at": "2026-12-05T23:35:18Z",
  "accounts_ok": [
-  "TheRundownAI",
   "ZichenWanghere",
   "bcherny",
   "elonmusk",
@@ -11,10 +10,56 @@
   "thsottiaux"
  ],
  "errors": [
-  "@Lingling_Wei: all instances failed"
+  "@Lingling_Wei: all instances failed",
+  "@TheRundownAI: all instances failed"
  ],
  "count": 177,
  "items": [
+  {
+   "handle": "simonw",
+   "name": "Simon Willison",
+   "author": "@simonw",
+   "text": "The Datasette advent calendar is now live on the datasette.io homepage - four videos so far, will post another one later today",
+   "url": "https://nitter.kareem.one/simonw/status/2129297278758486401#m",
+   "ts": 1796499006,
+   "id": "2129297278758486401#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "Super Heavy SpaceX (@SpaceX) Super Heavy booster positioned horizontally in the Starbase Gigabay in preparation for its transport to Florida — https://nitter.kareem.one/SpaceX/status/2129243969599254697#m",
+   "url": "https://nitter.kareem.one/elonmusk/status/2129290161989042477#m",
+   "ts": 1796497309,
+   "id": "2129290161989042477#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "Try 𝕏 Money. It is secure and awesome. X Money (@XMoney) X Money is post-quantum ready, with browser connections over TLS 1.3 only, X25519MLKEM768 key exchange (protecting traffic from future decryption), and P-384 certificates that align with interim NSA guidance. — https://nitter.kareem.one/XMoney/status/2129282497926283285#m",
+   "url": "https://nitter.kareem.one/elonmusk/status/2129282899773960357#m",
+   "ts": 1796495578,
+   "id": "2129282899773960357#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "Did a walkthrough of SpaceX Colossus 1 & 2 last night and then our Duke powerplant & Colossus 2 again this morning. They look amazing! Massive thank you to the SpaceX team and contractors who are doing amazing work setting world speed records bringing an incredible amount of compute online!! ❤️❤️🦾🦾 Thank you also to Tennessee, Mississippi, and especially Memphis and Southaven for your support. We will make sure that our supercomputer clusters are a significant long-term asset for your communities. This is both the right thing to do and the only way that we would ever deserve your support.",
+   "url": "https://nitter.kareem.one/elonmusk/status/2129280423226380508#m",
+   "ts": 1796494987,
+   "id": "2129280423226380508#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "Next year will be even bigger Nima Owji (@nima_owji) WHAT FEATURES DID X AND XAI (SPACEXSI) ADD IN 2026? LET’S TAKE A LOOK! — https://nitter.kareem.one/nima_owji/status/2129264067567341629#m",
+   "url": "https://nitter.kareem.one/elonmusk/status/2129272563310239873#m",
+   "ts": 1796493113,
+   "id": "2129272563310239873#m"
+  },
   {
    "handle": "elonmusk",
    "name": "Elon Musk",
@@ -118,19 +163,10 @@
    "handle": "elonmusk",
    "name": "Elon Musk",
    "author": "@elonmusk",
-   "text": "Grok @bot has completely changed my life.",
-   "url": "https://nitter.kareem.one/teslaownersSV/status/2129110130268807449#m",
-   "ts": 1796454386,
-   "id": "2129110130268807449#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "The NSA flagged EdDSA, the small curves, and RSA under 3072. Grok Build's agents audit your repo for all of it and open the fixes as PRs, and eligible teams get $1,000 in credits. Grok Build (@build) The NSA told organizations to migrate to post-quantum cryptography immediately. We built a custom Project to help you migrate. It orchestrates agents to rapidly audit your codebase against NSA's six actions and opens PRs for the fixes. We're providing $1,000 in credits for eligible teams to migrate. Learn more and try now: grok.com/news/post-quantum-m… Link Migrate to Post-Quantum Cryptography with Grok Build A new Post-Quantum Upgrade Project template, updated security agents, and forward-deployed engineers help teams move to post-quantum cryptography faster. grok.com — https://nitter.kareem.one/build/status/2129007832523792545#m",
-   "url": "https://nitter.kareem.one/tetsuoai/status/2129088226921181504#m",
-   "ts": 1796449164,
-   "id": "2129088226921181504#m"
+   "text": "The difference between these interviews is $400,000. Elon Musk, who refuses to pay any media, gets tough & propaganda-filled questions. Bill Gates funded The Economist $400k so he gets easy questions, PR cleanup, and a free platform to attack Elon.",
+   "url": "https://nitter.kareem.one/cb_doge/status/2129127302714024155#m",
+   "ts": 1796458480,
+   "id": "2129127302714024155#m"
   },
   {
    "handle": "ZichenWanghere",
@@ -149,15 +185,6 @@
    "url": "https://nitter.kareem.one/latentspacepod/status/2129061565135818895#m",
    "ts": 1796442807,
    "id": "2129061565135818895#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "Peter Thiel says Bill Gates appearing \"not to be evil\" is a fake PR virtue-signaling stunt while Elon Musk, who vice-signals, is the more honest one And maybe the honest person is actually the better person: \"There's always a lot of complexity to that too, where maybe appearing not to be evil is just a fake PR stunt at this point. And so maybe Bill Gates is into virtue signaling, Elon Musk is into vice signaling, and in our world, maybe you're more honest if you vice signal than if you virtue signal.\" \"So maybe honesty is a good thing, so you're actually a better person if you vice signal than if you virtue signal. So there's a lot of complexity to it.\" \"Again, this is not a pro-evil argument I'm about to make, but the qualifier that I always give on it is always a question, what's the antonym of good? And is it evil, as in morally evil? Or is it bad, as in incompetent?\" \"Let's say a Ferrari is an evil car because it doesn't get many miles to the gallon. And whatever, a Lada or Trabi, the Eastern Bloc cars that don't work are worse than a golf cart. That's a bad car. It breaks down all the time.\" \"And so it's better to be good than evil. But maybe if you're evil, you're at least competent, and at least you're not bad.\" \"And the thing that, even with all the demonization of people like Elon, where they get, in some context, constantly described as evil, and also irrelevant, because there are no individuals, but to the extent they're described as evil, they're at least not desc",
-   "url": "https://nitter.kareem.one/firesidealpha/status/2129052989025665057#m",
-   "ts": 1796440763,
-   "id": "2129052989025665057#m"
   },
   {
    "handle": "ZichenWanghere",
@@ -241,6 +268,15 @@
    "id": "2128964891298144590#m"
   },
   {
+   "handle": "ZichenWanghere",
+   "name": "Zichen Wang",
+   "author": "@ZichenWanghere",
+   "text": "\"Asian tigers\" and US stubbornly hanging onto low-complexity goods exports RedRambutan (@RambutanRed) The China Squeeze narrative (as factual as the debt trap narrative) has fried First World minds. Look at the charts! China has ALREADY ceded manufacturing export share at the low end! The US in 2025 has a larger relative share of low complexity exports. Why won't it cede them??? — https://nitter.kareem.one/RambutanRed/status/2128873883600069018#m",
+   "url": "https://nitter.kareem.one/GlennLuk/status/2128952724121395301#m",
+   "ts": 1796416858,
+   "id": "2128952724121395301#m"
+  },
+  {
    "handle": "elonmusk",
    "name": "Elon Musk",
    "author": "@elonmusk",
@@ -257,24 +293,6 @@
    "url": "https://nitter.kareem.one/swyx/status/2128936645152170067#m",
    "ts": 1796413024,
    "id": "2128936645152170067#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "OpenAI’s @merettm recently shared the pretraining loss trend for their models. Now our Chief Science Officer, Jared Kaplan, is sharing ours. Jared also discusses the advantages and drawbacks of loss as a measure for pacing the frontier: anthropic.com/research/measu…",
-   "url": "https://nitter.kareem.one/AnthropicAI/status/2128932614069444731#m",
-   "ts": 1796412063,
-   "id": "2128932614069444731#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "Bot can make calls in all 50 states - now, using your phone number Grok Bot (@bot) A few quality-of-life updates to Grok Bot. Grok Bot can now make calls from your own phone number. Video — https://nitter.kareem.one/bot/status/2128928386970255681#m",
-   "url": "https://nitter.kareem.one/milichab/status/2128931376565268750#m",
-   "ts": 1796411768,
-   "id": "2128931376565268750#m"
   },
   {
    "handle": "swyx",
@@ -754,15 +772,6 @@
    "id": "2128247007630524556#m"
   },
   {
-   "handle": "ZichenWanghere",
-   "name": "Zichen Wang",
-   "author": "@ZichenWanghere",
-   "text": "How much of our future work life is going to be responding to other people’s bad AI prompts with our own bad AI prompts?",
-   "url": "https://nitter.kareem.one/tracyalloway/status/2128237073496678877#m",
-   "ts": 1796246233,
-   "id": "2128237073496678877#m"
-  },
-  {
    "handle": "TheRundownAI",
    "name": "The Rundown AI",
    "author": "@TheRundownAI",
@@ -1157,15 +1166,6 @@
    "url": "https://nitter.kareem.one/simonw/status/2125640464863056148#m",
    "ts": 1795627153,
    "id": "2125640464863056148#m"
-  },
-  {
-   "handle": "simonw",
-   "name": "Simon Willison",
-   "author": "@simonw",
-   "text": "Good news: by default Grok Bot requires you to manually approve posts it writes for you, so at least it's not out there posting completely autonomously Lee Robinson (@leerob) If you want to post to X with Bot, a human has to approve it (example below). But I understand the feedback generally, the X team is actively working on this: — https://nitter.kareem.one/leerob/status/2125628195592458329#m",
-   "url": "https://nitter.kareem.one/simonw/status/2125630274520457326#m",
-   "ts": 1795624724,
-   "id": "2125630274520457326#m"
   },
   {
    "handle": "bcherny",
