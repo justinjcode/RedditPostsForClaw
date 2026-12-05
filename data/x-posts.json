@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T18:22:34Z",
+ "generated_at": "2026-12-05T01:06:34Z",
  "accounts_ok": [
   "Lingling_Wei",
   "TheRundownAI",
@@ -8,13 +8,165 @@
   "elonmusk",
   "realDonaldTrump",
   "simonw",
+  "swyx",
   "thsottiaux"
  ],
- "errors": [
-  "@swyx: all instances failed"
- ],
- "count": 178,
+ "errors": [],
+ "count": 177,
  "items": [
+  {
+   "handle": "swyx",
+   "name": "swyx",
+   "author": "@swyx",
+   "text": "I have officially overfit on @latentspacepod , @swyx",
+   "url": "https://nitter.kareem.one/Matkinson1864/status/2128977558503108899#m",
+   "ts": 1796422779,
+   "id": "2128977558503108899#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "We're just getting warmed up a16z (@a16z) X is the only big social app Americans are spending way more time on this year Time spent per user on X is up nearly 40% since January, while Instagram, YouTube, and TikTok have held about flat Charts of the Week: a16z.news/p/charts-of-the-we… — https://nitter.kareem.one/a16z/status/2128909705645101132#m",
+   "url": "https://nitter.kareem.one/allegrajacchia/status/2128975454799544395#m",
+   "ts": 1796422277,
+   "id": "2128975454799544395#m"
+  },
+  {
+   "handle": "swyx",
+   "name": "swyx",
+   "author": "@swyx",
+   "text": "inv.kareem.one/KpqDOP3YoTo Link Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly Ode thinks there’s room to build a trillion-dollar services busines... youtube.com",
+   "url": "https://nitter.kareem.one/swyx/status/2128964998018019495#m",
+   "ts": 1796419784,
+   "id": "2128964998018019495#m"
+  },
+  {
+   "handle": "swyx",
+   "name": "swyx",
+   "author": "@swyx",
+   "text": "Forward Deployed Engineering is the fastest growing tech job sector according to @lennysan — and we're excited to launch our new FDE @latentspacepod ! This is the first podcast that @OdeDevs with Anthropic has EVER done — revealing the entire story from founding to raising $1.5B from Ant, Blackstone, Hellman & Friedman, Goldman Sachs etc as a team of ~100 people for a SERVICES business — and why quality FDE is both so hard and so valuable. stay a while and listen! and subscribe ofc Basil Chatha (@realbasilchatha) In the last few months, $9B+ has been committed to building out FDE orgs, so @swyx and I chatted with @OdeDevs ' @SiegelEddie (CTO & Cofounder) and @moredataneeded about why the next trillion-dollar AI company might be a services business. We get into: - their $1.5B investment from @AnthropicAI and a consortium of PE firms - why acquiring companies is not off the table for them - deciding between outcome-based pricing and fixed-price contracts - why they’ve deliberately decided not to build a platform (for now) and much, much more… Enjoy! Timestamps 0:00 Intro 0:42 Meet Eddie Siegel and Hugh Wimberly of Ode 1:11 Why @FractionalAI became a services company 9:47 Turning months of software setup into a few AI sessions 16:54 Medical coding: getting hospitals paid billions more 24:08 Going viral in private equity 25:34 The 30-person firm that delivered source code in Word 31:34 Why billable-hour consultancies are in trouble 33:12 How the @AnthropicAI and @blackstone deal ",
+   "url": "https://nitter.kareem.one/swyx/status/2128964891298144590#m",
+   "ts": 1796419758,
+   "id": "2128964891298144590#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "Good assessment Luke Hutchison (@LH) Unlike 𝖯 = 𝖭𝖯, 𝖯 = 𝖡𝖰𝖯 violates no widely believed post-quantum assumption (LWE, BPR12, PH infinite, P != NP, ETH all survive unscathed). Even if true, this would collapse Abelian Cryptomania only (RSA, ECC, DH). Leaves LWE, hashes, PH, 3-SAT, and all 5 post-quantum Impagliazzo worlds 100% intact. Decision BQP is strictly weaker than quantum sampling: Full 𝖯 = 𝖡𝖰𝖯 only requires estimating a single scalar expectation ⟨0ⁿ|U^†Z₁U|0ⁿ⟩ to additive error ±1/3 — not sampling from the 2ⁿ-dimensional output distribution (RCS/BosonSampling can stay hard even if 𝖯 = 𝖡𝖰𝖯). — https://nitter.kareem.one/LH/status/2128949990693437755#m",
+   "url": "https://nitter.kareem.one/elonmusk/status/2128958339111641387#m",
+   "ts": 1796418196,
+   "id": "2128958339111641387#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "If you want to reach the smartest and most important decision-makers on Earth, advertise or promote your post on 𝕏! a16z (@a16z) X is the only big social app Americans are spending way more time on this year Time spent per user on X is up nearly 40% since January, while Instagram, YouTube, and TikTok have held about flat Charts of the Week: a16z.news/p/charts-of-the-we… — https://nitter.kareem.one/a16z/status/2128909705645101132#m",
+   "url": "https://nitter.kareem.one/elonmusk/status/2128957196318753191#m",
+   "ts": 1796417924,
+   "id": "2128957196318753191#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "Several new quality-of-life updates for Grok Bot: adjust speaking speed, better usage breakdown, gesture directly on images, and more. We know that little moments of delight matter lots in a tool you use every day. We want Bot to be a product you love. What improvements should we ship next? What annoys you about Bot? Grok Bot (@bot) A few quality-of-life updates to Grok Bot. Grok Bot can now make calls from your own phone number. Video — https://nitter.kareem.one/bot/status/2128928386970255681#m",
+   "url": "https://nitter.kareem.one/mntruell/status/2128955813611864110#m",
+   "ts": 1796417594,
+   "id": "2128955813611864110#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "𝕏 is massively outperforming other major social media platforms in user engagement growth, both in the US and internationally New analysis from a16z using Sensor Tower data shows that average daily time spent per user on 𝕏 has surged since January 2026: • US: UP 37% • Outside the US: UP around 20% While most other major social media platforms have remained relatively flat or declined, 𝕏 has seen a remarkable surge in engagement since July What makes this even more impressive is that 𝕏's momentum is growing across the world, not just in the United States After years of predictions about its downfall, 𝕏 is now leading the growth in user engagement among the major platforms analyzed People are spending more and more of their time on 𝕏",
+   "url": "https://nitter.kareem.one/XFreeze/status/2128955736290181173#m",
+   "ts": 1796417576,
+   "id": "2128955736290181173#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "BREAKING: 𝕏 time spent up nearly 40% this year in the US, per a16z",
+   "url": "https://nitter.kareem.one/DimaZeniuk/status/2128955383016497493#m",
+   "ts": 1796417492,
+   "id": "2128955383016497493#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "Cool a16z (@a16z) The X surge is going global too Time spent per user since January, ex-US: - X up about 20% - Instagram up about 5% - TikTok, YouTube, and Reddit down Charts of the Week: a16z.news/p/charts-of-the-we… — https://nitter.kareem.one/a16z/status/2128942460063957061#m",
+   "url": "https://nitter.kareem.one/elonmusk/status/2128947003908382800#m",
+   "ts": 1796415494,
+   "id": "2128947003908382800#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "Grok @bot can actually place the call then connect to your cell to finish the call and you can hand it back. It’s actually incredible for dealing with companies with terrible customer service. Polymarket (@Polymarket) JUST IN: Grok Bot can now make phone calls on your behalf using your own phone number. — https://nitter.kareem.one/Polymarket/status/2128937885139124481#m",
+   "url": "https://nitter.kareem.one/KatieMiller/status/2128940746946248930#m",
+   "ts": 1796414002,
+   "id": "2128940746946248930#m"
+  },
+  {
+   "handle": "swyx",
+   "name": "swyx",
+   "author": "@swyx",
+   "text": "YESS Anthropic (@AnthropicAI) OpenAI’s @merettm recently shared the pretraining loss trend for their models. Now our Chief Science Officer, Jared Kaplan, is sharing ours. Jared also discusses the advantages and drawbacks of loss as a measure for pacing the frontier: anthropic.com/research/measu… — https://nitter.kareem.one/AnthropicAI/status/2128932614069444731#m",
+   "url": "https://nitter.kareem.one/swyx/status/2128936645152170067#m",
+   "ts": 1796413024,
+   "id": "2128936645152170067#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "𝕏 keeps reaching new all-time highs of usage! a16z (@a16z) X is the only big social app Americans are spending way more time on this year Time spent per user on X is up nearly 40% since January, while Instagram, YouTube, and TikTok have held about flat Charts of the Week: a16z.news/p/charts-of-the-we… — https://nitter.kareem.one/a16z/status/2128909705645101132#m",
+   "url": "https://nitter.kareem.one/elonmusk/status/2128930081397510319#m",
+   "ts": 1796411459,
+   "id": "2128930081397510319#m"
+  },
+  {
+   "handle": "swyx",
+   "name": "swyx",
+   "author": "@swyx",
+   "text": "🆕 @ArtificialAnlys ’s Intelligence Index Deep Dive! Full episode + show notes: l.sc/aav5 Cofounders @micahhsmith and @georgecameron are back on the pod to break down v5 and what it takes to benchmark an agent that works for hours. • Why v5 gives coding, science, knowledge work, and general capability equal weight • In v5, 60% of the score now comes from evals with private test sets or held-out answers • How to publish examples without giving away the test set • Why cheap tokens can turn into an expensive run once you count reasoning, cache hits, and every turn • How AA-Briefcase grades an investment-committee deck after an agent spends hundreds of steps digging through a data room • What a robot arm writing “hello world” can tell you about a language model • How to shortlist models with public scores, then test them on your own workload Finally, AA shipped Tokedex yesterday, an open-source router that can pick models using constraints like a minimum Intelligence Index score. Link Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt — Latent Space When we first had Artificial Analysis on ( https://latent.space/p/artificialanalysis/ ), we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model... latent.space",
+   "url": "https://nitter.kareem.one/latentspacepod/status/2128929580363010190#m",
+   "ts": 1796411340,
+   "id": "2128929580363010190#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "A few quality-of-life updates to Grok Bot. Grok Bot can now make calls from your own phone number. Video",
+   "url": "https://nitter.kareem.one/bot/status/2128928386970255681#m",
+   "ts": 1796411055,
+   "id": "2128928386970255681#m"
+  },
+  {
+   "handle": "swyx",
+   "name": "swyx",
+   "author": "@swyx",
+   "text": "In the last few months, $9B+ has been committed to building out FDE orgs, so @swyx and I chatted with @OdeDevs ' @SiegelEddie (CTO & Cofounder) and @moredataneeded about why the next trillion-dollar AI company might be a services business. We get into: - their $1.5B investment from @AnthropicAI and a consortium of PE firms - why acquiring companies is not off the table for them - deciding between outcome-based pricing and fixed-price contracts - why they’ve deliberately decided not to build a platform (for now) and much, much more… Enjoy! Timestamps 0:00 Intro 0:42 Meet Eddie Siegel and Hugh Wimberly of Ode 1:11 Why @FractionalAI became a services company 9:47 Turning months of software setup into a few AI sessions 16:54 Medical coding: getting hospitals paid billions more 24:08 Going viral in private equity 25:34 The 30-person firm that delivered source code in Word 31:34 Why billable-hour consultancies are in trouble 33:12 How the @AnthropicAI and @blackstone deal came together 44:53 Do FDEs just \"eat pain and excrete product\"? 46:05 Anatomy of an Ode engagement 49:37 Tiny pods, billion-dollar impact 50:31 Outcome-based pricing and the 8¢ document 54:41 100 engineers and growing 6x a year 1:02:29 \"The model is the platform\" 1:06:51 Why AI code modernization hasn't worked yet 1:10:48 What the capital is for: M&A and Casper Studios 1:12:56 Who Ode is hiring Link in the comments. Video",
+   "url": "https://nitter.kareem.one/realbasilchatha/status/2128916495694430284#m",
+   "ts": 1796408220,
+   "id": "2128916495694430284#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "Falcon 9 launches the @MDA_space – MDA CHORUS mission to orbit from Florida",
+   "url": "https://nitter.kareem.one/SpaceX/status/2128885257378099676#m",
+   "ts": 1796400772,
+   "id": "2128885257378099676#m"
+  },
   {
    "handle": "ZichenWanghere",
    "name": "Zichen Wang",
@@ -59,6 +211,24 @@
    "url": "https://nitter.kareem.one/gigafactories/status/2128869143386398720#m",
    "ts": 1796396930,
    "id": "2128869143386398720#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "France’s Transport Minister endorses Tesla’s FSD technology, highlighting its massive potential to make European roads safer 🇫🇷",
+   "url": "https://nitter.kareem.one/XFreeze/status/2128858502319984986#m",
+   "ts": 1796394393,
+   "id": "2128858502319984986#m"
+  },
+  {
+   "handle": "swyx",
+   "name": "swyx",
+   "author": "@swyx",
+   "text": "Those were great times Fred, and I fondly remember your early TC designs and writeups (you wrote the first post about @pmarca ’s web 2.0 startup, Ning). Not sure if you ever saw my memoir about those days? cybercultural.com/p/005-arri… Link Arriving at the TechCrunch Ranch As Web 2.0 Hype Begins My first trip to Silicon Valley in 2005 — when I get to know Mike Arrington, the founder of a new blog called TechCrunch, and Gabe Rivera, the founder of a new aggregator called Techmeme. cybercultural.com",
+   "url": "https://nitter.kareem.one/ricmac/status/2128854132467593440#m",
+   "ts": 1796393352,
+   "id": "2128854132467593440#m"
   },
   {
    "handle": "elonmusk",
@@ -124,22 +294,40 @@
    "id": "2128796425622552680#m"
   },
   {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "Banger 😂 Cristóbal Valenzuela (@c_valenzuelab) 2026 so far — https://nitter.kareem.one/c_valenzuelab/status/2128700941511651776#m",
-   "url": "https://nitter.kareem.one/elonmusk/status/2128749101663854695#m",
-   "ts": 1796368310,
-   "id": "2128749101663854695#m"
+   "handle": "swyx",
+   "name": "swyx",
+   "author": "@swyx",
+   "text": "best response/addendum/criticism of my list. i talked about a lot of these in my @temporalio blogpost (look it up), which i lump under \"workflows\". the term i tend to use is \"graceful degradation\" but perhaps these are more precise. Leo Gorodinski (@eulerfx) 👍 a few more from industrial-grade systems engineering: admission control backpressure adaptive throttling prioritization idempotency compensation — https://nitter.kareem.one/eulerfx/status/2128507750099685589#m",
+   "url": "https://nitter.kareem.one/swyx/status/2128773172526997784#m",
+   "ts": 1796374049,
+   "id": "2128773172526997784#m"
   },
   {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "Remind me in 10 years DogeDesigner (@cb_doge) Elon Musk says conventional money may no longer be relevant in 10 years. “If you’ve got an economy that is, say, a thousand times bigger than the current economy, it will mean that you’ve completely saturated human demand. And at that scale, I think it will be too clunky for the superintelligences to use dollars. It would be like using gold coins or something like that… “That’s why I think money in the conventional sense is unlikely to be relevant. Maybe it will be in some small way, in the sense that gold still has value today, silver still has value today, but it’s pretty rare that you would exchange gold with somebody for a product. And that’s why I think, 10 years from now, it’s not obvious to me that currency in the conventional sense will be relevant. I think it most likely will not. But, you know, a lot can happen in 10 years.” Video — https://nitter.kareem.one/cb_doge/status/2128617711307751558#m",
-   "url": "https://nitter.kareem.one/elonmusk/status/2128746614563258680#m",
-   "ts": 1796367717,
-   "id": "2128746614563258680#m"
+   "handle": "swyx",
+   "name": "swyx",
+   "author": "@swyx",
+   "text": "one is the king of sequoia, the other is a bloomberg journalist. nuff said Alfred Lin (@Alfred_Lin) I'm surprised by all the criticism around agentic sales volume during Black Friday. The agent economy is going to be a much bigger economy than most of us can imagine, even if we're not there yet. It's true we aren't all ready to hand over our personally identifiable information and credit cards yet. Just like in the early days of the internet, we were worried about buying on the internet until someone built trust. The biggest barrier with any technology transformation has always been trust. In the early internet days, when you put your credit card in over the internet, you were a little hesitant. You needed Amazon to be a trusted figure before we had the amount of e-commerce that we have today. Agents will buy and transact on our behalf, but we need to trust the company that does that. That trust will come, and so too will the agent economy. — https://nitter.kareem.one/Alfred_Lin/status/2128503430482419764#m",
+   "url": "https://nitter.kareem.one/swyx/status/2128742810132369633#m",
+   "ts": 1796366810,
+   "id": "2128742810132369633#m"
+  },
+  {
+   "handle": "swyx",
+   "name": "swyx",
+   "author": "@swyx",
+   "text": "inv.kareem.one/wyM8cSv85hk Link Why Bots are Hot Lauren Tan and Matt Palmer join Latent Space from AI Engineer CODE ... youtube.com",
+   "url": "https://nitter.kareem.one/swyx/status/2128728823843958893#m",
+   "ts": 1796363476,
+   "id": "2128728823843958893#m"
+  },
+  {
+   "handle": "swyx",
+   "name": "swyx",
+   "author": "@swyx",
+   "text": "🆕 Deep Dive on Grok Bot 1.0 @poteto tells her bot to go talk to a coworker’s bot in Slack, figure out the change, and come back with a PR. We got Lauren and @mattyp at AI Engineer CODE to show us what happens when everyone on the team gets a bot. 02:35 Why agents are showing up as bots 04:10 Jira from Atlassian 07:22 What happens when the whole team has bots in Slack 09:05 Onboarding at Cursor without having to Slack your manager 09:38 What part of your job would you hire a bot for? 09:49 Turning feedback on X into work for a bot 11:36 What shipped in Grok Bot 1.0 12:37 The bot catches a performance idea Lauren missed in a meeting 13:45 The bot that brought a katana to a meeting 15:28 11,000 PRs in a month, and maybe fewer than 20% were new features 17:24 Lauren’s one-sentence “In Your Own Words” skill 24:13 Turn past sessions into skills 26:58 How to grade the same skill across models 31:44 What the harness still has to do 34:24 Two coworkers’ bots figure out a PR together 44:00 Why the bot gets its own VM 51:38 Why Matt’s walking demos beat more polished videos 58:05 Why the rewrite gets credit for what the team learned 1:01:19 How feedback gets straight to the engineers Video",
+   "url": "https://nitter.kareem.one/swyx/status/2128724609763877013#m",
+   "ts": 1796362471,
+   "id": "2128724609763877013#m"
   },
   {
    "handle": "thsottiaux",
@@ -151,6 +339,15 @@
    "id": "2128718792188703039#m"
   },
   {
+   "handle": "swyx",
+   "name": "swyx",
+   "author": "@swyx",
+   "text": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot! lspace.beehiiv.com/p/ainews-… - @cognition went $10.2B → $26B → $48B → $78B in about 15 months. Just 86 days between the last two rounds. Since September, it says “daily merged Devin PRs are up 95%” and its revenue run rate grew from $900M to over $1.4B. - @baseten went $2.15B → $5B → $13B → $30B. Its $3B Series G came in two tranches at $26B and $30B. Baseten calls inference “the operating cost of software and work.” Cognition’s example is a Devin Bot “keeping Android apps at parity with iOS.” Every iOS release gives the bot another job.",
+   "url": "https://nitter.kareem.one/latentspacepod/status/2128718031333552329#m",
+   "ts": 1796360902,
+   "id": "2128718031333552329#m"
+  },
+  {
    "handle": "TheRundownAI",
    "name": "The Rundown AI",
    "author": "@TheRundownAI",
@@ -158,6 +355,15 @@
    "url": "https://nitter.kareem.one/rowancheung/status/2128705377315307724#m",
    "ts": 1796357886,
    "id": "2128705377315307724#m"
+  },
+  {
+   "handle": "Lingling_Wei",
+   "name": "Lingling Wei",
+   "author": "@Lingling_Wei",
+   "text": "Extraordinary reporting by my @WSJ colleagues that captures both how close ordinary Iranians believed they were to toppling the regime and the devastating human cost of trying By @jmalsin @margheritamvs @benoitfaucon @felizvsolo @HennaMoussavi wsj.com/world/middle-east/ir… Link The 48 Hours When Iran’s Future Hung in the Balance A popular uprising against the Islamic regime came close succeeding. It took a crackdown far deadlier than Tiananmen Square to stop it. wsj.com",
+   "url": "https://nitter.kareem.one/VeraMBergen/status/2128684612646052214#m",
+   "ts": 1796352935,
+   "id": "2128684612646052214#m"
   },
   {
    "handle": "ZichenWanghere",
@@ -178,13 +384,13 @@
    "id": "2128671282317406461#m"
   },
   {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "This statement, from a very, very impressive person, shows that the BBC edited her interview with them in a way that aligned with their hidden woke agenda Utterly disgraceful The BBC are not to be trusted Katharine Birbalsingh (@Miss_Snuffy) Last night, I did a pre-record for BBC Newsnight. I spoke about how two thirds of Labour voters do not want children to give up a language and history at age 14. I spoke of how Ramsey McDonald, the first Labour PM, was inspired to enter politics when he read Walter Scott and how the Labour leader JR Clynes once lost his job at the mill for secretly reading Milton’s Paradise Lost. Labour used to value an academic education filled with spelling, grammar and knowledge. I spoke of how my Michaela teachers are devastated by these reforms because the basics will be pulled from their subjects and they know what this means for the poor ever being able to access higher learning. Was any of that aired? No. The BBC cut it all. They only let you hear what they want you to hear. I presume this doesn’t just apply to my interview. It will apply to everything. — https://nitter.kareem.one/Miss_Snuffy/status/2128585842956361861#m",
-   "url": "https://nitter.kareem.one/JohnCleese/status/2128669679698731271#m",
-   "ts": 1796349375,
-   "id": "2128669679698731271#m"
+   "handle": "swyx",
+   "name": "swyx",
+   "author": "@swyx",
+   "text": "not true! we (mainly @ricmac at @latentspacepod ) are hiring fulltime reporters, producers and researchers for covering 1) startups, 2) enterprise, and 3) model/product reviews latent.space/jobs full plan coming but we need talented writers! SF preferred, US remote ok Josh Constine 📶🔥 (@JoshConstine) I love TechCrunch, my alma mater, but its PE owners seems hellbent on destroying it. They laid off 5 of its last startup-focused reporters today. There’s now essentially zero seed stage coverage by any outlet. Brutal for startups trying to recruit. Someone fill this vacuum. — https://nitter.kareem.one/JoshConstine/status/2128221317895995509#m",
+   "url": "https://nitter.kareem.one/swyx/status/2128659841426325550#m",
+   "ts": 1796347029,
+   "id": "2128659841426325550#m"
   },
   {
    "handle": "simonw",
@@ -203,24 +409,6 @@
    "url": "https://nitter.kareem.one/princetonian/status/2128624858477326534#m",
    "ts": 1796338688,
    "id": "2128624858477326534#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "Here’s Elon Musk’s full speech at Tesla’s 2026 Annual Shareholder Meeting today: 0:07 Amazing abundance vision 1:40 Universal high income, Star Trek future 3:10 Better healthcare, explore stars 4:20 Debt solved only by SI + robots 5:40 Join Tesla for abundance 7:00 Cybercabs, lithium, Semi 8:30 10M vehicles + flying car 9:50 Focus autonomy/robotics 11:20 Scaling production is hard 12:50 100GW solar + batteries + EVs 14:10 Power Core + Crystal Sun 15:50 FSD V15: 1.7M users, 7x safer 17:20 EU/China approval, save 1M lives 18:50 Cybercab every 5-10s 20:10 Optimus ~80% revenue 21:40 Optimus challenges + Fremont line 23:00 Scaled Optimus Q4 next year 24:20 TerraFab for chips 25:20 Thanks team & shareholders Video",
-   "url": "https://nitter.kareem.one/cb_doge/status/2128617557418725601#m",
-   "ts": 1796336948,
-   "id": "2128617557418725601#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "Our Chip Fab at Giga Texas will commission machinery in the first half of 2027, with the first test chip around June. Volume production still targeting late 2028. At full scale, Terafab will stretch across 100M sq ft as the largest building of any kind on Earth. After 2032, it will produce 1 million wafers a month Video",
-   "url": "https://nitter.kareem.one/Tesla/status/2128606123565748272#m",
-   "ts": 1796334222,
-   "id": "2128606123565748272#m"
   },
   {
    "handle": "elonmusk",
@@ -248,15 +436,6 @@
    "url": "https://nitter.kareem.one/TheRundownAI/status/2128559793740689897#m",
    "ts": 1796323176,
    "id": "2128559793740689897#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "BREAKING: SpaceX debunks five major myths about Starlink in India. ❌ MYTH 1 - Starlink rejects Indian security rules ✅ Every security condition was accepted as part of its Indian licence. Following its compliance demonstration, all questions were answered and no unaddressed requirements have been communicated. ❌ MYTH 2 - Starlink never demonstrated security compliance ✅ Its initial Indian network underwent an October 2025 audit. Compliance was demonstrated to over 30 Indian security and telecom representatives on October 30–31. ❌ MYTH 3 - Unauthorised Starlink kits can operate freely in India ✅ Unauthorised terminals cannot receive service in Indian territory. Once commercial service begins, terminals will require India-based accounts and mandatory Know Your Customer checks. ❌ MYTH 4 - Satellite lasers bypass Indian gateways ✅ All Indian traffic must reach an Indian gateway before connecting to the wider internet. Lasers carry traffic towards those gateways, including from remote areas. ❌ MYTH 5 - Indian user information goes overseas ✅ Indian user information stays in India. Access is restricted to Indian personnel within the country, with access monitored and logged. India needs Starlink. The wait has already been too long. Hope the government grants the remaining approvals soon so Starlink can bring reliable internet to more people, especially in rural and remote communities. Video",
-   "url": "https://nitter.kareem.one/cb_doge/status/2128555918183067886#m",
-   "ts": 1796322252,
-   "id": "2128555918183067886#m"
   },
   {
    "handle": "Lingling_Wei",
@@ -340,22 +519,13 @@
    "id": "2128495811449491895#m"
   },
   {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "BREAKING: Tesla becomes the FIRST imported car brand to surpass 100,000 registrations in South Korea in a single year. 🇰🇷 • 111,019 registrations through November, nearly DOUBLE the same period last year • One in three imported cars registered this year is a Tesla • Model Y leads South Korea’s entire passenger car market through November with 90,499 registrations. Tesla’s Model Y is leading on Hyundai and Kia’s home turf. Video",
-   "url": "https://nitter.kareem.one/cb_doge/status/2128473735154074061#m",
-   "ts": 1796302658,
-   "id": "2128473735154074061#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "FSD V15.0.1 ➡️ V15.0.2 First 1hr drive. Honestly? There isn’t anything I can say that I’d be confident about. When a new release drops, you’re looking for differences, so it’s hard to determine whether something new is happening or if it’s placebo. It’s only obvious when changes are major, or after a few hundred miles minimum. If you told me they’ve dialed down the over-cautiousness with this point release, I’d believe you. But I need more time to say with any level of confidence. Overall? It’s the best version of FSD ever released, which was true of 15.0.1. Yes, there have been a couple of very tiny weird things I’ve noticed after my first thousand or so miles on V15, but they are all outweighed by the obvious new benefits (pothole avoidance, better sign reading, etc). FSD is currently the most incredible implementation of AI I’ve ever experienced by far. LLMs are obviously mindblowing, but this AI is responsible for carrying human life safely. The stakes couldn’t be higher, and it does the job. Engineering miracle",
-   "url": "https://nitter.kareem.one/mikepat711/status/2128462312004595826#m",
-   "ts": 1796299934,
-   "id": "2128462312004595826#m"
+   "handle": "swyx",
+   "name": "swyx",
+   "author": "@swyx",
+   "text": "The reward for faster inference is finding out how slow your tools are. @nserrino of @gimletlabs models a 10x speedup on one agent trace. Tool calls go from 18% of the wait to 67%. Full Code Summit talk: inv.kareem.one/5cLSqc4i3WY",
+   "url": "https://nitter.kareem.one/aiDotEngineer/status/2128489434308129274#m",
+   "ts": 1796306401,
+   "id": "2128489434308129274#m"
   },
   {
    "handle": "TheRundownAI",
@@ -385,15 +555,6 @@
    "id": "2128443835869180101#m"
   },
   {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "The New York Times tried to bury the Tesla Model S in 2013, and the car itself caught them doing it. February 8, 2013. John M. Broder publishes \"Stalled on the E.V. Highway\" in the Times. Freezing weather, a Model S that gives up on I-95, and a photo of the car on a flatbed truck. The exact picture every EV hater wanted on paper. Elon's answer three days later: \"NYTimes article about Tesla range in cold is fake. Vehicle logs tell true story that he didn't actually charge to max & took a long detour.\" Then he did what no CEO had done to the Times before. He published the car's logs. According to Tesla's data, the battery never actually ran out, not even when Broder called the flatbed. Broder wrote that he set cruise control at 54 mph. The logs show 65 to 81 mph for most of the trip. He wrote that he turned the heat down to save range. The logs show him turning it up, to 74 F. Before the last 61 mile leg he unplugged while the screen showed 32 miles of range, then drove past a public charger while the car kept warning him it was low. Would you leave a gas station with half the fuel you need and then skip the next pump? Now the part the Times never put in that article. In 2012 Broder had already written that \"the state of the electric car is dismal.\" He sat down in Tesla's sedan with his verdict already published. The Times sent its own public editor, Margaret Sullivan, to look into it. She defended his good faith. Then she asked whether he used good judgment along the way and a",
-   "url": "https://nitter.kareem.one/TheCaptainEli/status/2128396719029174683#m",
-   "ts": 1796284296,
-   "id": "2128396719029174683#m"
-  },
-  {
    "handle": "thsottiaux",
    "name": "Tibo Sottiaux",
    "author": "@thsottiaux",
@@ -403,15 +564,6 @@
    "id": "2128395632465576043#m"
   },
   {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "1 MILLION families claimed Trump accounts in just 5 days after Elon Musk’s SpaceX share announcement, says Brad Gerstner. “I don’t think until last week when Elon and SpaceX said they were going to give two shares to every family in America, I don’t even think most Americans knew this existed. We literally had a million families do this in the last five days alone. Athletes were talking about it. Celebrities were talking about it. We’re doing this podcast. Everybody is now talking about this.” Video",
-   "url": "https://nitter.kareem.one/cb_doge/status/2128390358082142683#m",
-   "ts": 1796282779,
-   "id": "2128390358082142683#m"
-  },
-  {
    "handle": "swyx",
    "name": "swyx",
    "author": "@swyx",
@@ -419,15 +571,6 @@
    "url": "https://nitter.kareem.one/swyx/status/2128385555839045759#m",
    "ts": 1796281634,
    "id": "2128385555839045759#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "Brad Gerstner says Elon Musk's SpaceX share offer \"melted down the government servers\" as a million Trump accounts were claimed in five days \"First, let's remember, these things only launched five months ago, okay? And we have 72 million open, and we have 8 million that have been claimed, and a million were claimed in the last five days.\" \"So literally, we melted down the government servers this weekend, because when Elon said, 'I'm going to give free SpaceX stock to these kids,' literally everybody said, 'Hold on a second. Hold everything. I want to figure out what the hell this is, and I want to get it for my kids.'\" \"So I have a positive spin on that, which is everybody's just starting to get attention. I mean, listen, I'm here, right? Nobody's been having these conversations about these things. They were just like, 'Oh, Trump accounts must be a scam. I'm not going to pay attention to it.'\" \"Now people are starting to realize it's not a scam. This is administered by the US Treasury. If you believe in Social Security, you ought to believe in these accounts. It's the exact same entity that's administering both of them.\" Video",
-   "url": "https://nitter.kareem.one/firesidealpha/status/2128384170435194897#m",
-   "ts": 1796281304,
-   "id": "2128384170435194897#m"
   },
   {
    "handle": "elonmusk",
@@ -619,15 +762,6 @@
    "id": "2128139251183141083#m"
   },
   {
-   "handle": "swyx",
-   "name": "swyx",
-   "author": "@swyx",
-   "text": "once again we have built the Torment Nexus from the hit tv show, Don’t Build the Torment Nexus Aurélien Lac (@Aurelien_L_) GTA VI got some people banned over nudity on stream. With our decision models like d1.2 or d1.2-ultra, you could run a NSFW check on every image before it goes to the stream, for about $1 an hour with our API, in real time. Just as a family-friendly example, here I use one d1.2 API call per image to detect and blur people in swimsuits, but it works with any detection pattern 👀 (You could also do the same for sound since all our models are Omni!) Video — https://nitter.kareem.one/Aurelien_L_/status/2123793702975848951#m",
-   "url": "https://nitter.kareem.one/swyx/status/2128126172194373954#m",
-   "ts": 1796219792,
-   "id": "2128126172194373954#m"
-  },
-  {
    "handle": "ZichenWanghere",
    "name": "Zichen Wang",
    "author": "@ZichenWanghere",
@@ -635,15 +769,6 @@
    "url": "https://nitter.kareem.one/vshih2/status/2128118557359886725#m",
    "ts": 1796217977,
    "id": "2128118557359886725#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "🚨BREAKING: Calls are growing for former USAID chief Samantha Power to be investigated after her net worth jumped from $6.7 million to $30 million while she made just $180,000 a year. In three years under Biden, her wealth exploded — right as USAID oversaw hundreds of billions in global funding now under intense scrutiny. Who else thinks all this USAID crap is crazy! I mean really we have given billions to other countries while our deficit keeps rising. We are paying interest on money we are giving away and we have food insecurity and bad Healthcare. Our country has wasted more money than most countries ever seen. Yet they want more taxes and give less benefits. What do you think about all this money they have spent?",
-   "url": "https://nitter.kareem.one/GOP_is_Gutless/status/2128100832998510900#m",
-   "ts": 1796213751,
-   "id": "2128100832998510900#m"
   },
   {
    "handle": "TheRundownAI",
@@ -689,15 +814,6 @@
    "url": "https://nitter.kareem.one/ChrisRMcGuire/status/2127971967768653949#m",
    "ts": 1796183027,
    "id": "2127971967768653949#m"
-  },
-  {
-   "handle": "swyx",
-   "name": "swyx",
-   "author": "@swyx",
-   "text": "In 2014, I flew to Omaha to have lunch with Warren Buffett. I was so excited about our conversation that I immediately wrote a long email to my team. I’ve never shared it publicly, but today feels like the right day to. — June 27, 2014 I was expecting a one hour lunch, and I would have flown to Omaha to spend 20 minutes with Warren. Our one-hour lunch turned into 4 hours. Spending time with Warren Buffett offered a simplicity and understanding of the universe. It's fun to develop complex or contrarian theories. With Warren, everything becomes simpler and clearer. The reason I was able to meet with him is that Tracy Britt Cool, his protégé, reached out to us after Warren was getting complaints from shareholders that hotels had 3 night minimums for the Berkshire Hathaway conference, and that they were price gouging. Warren said he felt like the mother bear, and his shareholders were his cubs. He thought of Airbnb as a way to allow more people to visit Omaha. The day started out with me staying at an Airbnb just 8 blocks from his office. It was raining, and as I walked into his office, I thought I had the wrong address. His office is nestled in an old, 50 year old building. As he jokes, it's not that he buys cheap suits, it's that they look cheap on him. He had a whimsical orange tie with birds on it. All else was quite traditional about him. He is extremely affable and self-deprecating. He insists he cannot predict the future, or what future disruptions will materialize. One of",
-   "url": "https://nitter.kareem.one/bchesky/status/2127956794337366041#m",
-   "ts": 1796179409,
-   "id": "2127956794337366041#m"
   },
   {
    "handle": "ZichenWanghere",
@@ -763,33 +879,6 @@
    "id": "2127891525866791207#m"
   },
   {
-   "handle": "swyx",
-   "name": "swyx",
-   "author": "@swyx",
-   "text": "reasons why your app is slow Across full-stack AI/media apps (especially edge/serverless ones like this), performance issues almost always fall into **8 recurring patterns**: ### 1. Over-eager code splitting (\"click-time waterfalls\") - **Symptom:** Tiny dialogs or tabs (`4–10 KB`) wrapped in `React.lazy` with no preloading show a spinner on click. Worse, if the chunk imports CSS, the bundler gates JS evaluation on CSS load — turning a click into a multi-step network waterfall. - **Rule of thumb:** Only lazy-load genuinely heavy routes/libraries (editors, charts, PDF/canvas engines), and preload them on hover/focus. Bundle small interactive dialogs statically. ### 2. Auth & DB middleware taxing every byte - **Symptom:** Putting Worker auth (`run_worker_first`), crypto JWT verification, and a DB lookup in front of every JS chunk, image, and MP4 `206 Range` scrub chunk multiplies latency 50× on media-heavy screens. - **Rule of thumb:** Cache verified JWT claims briefly in-isolate (clamped to `exp`), cache immutable `id → storageKey` lookups in an in-isolate LRU, and push static hashed assets to immutable browser caching. ### 3. Treating immutable media as mutable - **Symptom:** Defaulting to `private, no-cache` out of security caution forces `304` revalidations on every reload, scroll, and video seek. - **Rule of thumb:** Separate *privacy* (`private`, `Vary: Cookie` — never shared-CDN cached) from *freshness* (`max-age=..., immutable` on completed outputs and `?v=<rev>` version",
-   "url": "https://nitter.kareem.one/swyx/status/2127886875285463080#m",
-   "ts": 1796162739,
-   "id": "2127886875285463080#m"
-  },
-  {
-   "handle": "swyx",
-   "name": "swyx",
-   "author": "@swyx",
-   "text": "anyway here's GDM on Gemini 4 posttraining nitter.kareem.one/latentspacepod/status/… podcast plug! Latent.Space (@latentspacepod) 🆕 Post-Training for Gemini 4: Neon, Hydrogen, Carbon, Decisions! @melvinjohnsonp (VP Post-Training for Gemini) and @osanseviero (DX Lead) from @GoogleDeepMind join us to explain how they locked in to make Gemini 4 the best frontier model GDM has ever produced: • Why turning up model effort can lower the score • How DeepMind grades multi-day tasks like a code reviewer • What feedback from 100,000+ internal Antigravity users changes • Where Carbon and Hydrogen fit, plus a look at Neon in Blender Full episode ↓ inv.kareem.one/RxhG9QCs7bI with @vibhusapra ! Video — https://nitter.kareem.one/latentspacepod/status/2127866374819332408#m",
-   "url": "https://nitter.kareem.one/swyx/status/2127866793515688334#m",
-   "ts": 1796157952,
-   "id": "2127866793515688334#m"
-  },
-  {
-   "handle": "swyx",
-   "name": "swyx",
-   "author": "@swyx",
-   "text": "🆕 Post-Training for Gemini 4: Neon, Hydrogen, Carbon, Decisions! @melvinjohnsonp (VP Post-Training for Gemini) and @osanseviero (DX Lead) from @GoogleDeepMind join us to explain how they locked in to make Gemini 4 the best frontier model GDM has ever produced: • Why turning up model effort can lower the score • How DeepMind grades multi-day tasks like a code reviewer • What feedback from 100,000+ internal Antigravity users changes • Where Carbon and Hydrogen fit, plus a look at Neon in Blender Full episode ↓ inv.kareem.one/RxhG9QCs7bI with @vibhusapra ! Video",
-   "url": "https://nitter.kareem.one/latentspacepod/status/2127866374819332408#m",
-   "ts": 1796157852,
-   "id": "2127866374819332408#m"
-  },
-  {
    "handle": "TheRundownAI",
    "name": "The Rundown AI",
    "author": "@TheRundownAI",
@@ -797,15 +886,6 @@
    "url": "https://nitter.kareem.one/TheRundownAI/status/2127853308606140622#m",
    "ts": 1796154737,
    "id": "2127853308606140622#m"
-  },
-  {
-   "handle": "swyx",
-   "name": "swyx",
-   "author": "@swyx",
-   "text": "ok i know im kind of late to the bandwagon but holy shit gemini neon is the best performance engineer i've ever seen. fast, knowledgeable, comprehensive. 2 prompts: - \"find speed issues\" - \"fix for perf and perceived perf\" and its basically unlimited for $200/mo lol. only gripe i have is CUA is still kinda ass compared to Codex",
-   "url": "https://nitter.kareem.one/swyx/status/2127851987467444559#m",
-   "ts": 1796154422,
-   "id": "2127851987467444559#m"
   },
   {
    "handle": "ZichenWanghere",
@@ -916,15 +996,6 @@
    "id": "2127630384460668973#m"
   },
   {
-   "handle": "swyx",
-   "name": "swyx",
-   "author": "@swyx",
-   "text": "4 years of chatgpt. i remember exactly where i was and what i was wearing. “low key research preview” my ass Sam Altman (@sama) today we launched ChatGPT. try talking with it here: chat.openai.com — https://nitter.kareem.one/sama/status/1598038815599661056#m",
-   "url": "https://nitter.kareem.one/swyx/status/2127626224759714115#m",
-   "ts": 1796100596,
-   "id": "2127626224759714115#m"
-  },
-  {
    "handle": "ZichenWanghere",
    "name": "Zichen Wang",
    "author": "@ZichenWanghere",
@@ -952,33 +1023,6 @@
    "id": "2127548179935633489#m"
   },
   {
-   "handle": "swyx",
-   "name": "swyx",
-   "author": "@swyx",
-   "text": "People gave coding agents the wiring diagram of a fruit fly. Then came Minecraft, Beat Saber, and Bitcoin demos. The map itself took about a decade to build. It covers 166,700 neurons, 125 million synaptic connections, and 11,710 neuron types across one male fruit fly’s brain and nerve cord. 🔬 New Latent Space AI for Science with Viren Jain, who leads connectomics at Google Research. We get into: • How AI and human proofreaders turn electron microscope images into a wiring diagram • Why one reconstruction error can fuse two separate neurons • How a fly figures out which way it’s moving when its head points somewhere else • A Neuroglancer walkthrough of a 3D brain scan • How physically expanding brain tissue lets you see finer details with light • ZAPBench, a forecasting benchmark built from two hours of activity across roughly 70,000 neurons in a larval zebrafish • Whether knowing how neurons are wired helps you predict what fires next • What a mouse brain map could reveal about the appetite circuits that respond to GLP-1 drugs like Ozempic • What a working brain simulation would need to reproduce, and how you’d know it works Watch the full episode on YouTube: inv.kareem.one/watch?v=wxGF8K5Y… Video",
-   "url": "https://nitter.kareem.one/latentspacepod/status/2127505335799910801#m",
-   "ts": 1796071773,
-   "id": "2127505335799910801#m"
-  },
-  {
-   "handle": "Lingling_Wei",
-   "name": "Lingling Wei",
-   "author": "@Lingling_Wei",
-   "text": "New: China’s Xi Jinping was frustrated in early 2024 by the divergence between China’s stock market and India’s, reports WSJ “In Xi’s view, China’s economy is bigger than India’s, so Shanghai and Shenzhen’s bourses should outperform Mumbai”",
-   "url": "https://nitter.kareem.one/MattooShashank/status/2127461955762000264#m",
-   "ts": 1796061431,
-   "id": "2127461955762000264#m"
-  },
-  {
-   "handle": "swyx",
-   "name": "swyx",
-   "author": "@swyx",
-   "text": "It's been fascinating watching how established companies adapt to the AI era. @swyx has been tweeting about how certain SaaS companies are \"refounding\" (e.g. Zapier, HubSpot), but @canva had the resources to build their own models — not so much a refounding as a recentering perhaps. It'll be interesting to see if that helps Canva gain momentum again. As I note in this piece, I'm one of many former Canva users who now relies on tools like Claude Design for most of my graphics work. But I like this direction for Canva; even tho they're middling at the moment in image model benchmarks, they have the user data and evals to quickly become a leader. Check out my post, incl interview with Canva's head of AI research. latent.space/p/canva/",
-   "url": "https://nitter.kareem.one/ricmac/status/2127425821895700536#m",
-   "ts": 1796052816,
-   "id": "2127425821895700536#m"
-  },
-  {
    "handle": "ZichenWanghere",
    "name": "Zichen Wang",
    "author": "@ZichenWanghere",
@@ -986,33 +1030,6 @@
    "url": "https://nitter.kareem.one/yuqiyong/status/2127368956784857434#m",
    "ts": 1796039258,
    "id": "2127368956784857434#m"
-  },
-  {
-   "handle": "swyx",
-   "name": "swyx",
-   "author": "@swyx",
-   "text": "ii dont have to establish my pro ai credentials here, AND i know “the street” is too bearish, but it is their job to do the math. “past predicts future” charts are childish, ignorant and you can do/deserve better en.wikipedia.org/wiki/Minsky… talk to a finance guy for 2 seconds Link Minsky moment - Wikipedia en.wikipedia.org",
-   "url": "https://nitter.kareem.one/swyx/status/2127281826184265814#m",
-   "ts": 1796018485,
-   "id": "2127281826184265814#m"
-  },
-  {
-   "handle": "swyx",
-   "name": "swyx",
-   "author": "@swyx",
-   "text": "wild Jared Sleeper (@JaredSleeper) As of yesterday, Google seems to have the largest share of spend on OpenRouter. This is the third frontier lab leadership change since the summer, and a really impressive come-from-behind on @GoogleDeepMind 's part. — https://nitter.kareem.one/JaredSleeper/status/2127103164960616589#m",
-   "url": "https://nitter.kareem.one/swyx/status/2127263202841182681#m",
-   "ts": 1796014044,
-   "id": "2127263202841182681#m"
-  },
-  {
-   "handle": "swyx",
-   "name": "swyx",
-   "author": "@swyx",
-   "text": "tweeting this chart on thanksgiving week is wild. semi (@SemioticRivalry) I haven't seen anyone discuss how crazy this graph is. This capabilities vs revenue trend is pretty consistent over a few years, yet Wall Street buyside thinks that it very suddenly goes horizontal in 2027. If you disagree, you should probably buy AI stocks immediately! — https://nitter.kareem.one/SemioticRivalry/status/2127122734761332941#m",
-   "url": "https://nitter.kareem.one/swyx/status/2127227032551792874#m",
-   "ts": 1796005421,
-   "id": "2127227032551792874#m"
   },
   {
    "handle": "simonw",
@@ -1033,15 +1050,6 @@
    "id": "2127183361907245554#m"
   },
   {
-   "handle": "swyx",
-   "name": "swyx",
-   "author": "@swyx",
-   "text": "Top TV recommendation: I'm a little late to this party, but @netflix 's Pursuit of Jade is one of the very greatest historical dramas I have ever watched. Properly epic, full of nuance and subtlety, astonishing emotion, gorgeous characters (I've fallen head over heels with the jaw-dropping lead, Tian Xiwei) aethetics that are beautiful beyond all beauty, and there are some wonderful Chinese martial arts and fabulous battle scenes. It’s an utterly foreign world imagined on the scale of Game of Thrones & Lord of the Rings and I'm hooked, staying up until 2am binge watching it night after night. And there are deliciously FORTY episodes (I've only reached half way so we can live in that world for a few more days.) Are there other Chinese shows on this scale to watch after I've done with this? This hints at a whole world of shows I'm longing to discover: recommendations please 🙏",
-   "url": "https://nitter.kareem.one/DalrympleWill/status/2126904128236658748#m",
-   "ts": 1795928434,
-   "id": "2126904128236658748#m"
-  },
-  {
    "handle": "simonw",
    "name": "Simon Willison",
    "author": "@simonw",
@@ -1049,15 +1057,6 @@
    "url": "https://nitter.kareem.one/simonw/status/2126853663989887400#m",
    "ts": 1795916403,
    "id": "2126853663989887400#m"
-  },
-  {
-   "handle": "swyx",
-   "name": "swyx",
-   "author": "@swyx",
-   "text": "Thariq Shihipar pays for two $200 AI plans, Codex and Claude. He hasn't hit a limit on either. He's not short on tokens, he says. Not really short on smarter models. Maybe ambition. Same for most of us, honestly. A bigger plan won't help if the project is still a to-do app. Thariq on the Latent Space podcast. Video",
-   "url": "https://nitter.kareem.one/somi_ai/status/2126837757381415364#m",
-   "ts": 1795912610,
-   "id": "2126837757381415364#m"
   },
   {
    "handle": "simonw",
@@ -1328,15 +1327,6 @@
    "url": "https://nitter.kareem.one/bcherny/status/2119873095129550880#m",
    "ts": 1794252105,
    "id": "2119873095129550880#m"
-  },
-  {
-   "handle": "swyx",
-   "name": "swyx",
-   "author": "@swyx",
-   "text": "Voice mode in Antigravity powered by the Gemini Live model is here!🎤🚀 It started as a quick prototype after catching up with @kevinhou22 at the @aiDotEngineer speaker’s lounge Seeing dogfooders across product, marketing, and engineering jumping into hour+ long sessions internally has been amazing! We’re really entering the world of Jarvis🤖. Lots of exciting research and product investments on our end coming . DM is open for feedback!!! Kevin Hou (@kevinhou22) Today’s launch: voice mode in antigravity 🗣️ Talk to your agents naturally and even interrupt to steer. You might even find yourself saying thank you :) Let us know what you think — DMs always open Video — https://nitter.kareem.one/kevinhou22/status/2118777476885389424#m",
-   "url": "https://nitter.kareem.one/valeriawu_/status/2118843884822470983#m",
-   "ts": 1794006723,
-   "id": "2118843884822470983#m"
   },
   {
    "handle": "bcherny",
