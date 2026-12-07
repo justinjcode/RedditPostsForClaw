@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06T03:24:16.456Z",
+ "updated_at": "2026-12-07T03:43:55.918Z",
  "collection": "TOP_FREE",
  "country": "us",
  "apps": [
@@ -8,420 +8,420 @@
    "appId": "com.facebook.aura",
    "title": "Muse from Meta",
    "developer": "Meta Platforms, Inc.",
-   "score": 4.8202863
+   "score": 4.8183722
   },
   {
    "rank": 2,
-   "appId": "com.ss.android.ugc.tiktok.pro",
-   "title": "TikTok Pro - Events",
-   "developer": "TikTok Pte. Ltd.",
-   "score": 4.5146403
-  },
-  {
-   "rank": 3,
    "appId": "com.eet.settings.launcher",
    "title": "Settings Home",
    "developer": "Utility Apps Home",
-   "score": 4.167455
+   "score": 4.109091
   },
   {
-   "rank": 4,
+   "rank": 3,
    "appId": "com.openai.chatgpt",
    "title": "ChatGPT",
    "developer": "OpenAI",
-   "score": 4.7868123
+   "score": 4.7869363
+  },
+  {
+   "rank": 4,
+   "appId": "com.ss.android.ugc.tiktok.pro",
+   "title": "TikTok Pro - Events",
+   "developer": "TikTok Pte. Ltd.",
+   "score": 4.5069027
   },
   {
    "rank": 5,
-   "appId": "gov.trumpaccounts.goldeneagle",
-   "title": "Trump Accounts: Official App",
-   "developer": "Department of the Treasury",
-   "score": 4.8138657
+   "appId": "iq.gov.ur.mubadarat",
+   "title": "مبادرة وطن",
+   "developer": "Prime Minister Office",
+   "score": 3.9094076
   },
   {
    "rank": 6,
    "appId": "com.tmobile.tuesdays",
    "title": "T-Life",
    "developer": "T-Mobile USA",
-   "score": 4.5982466
+   "score": 4.597891
   },
   {
    "rank": 7,
-   "appId": "com.zhiliaoapp.musically",
-   "title": "TikTok - Videos, Shop & LIVE",
-   "developer": "TikTok Pte. Ltd.",
-   "score": 3.9446175
+   "appId": "gov.trumpaccounts.goldeneagle",
+   "title": "Trump Accounts: Official App",
+   "developer": "Department of the Treasury",
+   "score": 4.822861
   },
   {
    "rank": 8,
-   "appId": "com.whatsapp",
-   "title": "WhatsApp",
-   "developer": "WhatsApp LLC",
-   "score": 4.634907
+   "appId": "com.zhiliaoapp.musically",
+   "title": "TikTok - Videos, Shop & LIVE",
+   "developer": "TikTok Pte. Ltd.",
+   "score": 3.9436436
   },
   {
    "rank": 9,
-   "appId": "com.drama.free",
-   "title": "FreeDrama: Short Drama & Reels",
-   "developer": "Kuku Technologies Limited",
-   "score": 4.5721207
+   "appId": "com.whatsapp",
+   "title": "WhatsApp",
+   "developer": "WhatsApp LLC",
+   "score": 4.635176
   },
   {
    "rank": 10,
-   "appId": "com.instagram.android",
-   "title": "Instagram",
-   "developer": "Instagram",
-   "score": 3.982264
-  },
-  {
-   "rank": 11,
-   "appId": "com.shopify.arrive",
-   "title": "Shop: Track, Pay, Discover",
-   "developer": "Shopify Inc.",
-   "score": 4.444999
-  },
-  {
-   "rank": 12,
    "appId": "com.ss.android.ttmd.video",
    "title": "PineDrama - Short Dramas",
    "developer": "TikTok Pte. Ltd.",
-   "score": 4.6002474
+   "score": 4.5922675
+  },
+  {
+   "rank": 11,
+   "appId": "com.drama.free",
+   "title": "FreeDrama: Short Drama & Reels",
+   "developer": "Kuku Technologies Limited",
+   "score": 4.5720596
+  },
+  {
+   "rank": 12,
+   "appId": "com.instagram.android",
+   "title": "Instagram",
+   "developer": "Instagram",
+   "score": 3.9818754
   },
   {
    "rank": 13,
-   "appId": "iq.gov.ur.mubadarat",
-   "title": "مبادرة وطن",
-   "developer": "Prime Minister Office",
-   "score": 4.361702
+   "appId": "com.shopify.arrive",
+   "title": "Shop: Track, Pay, Discover",
+   "developer": "Shopify Inc.",
+   "score": 4.4419546
   },
   {
    "rank": 14,
-   "appId": "com.spotify.music",
-   "title": "Spotify: Music and Podcasts",
-   "developer": "Spotify AB",
-   "score": 4.3486633
-  },
-  {
-   "rank": 15,
-   "appId": "com.squareup.cash",
-   "title": "Cash App",
-   "developer": "Block, Inc.",
-   "score": 4.7072363
-  },
-  {
-   "rank": 16,
    "appId": "com.facebook.katana",
    "title": "Facebook",
    "developer": "Meta Platforms, Inc.",
-   "score": 4.560229
+   "score": 4.560346
   },
   {
-   "rank": 17,
+   "rank": 15,
    "appId": "com.einnovation.temu",
    "title": "Temu: Shop Like a Billionaire",
    "developer": "Temu",
-   "score": 4.465562
+   "score": 4.467526
   },
   {
-   "rank": 18,
-   "appId": "io.playout",
-   "title": "Playout: Earn Money",
-   "developer": "Loyalty Gaming",
-   "score": 4.457241
+   "rank": 16,
+   "appId": "com.squareup.cash",
+   "title": "Cash App",
+   "developer": "Block, Inc.",
+   "score": 4.7071114
   },
   {
-   "rank": 19,
-   "appId": "com.twitter.android",
-   "title": "X",
-   "developer": "X Corp.",
-   "score": 4.8160524
-  },
-  {
-   "rank": 20,
+   "rank": 17,
    "appId": "fr.vinted",
    "title": "Vinted: Shop & sell pre-loved",
    "developer": "Vinted",
-   "score": 4.343816
+   "score": 4.336413
+  },
+  {
+   "rank": 18,
+   "appId": "com.twitter.android",
+   "title": "X",
+   "developer": "X Corp.",
+   "score": 4.817138
+  },
+  {
+   "rank": 19,
+   "appId": "com.newleaf.app.android.victor",
+   "title": "ReelShort - Stream Drama & TV",
+   "developer": "NewLeaf Publishing",
+   "score": 3.7402632
+  },
+  {
+   "rank": 20,
+   "appId": "com.spotify.music",
+   "title": "Spotify: Music and Podcasts",
+   "developer": "Spotify AB",
+   "score": 4.34885
   },
   {
    "rank": 21,
-   "appId": "com.anthropic.claude",
-   "title": "Claude by Anthropic",
-   "developer": "Anthropic PBC",
-   "score": 4.5830283
-  },
-  {
-   "rank": 22,
-   "appId": "com.reddit.frontpage",
-   "title": "Reddit",
-   "developer": "reddit Inc.",
-   "score": 4.5460105
-  },
-  {
-   "rank": 23,
    "appId": "com.lemon.lvoverseas",
    "title": "CapCut - Video Editor",
    "developer": "Bytedance Pte. Ltd.",
-   "score": 3.5574293
+   "score": 3.5592704
+  },
+  {
+   "rank": 22,
+   "appId": "io.playout",
+   "title": "Playout: Earn Money",
+   "developer": "Loyalty Gaming",
+   "score": 4.440616
+  },
+  {
+   "rank": 23,
+   "appId": "com.reddit.frontpage",
+   "title": "Reddit",
+   "developer": "reddit Inc.",
+   "score": 4.545746
   },
   {
    "rank": 24,
-   "appId": "com.facebook.orca",
-   "title": "Messenger",
-   "developer": "Meta Platforms, Inc.",
-   "score": 4.7141786
+   "appId": "com.anthropic.claude",
+   "title": "Claude by Anthropic",
+   "developer": "Anthropic PBC",
+   "score": 4.5859847
   },
   {
    "rank": 25,
-   "appId": "com.enflick.android.TextNow",
-   "title": "TextNow: Call + Text Unlimited",
-   "developer": "TextNow, Inc.",
-   "score": 4.6113887
+   "appId": "com.dealseekorg.dealseek",
+   "title": "DealSeek: Coupons & Discounts",
+   "developer": "DealSeek LLC",
+   "score": 4.836922
   },
   {
    "rank": 26,
    "appId": "com.snapchat.android",
    "title": "Snapchat",
    "developer": "Snap Inc",
-   "score": 4.151582
+   "score": 4.15093
   },
   {
    "rank": 27,
-   "appId": "com.dealseekorg.dealseek",
-   "title": "DealSeek: Coupons & Discounts",
-   "developer": "DealSeek LLC",
-   "score": 4.8340883
+   "appId": "com.kalshi.mobile",
+   "title": "Kalshi: Trade Sports & Events",
+   "developer": "KalshiEX LLC",
+   "score": 4.715923
   },
   {
    "rank": 28,
    "appId": "com.tiktok.lite.go",
    "title": "TikTok Lite - Faster TikTok",
    "developer": "TikTok Pte. Ltd.",
-   "score": 4.2371716
+   "score": 4.2376437
   },
   {
    "rank": 29,
-   "appId": "com.newleaf.app.android.victor",
-   "title": "ReelShort - Stream Drama & TV",
-   "developer": "NewLeaf Publishing",
-   "score": 3.742624
+   "appId": "com.facebook.orca",
+   "title": "Messenger",
+   "developer": "Meta Platforms, Inc.",
+   "score": 4.714564
   },
   {
    "rank": 30,
-   "appId": "com.walmart.android",
-   "title": "Walmart: Shopping & Savings",
-   "developer": "Walmart",
-   "score": 4.7068906
+   "appId": "com.enflick.android.TextNow",
+   "title": "TextNow: Call + Text Unlimited",
+   "developer": "TextNow, Inc.",
+   "score": 4.611708
   },
   {
    "rank": 31,
-   "appId": "com.whatnot_mobile",
-   "title": "Whatnot: Shop, Sell, Connect",
-   "developer": "Whatnot Inc.",
-   "score": 4.752168
+   "appId": "com.walmart.android",
+   "title": "Walmart: Shopping & Savings",
+   "developer": "Walmart",
+   "score": 4.706765
   },
   {
    "rank": 32,
-   "appId": "com.kalshi.mobile",
-   "title": "Kalshi: Trade Sports & Events",
-   "developer": "KalshiEX LLC",
-   "score": 4.7174335
+   "appId": "com.whatnot_mobile",
+   "title": "Whatnot: Shop, Sell, Connect",
+   "developer": "Whatnot Inc.",
+   "score": 4.753515
   },
   {
    "rank": 33,
-   "appId": "com.onefinance.one",
-   "title": "OnePay – Mobile Banking",
-   "developer": "ONE Finance, Inc.",
-   "score": 4.7609797
-  },
-  {
-   "rank": 34,
-   "appId": "com.paypal.android.p2pmobile",
-   "title": "PayPal - Pay, Send, Save",
-   "developer": "PayPal Mobile",
-   "score": 4.1807256
-  },
-  {
-   "rank": 35,
    "appId": "org.telegram.messenger",
    "title": "Telegram",
    "developer": "Telegram FZ-LLC",
-   "score": 3.8258934
+   "score": 3.826846
+  },
+  {
+   "rank": 34,
+   "appId": "com.onefinance.one",
+   "title": "OnePay – Mobile Banking",
+   "developer": "ONE Finance, Inc.",
+   "score": 4.76119
+  },
+  {
+   "rank": 35,
+   "appId": "com.paypal.android.p2pmobile",
+   "title": "PayPal - Pay, Send, Save",
+   "developer": "PayPal Mobile",
+   "score": 4.1803346
   },
   {
    "rank": 36,
-   "appId": "com.blink.drama.player",
-   "title": "BlinkDrama - HD Short Dramas",
-   "developer": "Atlas Ventures Culture & Technology Limited",
-   "score": 4.564635
-  },
-  {
-   "rank": 37,
    "appId": "com.tubitv",
    "title": "Tubi: Free Movies & Live TV",
    "developer": "Tubi TV",
-   "score": 4.85988
+   "score": 4.8599844
+  },
+  {
+   "rank": 37,
+   "appId": "com.blink.drama.player",
+   "title": "BlinkDrama - HD Short Dramas",
+   "developer": "Atlas Ventures Culture & Technology Limited",
+   "score": 4.563058
   },
   {
    "rank": 38,
-   "appId": "com.amazon.avod.thirdpartyclient",
-   "title": "Prime Video",
-   "developer": "Amazon Mobile LLC",
-   "score": 4.6718907
-  },
-  {
-   "rank": 39,
-   "appId": "com.freecash.app2",
-   "title": "Freecash: Get Rewarded",
-   "developer": "Freecash",
-   "score": 4.55221
-  },
-  {
-   "rank": 40,
-   "appId": "com.azure.authenticator",
-   "title": "Microsoft Authenticator",
-   "developer": "Microsoft Corporation",
-   "score": 4.6227093
-  },
-  {
-   "rank": 41,
-   "appId": "com.life360.android.safetymapd",
-   "title": "Life360: Family Safety & GPS",
-   "developer": "Life360",
-   "score": 4.7592435
-  },
-  {
-   "rank": 42,
    "appId": "com.dd.doordash",
    "title": "DoorDash: Food, Grocery, More",
    "developer": "DoorDash",
-   "score": 4.6590037
+   "score": 4.659145
   },
   {
-   "rank": 43,
-   "appId": "com.amazon.mShop.android.shopping",
-   "title": "Amazon Shopping",
-   "developer": "Amazon Mobile LLC",
-   "score": 4.3963194
-  },
-  {
-   "rank": 44,
+   "rank": 39,
    "appId": "com.wake.box.ryan",
    "title": "WakeBox",
    "developer": "BLYTHEWOOD NY LLC",
-   "score": 4
+   "score": 4.0118694
   },
   {
-   "rank": 45,
-   "appId": "com.identify.track.coinscope",
-   "title": "CoinScope: AI Identifier",
-   "developer": "speakapps.net",
-   "score": 3.99
+   "rank": 40,
+   "appId": "com.life360.android.safetymapd",
+   "title": "Life360: Family Safety & GPS",
+   "developer": "Life360",
+   "score": 4.758717
   },
   {
-   "rank": 46,
-   "appId": "ai.starvia.diy.statusbar.emoji.battery",
-   "title": "DIY Status Bar: Emoji Battery",
-   "developer": "STARVIA COMPANY LIMITED",
-   "score": 4.554167
-  },
-  {
-   "rank": 47,
-   "appId": "com.tracerofficial",
-   "title": "AHEALTH: Get Healthy Get Paid",
-   "developer": "Gravity Ltd",
-   "score": 4.6514363
-  },
-  {
-   "rank": 48,
-   "appId": "com.alibaba.aliexpresshd",
-   "title": "AliExpress - Shopping App",
-   "developer": "Alibaba Mobile",
-   "score": 4.2237525
-  },
-  {
-   "rank": 49,
-   "appId": "com.microsoft.teams",
-   "title": "Microsoft Teams",
-   "developer": "Microsoft Corporation",
-   "score": 4.651528
-  },
-  {
-   "rank": 50,
-   "appId": "com.doordash.driverapp",
-   "title": "DoorDash - Dasher",
-   "developer": "DoorDash",
-   "score": 4.549739
-  },
-  {
-   "rank": 51,
+   "rank": 41,
    "appId": "com.storymatrix.drama",
    "title": "DramaBox - Stream Drama Shorts",
    "developer": "STORYMATRIX",
-   "score": 4.543474
+   "score": 4.5430856
   },
   {
-   "rank": 52,
-   "appId": "com.venmo",
-   "title": "Venmo",
-   "developer": "PayPal Mobile",
-   "score": 3.966711
+   "rank": 42,
+   "appId": "com.identify.track.coinscope",
+   "title": "CoinScope: AI Identifier",
+   "developer": "speakapps.net",
+   "score": 4.03
   },
   {
-   "rank": 53,
+   "rank": 43,
+   "appId": "com.alibaba.aliexpresshd",
+   "title": "AliExpress - Shopping App",
+   "developer": "Alibaba Mobile",
+   "score": 4.2234297
+  },
+  {
+   "rank": 44,
+   "appId": "com.freecash.app2",
+   "title": "Freecash: Get Rewarded",
+   "developer": "Freecash",
+   "score": 4.5522933
+  },
+  {
+   "rank": 45,
+   "appId": "com.amazon.mShop.android.shopping",
+   "title": "Amazon Shopping",
+   "developer": "Amazon Mobile LLC",
+   "score": 4.397342
+  },
+  {
+   "rank": 46,
    "appId": "com.discord",
    "title": "Discord - Talk, Play, Hang Out",
    "developer": "Discord Inc.",
-   "score": 4.2812266
+   "score": 4.2811513
   },
   {
-   "rank": 54,
-   "appId": "com.google.android.apps.bard",
-   "title": "Google Gemini",
-   "developer": "Google LLC",
-   "score": 4.57744
-  },
-  {
-   "rank": 55,
+   "rank": 47,
    "appId": "com.pinterest",
    "title": "Pinterest",
    "developer": "Pinterest",
-   "score": 4.2060504
+   "score": 4.205656
   },
   {
-   "rank": 56,
-   "appId": "com.netshort.abroad",
-   "title": "NetShort - Popular Dramas & TV",
-   "developer": "NETSTORY PTE. LTD.",
-   "score": 4.6084228
-  },
-  {
-   "rank": 57,
-   "appId": "com.pdfreader.master.utgerful",
-   "title": "PDF Reader: Documents Master",
-   "developer": "Praya",
-   "score": 3.69
-  },
-  {
-   "rank": 58,
+   "rank": 48,
    "appId": "com.netflix.mediaclient",
    "title": "Netflix",
    "developer": "Netflix, Inc.",
-   "score": 4.808534
+   "score": 4.808648
   },
   {
-   "rank": 59,
-   "appId": "com.ubercab",
-   "title": "Uber: Rides, eats, hotels",
-   "developer": "Uber Technologies, Inc.",
-   "score": 4.7347884
+   "rank": 49,
+   "appId": "com.amazon.avod.thirdpartyclient",
+   "title": "Prime Video",
+   "developer": "Amazon Mobile LLC",
+   "score": 4.671778
   },
   {
-   "rank": 60,
+   "rank": 50,
+   "appId": "com.venmo",
+   "title": "Venmo",
+   "developer": "PayPal Mobile",
+   "score": 3.9655955
+  },
+  {
+   "rank": 51,
+   "appId": "com.tracerofficial",
+   "title": "AHEALTH: Get Healthy Get Paid",
+   "developer": "Gravity Ltd",
+   "score": 4.6442904
+  },
+  {
+   "rank": 52,
+   "appId": "com.doordash.driverapp",
+   "title": "DoorDash - Dasher",
+   "developer": "DoorDash",
+   "score": 4.549334
+  },
+  {
+   "rank": 53,
+   "appId": "com.google.android.apps.bard",
+   "title": "Google Gemini",
+   "developer": "Google LLC",
+   "score": 4.579934
+  },
+  {
+   "rank": 54,
+   "appId": "link.socialai.app",
+   "title": "status - sims but social media",
+   "developer": "WishRoll",
+   "score": 4.304861
+  },
+  {
+   "rank": 55,
    "appId": "com.mcdonalds.app",
    "title": "McDonald's",
    "developer": "McDonalds USA, LLC",
-   "score": 3.9305675
+   "score": 3.9300835
+  },
+  {
+   "rank": 56,
+   "appId": "com.ubercab",
+   "title": "Uber: Rides, eats, hotels",
+   "developer": "Uber Technologies, Inc.",
+   "score": 4.7345724
+  },
+  {
+   "rank": 57,
+   "appId": "com.netshort.abroad",
+   "title": "NetShort - Popular Dramas & TV",
+   "developer": "NETSTORY PTE. LTD.",
+   "score": 4.6057773
+  },
+  {
+   "rank": 58,
+   "appId": "com.gowish.app",
+   "title": "GoWish - Your Digital Wishlist",
+   "developer": "Ønskeskyen ApS",
+   "score": 3.2635229
+  },
+  {
+   "rank": 59,
+   "appId": "com.depop",
+   "title": "Depop - Buy & Sell Clothes",
+   "developer": "Depop",
+   "score": 4.7785077
+  },
+  {
+   "rank": 60,
+   "appId": "com.justplay.app",
+   "title": "JustPlay: Earn Money or Donate",
+   "developer": "JustPlay GmbH",
+   "score": 4.391134
   }
  ]
 }
