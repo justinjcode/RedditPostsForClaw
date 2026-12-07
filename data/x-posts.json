@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-07T02:53:23Z",
+ "generated_at": "2026-12-07T12:16:49Z",
  "accounts_ok": [
+  "Lingling_Wei",
   "TheRundownAI",
   "ZichenWanghere",
-  "bcherny",
   "elonmusk",
   "realDonaldTrump",
   "simonw",
@@ -11,90 +11,243 @@
   "thsottiaux"
  ],
  "errors": [
-  "@Lingling_Wei: all instances failed"
+  "@bcherny: all instances failed"
  ],
  "count": 177,
  "items": [
   {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "Elon Musk on how superintelligence and robotics will transform humanity: “AI and robotics is a supersonic tsunami. This is really gonna be the most radical change that we’ve ever seen” Video",
-   "url": "https://nitter.kareem.one/XFreeze/status/2129763155501060355#m",
-   "ts": 1796610080,
-   "id": "2129763155501060355#m"
+   "handle": "TheRundownAI",
+   "name": "The Rundown AI",
+   "author": "@TheRundownAI",
+   "text": "Read more: therundownai.beehiiv.com/p/t… Link The NSA's quiet brake on frontier AI The NSA is quietly vetting frontier AI models, with Washington reportedly blocking some releases and asking labs to pause. Here's what it means for AI's future. therundownai.beehiiv.com",
+   "url": "https://nitter.kareem.one/TheRundownAI/status/2129901302981292042#m",
+   "ts": 1796643016,
+   "id": "2129901302981292042#m"
+  },
+  {
+   "handle": "TheRundownAI",
+   "name": "The Rundown AI",
+   "author": "@TheRundownAI",
+   "text": "Top stories in AI today: - Report: NSA quietly policing frontier AI - The Rundown Roundtable: Our AI use cases - Find out which Copilot you have at work - Anthropic matches OpenAI in sharing guarded AI data",
+   "url": "https://nitter.kareem.one/TheRundownAI/status/2129901297864208672#m",
+   "ts": 1796643015,
+   "id": "2129901297864208672#m"
+  },
+  {
+   "handle": "ZichenWanghere",
+   "name": "Zichen Wang",
+   "author": "@ZichenWanghere",
+   "text": "看到梁杰才的捐款名单，得出一个感慨：华裔能和韩裔一起成为亚裔，值得。",
+   "url": "https://nitter.kareem.one/mranti/status/2129889562201928041#m",
+   "ts": 1796640217,
+   "id": "2129889562201928041#m"
+  },
+  {
+   "handle": "ZichenWanghere",
+   "name": "Zichen Wang",
+   "author": "@ZichenWanghere",
+   "text": "天冷了猫就知道要进猫窝了，它们自己会知道哪里暖和",
+   "url": "https://nitter.kareem.one/BadDogEgg/status/2129860418176987627#m",
+   "ts": 1796633269,
+   "id": "2129860418176987627#m"
+  },
+  {
+   "handle": "ZichenWanghere",
+   "name": "Zichen Wang",
+   "author": "@ZichenWanghere",
+   "text": "By this definition the entire Chinese tech circle are spies. And all foreign firms who have China business. Josh Rogin (@joshrogin) In other words, Alice Huang was a Chinese intelligence asset. — https://nitter.kareem.one/joshrogin/status/2129603442440298856#m",
+   "url": "https://nitter.kareem.one/zijing_wu/status/2129860344063709413#m",
+   "ts": 1796633251,
+   "id": "2129860344063709413#m"
+  },
+  {
+   "handle": "ZichenWanghere",
+   "name": "Zichen Wang",
+   "author": "@ZichenWanghere",
+   "text": "Huge week ahead for EU-China relations. To get a sense of just how dramatically the ground has shifted in Europe, read this position paper from Germany's automotive lobby, the VDA (flagged by @ShahinVallee in his excellent newsletter). Some remarkable stuff in here.",
+   "url": "https://nitter.kareem.one/fbermingham/status/2129842343096262657#m",
+   "ts": 1796628959,
+   "id": "2129842343096262657#m"
   },
   {
    "handle": "elonmusk",
    "name": "Elon Musk",
    "author": "@elonmusk",
-   "text": "Stay curious. Every day I’m setting up something new with Grok @bot , and it’s helping me in ways I couldn’t imagine. Today I set up my messages and phone number. I can’t wait to become more efficient and flexible.",
-   "url": "https://nitter.kareem.one/teslaownersSV/status/2129761012912205880#m",
-   "ts": 1796609569,
-   "id": "2129761012912205880#m"
+   "text": "I hope so Andrew Curran (@AndrewCurran_) Dario Amodei agrees with Elon. In his essay The Adolescence of Technology, he wrote that the creation of powerful AI 'was probably inevitable the instant humanity invented the transistor, or arguably even earlier when we first learned to control fire.' — https://nitter.kareem.one/AndrewCurran_/status/2129771992970936713#m",
+   "url": "https://nitter.kareem.one/elonmusk/status/2129840845641932826#m",
+   "ts": 1796628602,
+   "id": "2129840845641932826#m"
   },
   {
    "handle": "elonmusk",
    "name": "Elon Musk",
    "author": "@elonmusk",
-   "text": "Small, but important KanekoaTheGreat (@KanekoaTheGreat) Elon Musk explains how DOGE closed a loophole that let hundreds of billions in federal payments go out with no congressional code and no explanation: \"There are like, last we counted, 14 or 15 what I call magic money computers. They just issue money, kind of open loop. And the biggest one is PAM.\" \"The congressional appropriation code was optional, and the comment code, the explanation field was optional. So there were just vast numbers of payments going through that had no congressional payment code associated with them.\" \"If it's a recurring payment, if they changed jobs, retired, died or whatever, the money would just keep flowing. It's like leaving the tap running.\" \"This happened to a friend of mine where he built some Section 8 housing, and they sold it, and the government kept sending him money. And he tried for a year to get the government to stop sending him money… They don't know how to turn it off.\" \"One of the things we did at DOGE was we made the congressional appropriation code and the comment field mandatory… You can have it be wrong, but it just can't be empty.\" \"I think that change alone, my guess is, saved 100 or $200 billion a year.\" Full interview w/ @Timcast : nitter.kareem.one/Timcast/status/2129742… Video — https://nitter.kareem.one/KanekoaTheGreat/status/2129758634855092569#m",
-   "url": "https://nitter.kareem.one/elonmusk/status/2129759271063789624#m",
-   "ts": 1796609153,
-   "id": "2129759271063789624#m"
+   "text": "𝕏 is the only platform that matters for serious issues Fireside Alpha (@firesidealpha) Elon Musk says X is setting engagement records almost every week and remains the platform for influence: “World leaders are not really making their statements on TikTok. That’d be cheesy.” MUSK: “We are seeing all-time highs. I’d say almost every week or every other week, we see an all-time high in terms of user seconds. “A16Z just put out a thing showing that, I think, almost every other social network or media, YouTube included, I think. Maybe YouTube went up, I don’t know. But I think almost every other social network declined in user seconds, and we increased.” POOL: “It’s because it’s the only space that matters. And I don’t mean YouTube and TikTok or whatever.” MUSK: “For influence, if you’re a smart person, not just a social media influencer, an actual real-world influencer, you’re on X. It’s where the smart people are. “World leaders are not really making their statements on TikTok. That’d be cheesy.” Video — https://nitter.kareem.one/firesidealpha/status/2129831167759184309#m",
+   "url": "https://nitter.kareem.one/elonmusk/status/2129838721851679071#m",
+   "ts": 1796628096,
+   "id": "2129838721851679071#m"
   },
   {
    "handle": "elonmusk",
    "name": "Elon Musk",
    "author": "@elonmusk",
-   "text": "Conversation with Tim Pool Tim Pool (@Timcast) Elon Musk: \"We're In The Singularity\" — Billions Of Robots Are Coming I sat down with Elon Musk to discuss the AI singularity and how the world as we know it is about to change dramatically. Billions of robots are coming, human labor may become obsolete, and Elon predicts an era of unprecedented abundance and \"Universal Epic Income\" within 5-10 years. We also get into whether we're living in a simulation, Neuralink, population collapse, colonizing Mars, and the insane amount of government waste and fraud Elon says he uncovered during his time with DOGE. @elonmusk Video — https://nitter.kareem.one/Timcast/status/2129742690116149433#m",
-   "url": "https://nitter.kareem.one/elonmusk/status/2129758091801460980#m",
-   "ts": 1796608872,
-   "id": "2129758091801460980#m"
+   "text": "Ron Perlman is a mensch. Bravo! Piers Morgan Uncensored (@PiersUncensored) \"I have a list of things that completely f***ing p*** me off... please, come for me!\" Ron Perlman gives his uncensored view on the John Wayne airport name change: \"Grow a f***ing pair!\" Watch more 👇 📺 inv.kareem.one/d24KbJ-RIeA @piersmorgan | @perlmutations Video — https://nitter.kareem.one/PiersUncensored/status/2128604347898396718#m",
+   "url": "https://nitter.kareem.one/elonmusk/status/2129837368693698896#m",
+   "ts": 1796627773,
+   "id": "2129837368693698896#m"
   },
   {
    "handle": "elonmusk",
    "name": "Elon Musk",
    "author": "@elonmusk",
-   "text": "The curious question is why does Gates, who is extremely wealthy and has a massive foundation, need all this taxpayer money? Something fishy about this. FischerKing (@FischerKing64) Most people have the impression that the Gates Foundation leverages the enormous wealth of Gates himself to make the world a \"better place.\" But when you're getting billions from the taxpayer, it starts to look like another jobs program for sociology majors. — https://nitter.kareem.one/FischerKing64/status/2129622713736306752#m",
-   "url": "https://nitter.kareem.one/elonmusk/status/2129756004309200926#m",
-   "ts": 1796608375,
-   "id": "2129756004309200926#m"
+   "text": "ELON MUSK: Tesla’s market cap is now about 1,000 times higher than when it went public. “If you put money in SpaceX and Tesla, I think the probability of it being worth a lot in the future is very high. It certainly has been true thus far. … When I took Tesla public, market cap was about $1.5 billion. It’s now 1,000 times higher.” Video",
+   "url": "https://nitter.kareem.one/cb_doge/status/2129837229103358225#m",
+   "ts": 1796627740,
+   "id": "2129837229103358225#m"
   },
   {
    "handle": "elonmusk",
    "name": "Elon Musk",
    "author": "@elonmusk",
-   "text": "I keep thinking about what Elon Musk posted today. He said USAID was a slush fund for Bill Gates. That is a hard charge, and I want the facts under it, not just the heat. This morning, @elonmusk quoted research from Mike Benz. @MikeBenzCyber says USAID awarded $173,704,380,773.42, about $173.7 billion, in direct or pass-through grants to 621 different Gates Foundation grantees or partners. Benz is also clear about a distinction that matters. He says USAID did not make direct grants to the Gates Foundation itself. It poured that money into the Gates Foundation ecosystem. That is still an enormous overlap, and it deserves a hard look. The personnel ties are not a secret either. Rajiv Shah spent years in leadership at the Gates Foundation, including as director of agricultural development. He later served as administrator of USAID under President Obama, from 2010 to 2015. That is @rajshah . Benz also says there are 1,911,486 emails between USAID and the Gates Foundation. I have not counted those emails myself, and the public post did not give a date range. If that number is even close, it is hard to argue these were distant institutions. This blew up after @BillGates went on @TheEconomist and called Musk's claim that nobody died from the USAID cuts a \"horrendous lie.\" Gates said there have been hundreds of thousands of deaths, and that DOGE put USAID into the wood chipper. Musk has said the opposite, that funding was shifted to the State Department and that the death claims are ",
-   "url": "https://nitter.kareem.one/ALScyborg/status/2129754958748856571#m",
-   "ts": 1796608125,
-   "id": "2129754958748856571#m"
+   "text": "Communism was not just breadlines, it was also ugly shoes that didn’t fit you 😩 George (@BehizyTweets) Folks, I’m afraid Elon just gave us another banger against socialists/commies. “By degrees, the closer you get to communism, the shittier things get.\" \"It's not just that communism had bread lines. They also had bad shoes.\" 😂😂😂 Video — https://nitter.kareem.one/BehizyTweets/status/2129797765178003644#m",
+   "url": "https://nitter.kareem.one/elonmusk/status/2129836102353662381#m",
+   "ts": 1796627471,
+   "id": "2129836102353662381#m"
   },
   {
    "handle": "elonmusk",
    "name": "Elon Musk",
    "author": "@elonmusk",
-   "text": "The circle of graft Gail Alfar (@gailalfaratx) Gates Foundation —> Rajiv Shah Rajiv Shah —> head of USAID USAID —> $4 billion to Gavi Gavi —> Gates sits on the board Taxpayer money —> USAID —> Gates projects Elon “cut” USAID —> Gates called him a liar — https://nitter.kareem.one/gailalfaratx/status/2129741502658355279#m",
-   "url": "https://nitter.kareem.one/elonmusk/status/2129750307793949058#m",
-   "ts": 1796607016,
-   "id": "2129750307793949058#m"
+   "text": "Elon Musk on why prosperous countries stop having babies: \"the opportunities for hedonism increase\" ELON MUSK: \"The United States has been below replacement birth rate since roughly '71. I mean, it briefly touched above replacement for a split second. But basically, the domestic population in the U.S. has been declining in terms of babies born domestically. It's been below replacement for like 55 years. \"And the same is true in basically any country that achieves a certain level of prosperity. So it's maybe somewhat counterintuitive to most people that the wealthier a country gets, the lower the birth rate. \"And this is not just true in modern day. It was true with the ancient Greeks, the Romans, Babylonians. You look throughout history, and any society that achieved a sustained period of prosperity with no serious external threat experienced a low birth rate.\" TIM POOL: \"But why is that? Or what do you think?\" ELON MUSK: \"Yeah. Essentially, the opportunities for hedonism increase. Like, basically, having fun. And if there's no external threat, that's why I tried to state it carefully. It's like you have to have sustained prosperity for a long time, several generations, and also have no external threat. \"So Rome, for example, had very high birth rate during the wars with Carthage. But several generations after the wars with Carthage, they had severe birth rate issues. Like, the birth rate dropped dramatically because there was no threat.\" Video",
+   "url": "https://nitter.kareem.one/firesidealpha/status/2129833523381227668#m",
+   "ts": 1796626857,
+   "id": "2129833523381227668#m"
   },
   {
    "handle": "elonmusk",
    "name": "Elon Musk",
    "author": "@elonmusk",
-   "text": "I’ve tried all the AIs. Grok @bot is by far the best and most truthful/ resourceful.",
-   "url": "https://nitter.kareem.one/teslaownersSV/status/2129749856323530906#m",
-   "ts": 1796606909,
-   "id": "2129749856323530906#m"
+   "text": "Grok Bot is currently going through all my credit card accounts, bank accounts, and emails to find every expense possible for my accounting for 2026. This would have taken me at least two days. Took two minutes with @bot and everything will be done while I sleep. Thanks, @elonmusk !",
+   "url": "https://nitter.kareem.one/BillboardChris/status/2129827290754486434#m",
+   "ts": 1796625371,
+   "id": "2129827290754486434#m"
   },
   {
    "handle": "elonmusk",
    "name": "Elon Musk",
    "author": "@elonmusk",
-   "text": "PoE2 is one of the best games ever made Path of Exile (@pathofexile) With Path of Exile 2 fully releasing in just a few days, there are still some questions you might have about the launch. In this news post, we’ve gathered some information that might be useful to both new and existing players. pathofexile2.com/community/p… — https://nitter.kareem.one/pathofexile/status/2129737830654152896#m",
-   "url": "https://nitter.kareem.one/elonmusk/status/2129747607430009111#m",
-   "ts": 1796606373,
-   "id": "2129747607430009111#m"
+   "text": "Well done! Tesla Asia (@Tesla_Asia) Giga Shanghai has produced its 5 millionth vehicle 🎉 Thank you to all our owners and supporters for every journey that started here ❤️ — https://nitter.kareem.one/Tesla_Asia/status/2129811150879719713#m",
+   "url": "https://nitter.kareem.one/elonmusk/status/2129826412575990047#m",
+   "ts": 1796625161,
+   "id": "2129826412575990047#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "True dnap (@dnapway) Elon Musk calls out Lewis Hamilton for saying Americans are starving \"A lot of people are under the clearly false idea that people are starving in America. There really are no starving deaths in America.\" \"Even throughout the world, the only place where there's starvation is where there's also war, or something that's fundamentally breaking the supply chain.\" \"Lewis Hamilton randomly thinks that people are starving. Like, where are they starving, bro? And also you have several hundred million dollars. Why don't you help them out? It's just talking nonsense.\" \"The issue actually is that there's an excess of calories, not necessarily high-quality calories. You can say maybe they should have higher quality food. That's a reasonable statement.” “But to say that people are starving because there's not enough food is absolutely false.\" Video — https://nitter.kareem.one/dnapway/status/2129781514154262746#m",
+   "url": "https://nitter.kareem.one/elonmusk/status/2129803072167924199#m",
+   "ts": 1796619596,
+   "id": "2129803072167924199#m"
+  },
+  {
+   "handle": "swyx",
+   "name": "swyx",
+   "author": "@swyx",
+   "text": "chinese Yaqin (@yaqinhei) 口号说瓶颈在品味或野心，解决不了生产里能不能放手 @swyx 把软件已经解决了, 来试试我的 skill 等称作不严肃。他认为 AI 工程要走系统方法。 可靠性不是多丢几个 Agent 就能换来的。能自动补全的，只限于按当天规则还能回放的步骤。改库存、发通知、退款，还是人来签。 — https://nitter.kareem.one/yaqinhei/status/2129787055840665693#m",
+   "url": "https://nitter.kareem.one/swyx/status/2129799456371687777#m",
+   "ts": 1796618734,
+   "id": "2129799456371687777#m"
+  },
+  {
+   "handle": "ZichenWanghere",
+   "name": "Zichen Wang",
+   "author": "@ZichenWanghere",
+   "text": "It looks like a scene from Kung Fu Panda. The kittens are fighting while their mom watches over them. 😂🧡 Video",
+   "url": "https://nitter.kareem.one/NoCatsNoLife_m/status/2129798029104586998#m",
+   "ts": 1796618394,
+   "id": "2129798029104586998#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "Elon Musk responds to people who say his timelines are always off: \"I might be late, but I always deliver\" “I've actually been early many times, but the press never reports on when I'm early. They only report on when I'm late.\" \"The news obviously has a strong negative bias. The newspapers seem to basically be trying to answer the question, what's the worst thing that happened on Earth today?\" \"And Earth's a big place. There's something terrible that happened somewhere on Earth every day. So you read the newspapers, you'd be like, man, Earth sucks. But actually it doesn't. Go out and touch some grass.\" \"So, you know, maybe late, but I always deliver, and a bunch of times it's been early and way ahead, and there's no press about that.\" Video dnap (@dnapway) Elon Musk says almost nobody would actually want to be him: “I work every waking hour, pretty much.” \"My mind is a storm, and it's not always a happy storm. I think most people wouldn't want to be me, to be honest.\" \"It may seem like they want some part of it, but then it's like, oh, also you have a mountain of responsibilities, like insane stress every day.\" \"I honestly think very few people would actually want to be me if they knew what that actually meant. I work every waking hour, pretty much.\" Tim Pool: \"They're going to see you in a spaceship and say, I deserve that.\" Elon: \"Well, actually, I think anyone will be able to go on a spaceship in the future. There'll be less and less that I have that anyone else cannot hav",
+   "url": "https://nitter.kareem.one/dnapway/status/2129789522607219071#m",
+   "ts": 1796616366,
+   "id": "2129789522607219071#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "I don’t think people realize how much anger and resistance the Tesla team faced building Robotaxi. So many smug morons were so convinced that pure vision and end to end neural networks would never work. They shouted down Elon and the Tesla team screaming “You need LIDAR to be safe!” and “end to end models are a black box!”. They said “How dare you even try this? You’re going to kill millions of people!” They even went after me for saying that I liked using the product and thought it could scale to completely driverless operation. They called me a liar, said I must be paid by Tesla, and Tesla short sellers filed frivolous lawsuits against me and Tesla for a decade (which they continue to do to this day). If the haters and naysayers had gotten their way, we wouldn’t have these incredible models that protect millions of paying customers from harm every day. Without meaningful competition, Waymo and the industry in general would be scaling much slower. So I just want to say thank you to the Tesla team and Elon for persisting and seeing it through, even in the face of so much resistance and hatred. Thank you for putting these amazing products in our hands and ignoring everyone who said it was impossible, and that anyone who tried was a liar and a fraud. I don’t think it’s an exaggeration to say your determination saved many lives, prevented many injuries, and made millions of people’s driving days more convenient. Thank you so much, from the bottom of my heart. And for all the sne",
+   "url": "https://nitter.kareem.one/wholemars/status/2129789049657536871#m",
+   "ts": 1796616253,
+   "id": "2129789049657536871#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "think about how insane it is that this is a real video. there has quite literally never been a better time to be alive. we are living through the AI singularity and the birth of a space-faring civilization in the same generation. Video",
+   "url": "https://nitter.kareem.one/ArthurMacwaters/status/2129779426628194558#m",
+   "ts": 1796613959,
+   "id": "2129779426628194558#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "Yeah KanekoaTheGreat (@KanekoaTheGreat) Elon Musk says his net worth is shares in the companies he built, not cash: \"My so-called wealth is simply shares in the companies that I've built. Really, almost entirely just Tesla and SpaceX. Neuralink and Boring Company too. But it's not like I've got some vast amount of cash.\" \"It's not that I have a trillion actual dollars. It's that my percentage ownership in SpaceX and Tesla, because those companies make so much stuff and they build so much and provide very useful services, cars and Starlink internet, and to so many people that the companies are worth a lot. And I created those companies and haven't sold a lot of shares.\" \"As those companies do more and more useful things, my wealth will increase as a function of the useful things that SpaceX and Tesla do.\" Full interview: @Timcast Video — https://nitter.kareem.one/KanekoaTheGreat/status/2129772380080017782#m",
+   "url": "https://nitter.kareem.one/elonmusk/status/2129778726313271540#m",
+   "ts": 1796613792,
+   "id": "2129778726313271540#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "Elon Musk says almost nobody would actually want to be him: “I work every waking hour, pretty much.” \"My mind is a storm, and it's not always a happy storm. I think most people wouldn't want to be me, to be honest.\" \"It may seem like they want some part of it, but then it's like, oh, also you have a mountain of responsibilities, like insane stress every day.\" \"I honestly think very few people would actually want to be me if they knew what that actually meant. I work every waking hour, pretty much.\" Tim Pool: \"They're going to see you in a spaceship and say, I deserve that.\" Elon: \"Well, actually, I think anyone will be able to go on a spaceship in the future. There'll be less and less that I have that anyone else cannot have.\" \"If you take, say, phones, I can't really get a better phone than somebody else. I can't get a better video game than somebody else. There's lots of things that I can't really do better than anyone else.\" Video",
+   "url": "https://nitter.kareem.one/dnapway/status/2129776175061070196#m",
+   "ts": 1796613184,
+   "id": "2129776175061070196#m"
+  },
+  {
+   "handle": "ZichenWanghere",
+   "name": "Zichen Wang",
+   "author": "@ZichenWanghere",
+   "text": "☃️Good Monday Morning from the CNN Beijing Bureau!❄️",
+   "url": "https://nitter.kareem.one/ValerioCNN/status/2129772609076404682#m",
+   "ts": 1796612333,
+   "id": "2129772609076404682#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "Elon Musk says Tesla will let drivers go from driving for Uber to owning a fleet of self-driving cars: \"With Grok Bot one person can start a company. Everyone can start a company provided it's doing digital work.\" \"Take autonomous vehicles as an example. Let's say you're an Uber driver, okay? What would you prefer? That you're always driving the car, or that you run a fleet and you own a fleet of autonomous vehicles?\" \"Like, you own 20 vehicles and they're driving for you 24-7. And you're making way more money. And it doesn't have to be you behind the wheel. Isn't that much better than being an Uber driver?\" \"We're going to make that happen at Tesla.\" Full interview: @Timcast Video",
+   "url": "https://nitter.kareem.one/KanekoaTheGreat/status/2129771480359883080#m",
+   "ts": 1796612064,
+   "id": "2129771480359883080#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "Elon Musk says Karl Marx \"was like a trust fund kid\" who never had to get a real job, and it's relatively rare to find someone who grew up poor who complains about wealth MUSK: \"I think actually it's relatively rare to find someone who actually grew up poor who complains about wealth. It's ironic, of course.\" POOL: \"I grew up poor.\" MUSK: \"I mean, Karl Marx was upper middle class income. He was like a trust fund kid, basically. That's where Karl Marx was. He never had to get a real job. His dad just gave him money. By the way, Karl Marx's dad was cool. He kept writing these letters to Karl telling him he was basically full of shit and just being crazy. But it tends to be, basically, communism is pushed by bitter trust fund kids. That's who pushed communism.\" Video",
+   "url": "https://nitter.kareem.one/firesidealpha/status/2129768471148015911#m",
+   "ts": 1796611347,
+   "id": "2129768471148015911#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "Elon Musk: \"We're In The Singularity\" — Billions Of Robots Are Coming I sat down with Elon Musk to discuss the AI singularity and how the world as we know it is about to change dramatically. Billions of robots are coming, human labor may become obsolete, and Elon predicts an era of unprecedented abundance and \"Universal Epic Income\" within 5-10 years. We also get into whether we're living in a simulation, Neuralink, population collapse, colonizing Mars, and the insane amount of government waste and fraud Elon says he uncovered during his time with DOGE. @elonmusk Video",
+   "url": "https://nitter.kareem.one/Timcast/status/2129742690116149433#m",
+   "ts": 1796605200,
+   "id": "2129742690116149433#m"
   },
   {
    "handle": "ZichenWanghere",
@@ -104,24 +257,6 @@
    "url": "https://nitter.kareem.one/DrEmilyMatson/status/2129742642439413783#m",
    "ts": 1796605189,
    "id": "2129742642439413783#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "Yup",
-   "url": "https://nitter.kareem.one/elonmusk/status/2129738603026620554#m",
-   "ts": 1796604226,
-   "id": "2129738603026620554#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "Purely as an achievement of gradient descent, FSD impresses me far more than the proving the Riemann Hypothesis. Mark my words. In a few years AI progress will be more about the sentience and intuition FSD demonstrates already today than anything else.",
-   "url": "https://nitter.kareem.one/p_ferragu/status/2129725477942345874#m",
-   "ts": 1796601096,
-   "id": "2129725477942345874#m"
   },
   {
    "handle": "swyx",
@@ -151,6 +286,15 @@
    "id": "2129706303618711913#m"
   },
   {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "Many don’t know this, but the ISS is a naturally occurring object. We just found it up there one day and started regularly visiting it. It’s the only explanation, since it’s obviously too large to fit into any of our rockets. Jure Atanackov (@JAtanackov) \"Telescopes need to move to space\". OK. How are you launching this? With what? When? The primary mirror is nearly as big as Starship is *tall*. — https://nitter.kareem.one/JAtanackov/status/2129352879978991714#m",
+   "url": "https://nitter.kareem.one/SpaceBasedFox/status/2129705664121553387#m",
+   "ts": 1796596373,
+   "id": "2129705664121553387#m"
+  },
+  {
    "handle": "swyx",
    "name": "swyx",
    "author": "@swyx",
@@ -172,19 +316,10 @@
    "handle": "elonmusk",
    "name": "Elon Musk",
    "author": "@elonmusk",
-   "text": "The future of transportation is going to transform to what you get to do while the car drives. I literally don't do anything now… I get in, tell my Tesla where I'm going, and FSD takes me there. Literally zero stress, no fighting traffic. I just sit back, enjoy the scene & convos and let it do all the work. People still talk about self driving tech like it's years away… it's already here. You need to try Tesla FSD to understand it. Just take a couple rides on Tesla FSD and you'll get what I mean. It’s an unbelievable time to be alive and witness this technology evolve and expand around the world. It needs to be on every transportation vehicle, it’ll change and save so many lives… Video Video",
-   "url": "https://nitter.kareem.one/Teslaconomics/status/2129677685496697062#m",
-   "ts": 1796589702,
-   "id": "2129677685496697062#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "This isnt some scifi movie, this is what AI can do now The White Pill is real and it is here TIL about slopcore and I ain't mad Great work by @anabology cc @elonmusk Video",
-   "url": "https://nitter.kareem.one/michaelmalice/status/2129671505055191042#m",
-   "ts": 1796588228,
-   "id": "2129671505055191042#m"
+   "text": "I have watched Elon Musk go after these people for years. Look at how it ended. Pedro Sánchez. In February Elon called him a tyrant and a traitor to the people of Spain. Last week Sánchez lost the election and quit as Socialist leader. His former transport minister is serving 24 years. His brother was convicted and banned from public office for nine years. His wife is heading to a jury trial. This week Spain's Guardia Civil asked a judge to investigate Sánchez himself. He has not been charged. Justin Trudeau. Elon called him an insufferable tool after years of going after him. Trudeau resigned in January 2025. Olaf Scholz. Musk called him a fool and said he would lose. Scholz lost in February 2025, and his party posted its worst postwar result. Keir Starmer. Elon called him complicit and said he should go. Starmer resigned this year after two years as prime minister. Kamala Harris and Joe Biden. Elon backed Trump. Biden dropped out. Harris lost. Thierry Breton, the EU commissioner who tried to police a Trump interview on X. Elon told him to fuck his own face. Weeks later Breton was out of the Commission. Sam Bankman-Fried. Musk said his bullshit meter was redlining when they met. SBF is serving 25 years. Every time, the media called Elon unhinged for saying it. Every time, reality took a year or two to catch up with his timeline. The man reads people the way he reads engineering problems. He spots the failure point before anyone else does. So if Elon starts posting about you,",
+   "url": "https://nitter.kareem.one/TheCaptainEli/status/2129675371578540507#m",
+   "ts": 1796589150,
+   "id": "2129675371578540507#m"
   },
   {
    "handle": "swyx",
@@ -194,15 +329,6 @@
    "url": "https://nitter.kareem.one/divagr1925/status/2129661430022750343#m",
    "ts": 1796585826,
    "id": "2129661430022750343#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "When Tesla FSD avoids one pothole, that could be a coincidence. But when it avoids seven of them in less than 100 meters, that's real capability. This is FSD V15.0.2. It caught all seven potholes and avoided every single one. @aelluswamy @TeslaSI Video",
-   "url": "https://nitter.kareem.one/01Ananto/status/2129660679951192152#m",
-   "ts": 1796585647,
-   "id": "2129660679951192152#m"
   },
   {
    "handle": "ZichenWanghere",
@@ -226,28 +352,10 @@
    "handle": "elonmusk",
    "name": "Elon Musk",
    "author": "@elonmusk",
-   "text": "Our $6.25 billion gift puts $250 to work for 25 million American children, reaching: Nearly 3 in 4 children born from 2016–2024 🇺🇸 Nearly 90% of children living in poverty ❤️ Nearly 80% of all ZIP codes 📍 Over 90% of children in rural communities and small towns 🌾 From America’s poorest communities to the heart of the middle class, we’re expanding opportunity and ownership. Every child deserves a financial head start and the opportunity to participate in the extraordinary power of American capitalism. Start early. Dream big. Let compounding do its magic. Claim your child’s account: investamerica.org/ Link Investment Accounts for Children | Invest America | Trump Accounts Get ready to claim your child’s investment account, and their money. Backed by the U.S. Treasury and built to grow with them. Accounts unlock July 4, 2026. investamerica.org",
-   "url": "https://nitter.kareem.one/MichaelDell/status/2129624842093670795#m",
-   "ts": 1796577103,
-   "id": "2129624842093670795#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "Most people have the impression that the Gates Foundation leverages the enormous wealth of Gates himself to make the world a \"better place.\" But when you're getting billions from the taxpayer, it starts to look like another jobs program for sociology majors.",
-   "url": "https://nitter.kareem.one/FischerKing64/status/2129622713736306752#m",
-   "ts": 1796576596,
-   "id": "2129622713736306752#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "No axis labels",
-   "url": "https://nitter.kareem.one/SmokeAwayyy/status/2129621902452736178#m",
-   "ts": 1796576402,
-   "id": "2129621902452736178#m"
+   "text": "Starlink has ended the need for a THREE-HOUR mountain climb just to make a phone call for remote communities in Papua New Guinea 🇵🇬 In May 2026, Starlink was installed in Dorobisoro, bringing internet connectivity to an area serving approximately 4,000 people. For decades, villagers had to climb Mount Sirabe just to find a weak mobile signal, contact their families or request emergency medical assistance. Kauke Sibide, a community health worker who has served the region since 1986, struggled for decades to contact health authorities during medical emergencies. With Starlink, he is now able to request emergency medical evacuations directly from inside his clinic. Following the installation of Starlink, solar power and other medical infrastructure, the clinic reported within three weeks: • 572 outpatients treated • 3 inpatients treated • 112 children vaccinated • 20 pregnant women vaccinated Many of those children received vaccinations for the first time in their lives. Imagine having to climb a mountain for three hours just to ask for medical help. Now that connection is available directly from the village. This is the kind of difference Starlink is making in people's lives. Video",
+   "url": "https://nitter.kareem.one/XFreeze/status/2129631046845276465#m",
+   "ts": 1796578582,
+   "id": "2129631046845276465#m"
   },
   {
    "handle": "ZichenWanghere",
@@ -257,15 +365,6 @@
    "url": "https://nitter.kareem.one/RambutanRed/status/2129596826986692955#m",
    "ts": 1796570424,
    "id": "2129596826986692955#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "Why does Lewis Hamilton have all these homes when there are starving children in the world? TESLARATI (@Teslarati) Lewis Hamilton has been added to the ever-growing list of celebrity numbskulls — https://nitter.kareem.one/Teslarati/status/2129579393140052387#m",
-   "url": "https://nitter.kareem.one/Teslarati/status/2129594938127950315#m",
-   "ts": 1796569973,
-   "id": "2129594938127950315#m"
   },
   {
    "handle": "ZichenWanghere",
@@ -284,15 +383,6 @@
    "url": "https://nitter.kareem.one/angiewong/status/2129564468099133838#m",
    "ts": 1796562709,
    "id": "2129564468099133838#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "Starlink helped rescue three fishermen stranded for 10 days on a remote island ❤️ The men from Papua New Guinea had been stranded in the Torres Strait, surviving on coconuts and using mirrors to signal passing boats. A family sailing aboard Nawaks spotted their distress signals and came to help. There was no mobile signal. Their onboard Starlink connection enabled calls and emails with Australian authorities, helping coordinate permission to bring the men aboard and their safe transfer ashore. Starlink is a life-saving technology",
-   "url": "https://nitter.kareem.one/cb_doge/status/2129563661694026052#m",
-   "ts": 1796562516,
-   "id": "2129563661694026052#m"
   },
   {
    "handle": "swyx",
@@ -340,15 +430,6 @@
    "id": "2129450032151863691#m"
   },
   {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "Falcon 9 launches NROL-132 to orbit from pad 4E in California",
-   "url": "https://nitter.kareem.one/SpaceX/status/2129398710664823259#m",
-   "ts": 1796523189,
-   "id": "2129398710664823259#m"
-  },
-  {
    "handle": "simonw",
    "name": "Simon Willison",
    "author": "@simonw",
@@ -356,15 +437,6 @@
    "url": "https://nitter.kareem.one/simonw/status/2129367277577662902#m",
    "ts": 1796515695,
    "id": "2129367277577662902#m"
-  },
-  {
-   "handle": "ZichenWanghere",
-   "name": "Zichen Wang",
-   "author": "@ZichenWanghere",
-   "text": "Video",
-   "url": "https://nitter.kareem.one/PHILIP08815236/status/2129342564402679973#m",
-   "ts": 1796509803,
-   "id": "2129342564402679973#m"
   },
   {
    "handle": "Lingling_Wei",
@@ -430,24 +502,6 @@
    "id": "2129224444174594206#m"
   },
   {
-   "handle": "ZichenWanghere",
-   "name": "Zichen Wang",
-   "author": "@ZichenWanghere",
-   "text": "不mean的人大多在互联网上做不起来。回复了又给人挂出来，一组图发三个平台，为的就是就是“杀鸡儆猴”避开麻烦，既然认为麻烦那完全可以直接忽略掉，所以呀骨子里还是小人得志人上人那套。 那些认为过于玻璃心的人，无疑在欺负那个学生时代的自己。 媚上者必欺下，同样的都是学生，再对比一下柴静回复高中生的邮件，真文化人透露的是包容和尊重 海明Dev (@10xmylife) 昨晚半夜刷到 vogue 的瓜 有一个大三学生想要到vogue实习，于是找到主编发了两封邮件 结果这个主编反手就在外网挂别人挂出来，也没有打码，还特别刻薄... 其实，我还真的遇到过这种特别刻薄的人，我感觉他们都是把刻薄当成自己的优点，一有机会就去 mean 一下别人 想起我大三的时候，找实习、找工作机会，也是这样诚惶诚恐的，哎，真难啊 — https://nitter.kareem.one/10xmylife/status/2129096002355540383#m",
-   "url": "https://nitter.kareem.one/Freecatsweet/status/2129213389268553980#m",
-   "ts": 1796479005,
-   "id": "2129213389268553980#m"
-  },
-  {
-   "handle": "ZichenWanghere",
-   "name": "Zichen Wang",
-   "author": "@ZichenWanghere",
-   "text": "《财新周刊》最新一期这篇“博士如何就业” 清北博士拿不到双非教职，已经不是段子了。 刚看了一组数据：2025年全国博士招生首次破20万，在读已经75万多，但高校教职增速远远跟不上。现在连专科辅导员都要博士，不少院校到手月薪三四千，还得背“非升即走”，考核不过连引进待遇都要退回去。 想转去企业或考公也没那么容易。企业嫌博士贵、缺实习，2026年国考“仅限博士”的岗位拢共才26个。 奇怪的是，高校明明早装不下这么多人了，培养和考核却还死盯着C刊——版面从10.2万篇缩到7.5万篇，硬生生把超六成博士熬成了延期毕业。",
-   "url": "https://nitter.kareem.one/DoraLizi/status/2129195148416577821#m",
-   "ts": 1796474656,
-   "id": "2129195148416577821#m"
-  },
-  {
    "handle": "Lingling_Wei",
    "name": "Lingling Wei",
    "author": "@Lingling_Wei",
@@ -455,15 +509,6 @@
    "url": "https://nitter.kareem.one/ChineseWSJ/status/2129184555206582416#m",
    "ts": 1796472130,
    "id": "2129184555206582416#m"
-  },
-  {
-   "handle": "ZichenWanghere",
-   "name": "Zichen Wang",
-   "author": "@ZichenWanghere",
-   "text": "Video",
-   "url": "https://nitter.kareem.one/yuisansuk456/status/2129171222885966118#m",
-   "ts": 1796468952,
-   "id": "2129171222885966118#m"
   },
   {
    "handle": "swyx",
@@ -520,15 +565,6 @@
    "id": "2128977558503108899#m"
   },
   {
-   "handle": "ZichenWanghere",
-   "name": "Zichen Wang",
-   "author": "@ZichenWanghere",
-   "text": "Here’s a link to a new piece on post-midterm US trade politics reflecting my optimism that America may (at last) be moving away from treating trade as a scapegoat for so many ills. thepolycrisis.org/a-new-land… Link A new landscape of trade An inflection point in US politics thepolycrisis.org",
-   "url": "https://nitter.kareem.one/RajaKorman/status/2128970397937017158#m",
-   "ts": 1796421071,
-   "id": "2128970397937017158#m"
-  },
-  {
    "handle": "swyx",
    "name": "swyx",
    "author": "@swyx",
@@ -545,15 +581,6 @@
    "url": "https://nitter.kareem.one/swyx/status/2128964891298144590#m",
    "ts": 1796419758,
    "id": "2128964891298144590#m"
-  },
-  {
-   "handle": "ZichenWanghere",
-   "name": "Zichen Wang",
-   "author": "@ZichenWanghere",
-   "text": "\"Asian tigers\" and US stubbornly hanging onto low-complexity goods exports RedRambutan (@RambutanRed) The China Squeeze narrative (as factual as the debt trap narrative) has fried First World minds. Look at the charts! China has ALREADY ceded manufacturing export share at the low end! The US in 2025 has a larger relative share of low complexity exports. Why won't it cede them??? — https://nitter.kareem.one/RambutanRed/status/2128873883600069018#m",
-   "url": "https://nitter.kareem.one/GlennLuk/status/2128952724121395301#m",
-   "ts": 1796416858,
-   "id": "2128952724121395301#m"
   },
   {
    "handle": "swyx",
@@ -635,24 +662,6 @@
    "url": "https://nitter.kareem.one/swyx/status/2128773172526997784#m",
    "ts": 1796374049,
    "id": "2128773172526997784#m"
-  },
-  {
-   "handle": "swyx",
-   "name": "swyx",
-   "author": "@swyx",
-   "text": "one is the king of sequoia, the other is a bloomberg journalist. nuff said Alfred Lin (@Alfred_Lin) I'm surprised by all the criticism around agentic sales volume during Black Friday. The agent economy is going to be a much bigger economy than most of us can imagine, even if we're not there yet. It's true we aren't all ready to hand over our personally identifiable information and credit cards yet. Just like in the early days of the internet, we were worried about buying on the internet until someone built trust. The biggest barrier with any technology transformation has always been trust. In the early internet days, when you put your credit card in over the internet, you were a little hesitant. You needed Amazon to be a trusted figure before we had the amount of e-commerce that we have today. Agents will buy and transact on our behalf, but we need to trust the company that does that. That trust will come, and so too will the agent economy. — https://nitter.kareem.one/Alfred_Lin/status/2128503430482419764#m",
-   "url": "https://nitter.kareem.one/swyx/status/2128742810132369633#m",
-   "ts": 1796366810,
-   "id": "2128742810132369633#m"
-  },
-  {
-   "handle": "swyx",
-   "name": "swyx",
-   "author": "@swyx",
-   "text": "inv.kareem.one/wyM8cSv85hk Link Why AI Agents Are Turning Into Bots — Lauren Tan & Matt Palmer Lauren Tan and Matt Palmer join Latent Space from AI Engineer CODE ... youtube.com",
-   "url": "https://nitter.kareem.one/swyx/status/2128728823843958893#m",
-   "ts": 1796363476,
-   "id": "2128728823843958893#m"
   },
   {
    "handle": "thsottiaux",
@@ -1022,24 +1031,6 @@
    "url": "https://nitter.kareem.one/Lingling_Wei/status/2127891525866791207#m",
    "ts": 1796163848,
    "id": "2127891525866791207#m"
-  },
-  {
-   "handle": "TheRundownAI",
-   "name": "The Rundown AI",
-   "author": "@TheRundownAI",
-   "text": "NEW: Nvidia unveiled Kyber Galaxy, a version of its Vera Rubin AI servers for data centers in orbit, co-designed with SpaceX for its solar-powered satellites.",
-   "url": "https://nitter.kareem.one/TheRundownAI/status/2127853308606140622#m",
-   "ts": 1796154737,
-   "id": "2127853308606140622#m"
-  },
-  {
-   "handle": "TheRundownAI",
-   "name": "The Rundown AI",
-   "author": "@TheRundownAI",
-   "text": "RELEASED: Google DeepMind introduced CellGemma, an open AI model that forecasts how a drug will change a human cell. Tests have already backed one of its cancer predictions: in lab-grown cells, an immune-cell therapy wiped out thyroid cancer cells pretreated with drugs CellGemma picked. The picks came from over a million simulations covering 15,000 drugs and nearly 20,000 human genes. Video",
-   "url": "https://nitter.kareem.one/TheRundownAI/status/2127821148641546315#m",
-   "ts": 1796147069,
-   "id": "2127821148641546315#m"
   },
   {
    "handle": "thsottiaux",
@@ -1607,6 +1598,15 @@
    "url": "https://nitter.kareem.one/bunjavascript/status/2110692261508079721#m",
    "ts": 1792063224,
    "id": "2110692261508079721#m"
+  },
+  {
+   "handle": "swyx",
+   "name": "swyx",
+   "author": "@swyx",
+   "text": "RT by @swyx: Image",
+   "url": "https://nitter.kareem.one/mochipomsky/status/2078220783957270893#m",
+   "ts": 1784321421,
+   "id": "2078220783957270893#m"
   }
  ]
 }
