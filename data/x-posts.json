@@ -1,20 +1,343 @@
 {
- "generated_at": "2026-12-07T12:16:49Z",
+ "generated_at": "2026-12-08T02:16:44Z",
  "accounts_ok": [
   "Lingling_Wei",
   "TheRundownAI",
   "ZichenWanghere",
+  "bcherny",
   "elonmusk",
   "realDonaldTrump",
   "simonw",
   "swyx",
   "thsottiaux"
  ],
- "errors": [
-  "@bcherny: all instances failed"
- ],
- "count": 177,
+ "errors": [],
+ "count": 178,
  "items": [
+  {
+   "handle": "simonw",
+   "name": "Simon Willison",
+   "author": "@simonw",
+   "text": "I made a video covering what's new in my LLM CLI this year - most notable reasoning token display, arbitrary OpenAI-compatible endpoint support and deeper integration with Datasette inv.kareem.one/watch?v=Sseapp4W… Link The LLM CLI tool with reasoning, OpenAI endpoints, and integration... LLM - at https://llm.datasette.io/ - is a CLI tool and Python libra... youtube.com",
+   "url": "https://nitter.kareem.one/simonw/status/2130114071387369931#m",
+   "ts": 1796693744,
+   "id": "2130114071387369931#m"
+  },
+  {
+   "handle": "ZichenWanghere",
+   "name": "Zichen Wang",
+   "author": "@ZichenWanghere",
+   "text": "why SAMR insisted on something meaningless in the first place.",
+   "url": "https://nitter.kareem.one/ZichenWanghere/status/2130113074346836294#m",
+   "ts": 1796693507,
+   "id": "2130113074346836294#m"
+  },
+  {
+   "handle": "ZichenWanghere",
+   "name": "Zichen Wang",
+   "author": "@ZichenWanghere",
+   "text": "if you read the testimony carefully, the storytelling is not fair. The U.S. government could have export controlled Mellanox's tech easily via FDPR. NVIDIA promising Beijing to not onshore the Israeli firm had and would have no effect on that. The question here is actually China Beige Book (@ChinaBeigeBook) Absolutely mind-blowing. cbsnews.com/news/nvidia-secr… Link Inside Nvidia's \"secret agreement\" with Beijing, hidden from the U.S. until last week The story begins in 2020, when Nvidia was trying to buy an Israeli firm that made technology that CEO Jensen Huang believed was highly valuable to his company. cbsnews.com — https://nitter.kareem.one/ChinaBeigeBook/status/2129995009927590231#m",
+   "url": "https://nitter.kareem.one/ZichenWanghere/status/2130113068789367220#m",
+   "ts": 1796693505,
+   "id": "2130113068789367220#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "Controlling a robot arm just by thinking Neuralink (@neuralink) What telepathic robot arm control feels like Video — https://nitter.kareem.one/neuralink/status/2130056273714696468#m",
+   "url": "https://nitter.kareem.one/elonmusk/status/2130110790514749931#m",
+   "ts": 1796692962,
+   "id": "2130110790514749931#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "Correct Western Lensman (@WesternLensman) They keep telling you that all they wanted to do was help poor people around the world. If that was true, they wouldn't care if you saw the USAID files. But since it's not remotely true, they are on a mission to hide the truth from the people that footed the bill. You. — https://nitter.kareem.one/WesternLensman/status/2130042996959969540#m",
+   "url": "https://nitter.kareem.one/elonmusk/status/2130110501992734882#m",
+   "ts": 1796692893,
+   "id": "2130110501992734882#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "Exactly Mike Benz (@MikeBenzCyber) The court blocked all new USAID Files, even docs with no names in them. So this has nothing to do with \"PII.\" It's nakedly about imposing total censorship on your right to see what USAID did in the dark with your hundreds of billions of tax dollars over the years. — https://nitter.kareem.one/MikeBenzCyber/status/2130098574218137923#m",
+   "url": "https://nitter.kareem.one/elonmusk/status/2130100945577230821#m",
+   "ts": 1796690615,
+   "id": "2130100945577230821#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "They’re hiding shady activities Western Lensman (@WesternLensman) \"We did so much good around the world with your money that we need to keep it hidden from you and punish anyone that tries to show you what we did\" Is actually what Samantha's going with here — https://nitter.kareem.one/WesternLensman/status/2130066394620592143#m",
+   "url": "https://nitter.kareem.one/elonmusk/status/2130100895849574465#m",
+   "ts": 1796690603,
+   "id": "2130100895849574465#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "Starship launches from Cape Canaveral for the first time next month SpaceX (@SpaceX) Starship operations are coming to Florida, with the first Super Heavy booster headed to the Space Coast → spacex.com/updates#starship-… — https://nitter.kareem.one/SpaceX/status/2130051577142538496#m",
+   "url": "https://nitter.kareem.one/elonmusk/status/2130100684318290370#m",
+   "ts": 1796690553,
+   "id": "2130100684318290370#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "A women angry with Asian-Americans for taking to the streets to protest Jacky Liang’s killing decided to take out her anger on an Asian-American nail salon owner Qin Loiang runs Fancy Nails Salon on the Lower East Side in case New Yorkers want to help her Video",
+   "url": "https://nitter.kareem.one/visegrad24/status/2130098783992365216#m",
+   "ts": 1796690100,
+   "id": "2130098783992365216#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "Thank you to @LIFE and @ashleevance for helping tell the story of Neuralink’s incredible participants and our technology. Video",
+   "url": "https://nitter.kareem.one/shivon/status/2130065357033607634#m",
+   "ts": 1796682130,
+   "id": "2130065357033607634#m"
+  },
+  {
+   "handle": "simonw",
+   "name": "Simon Willison",
+   "author": "@simonw",
+   "text": "Urgh, speech-to-text, not text-to-speech (I make that mistake all the time)",
+   "url": "https://nitter.kareem.one/simonw/status/2130064463353319486#m",
+   "ts": 1796681917,
+   "id": "2130064463353319486#m"
+  },
+  {
+   "handle": "TheRundownAI",
+   "name": "The Rundown AI",
+   "author": "@TheRundownAI",
+   "text": "Nuance Labs' Emma AI has broken containment, with Shaq posting a nearly two-minute video chat with it on Instagram. Emma went live as a research preview on Nov. 9 and runs on Nuplex 1.0, a single model capable of listening and talking at once. A real actress licensed her voice and face for the character. Nuance Labs was founded by three ex-Apple researchers and raised $50M in September. Via @SHAQ on IG: Video",
+   "url": "https://nitter.kareem.one/TheRundownAI/status/2130061529324413350#m",
+   "ts": 1796681217,
+   "id": "2130061529324413350#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "It’s been a long road to get Starship to Florida, but it’s finally game time!!! SpaceX (@SpaceX) Starship operations are coming to Florida, with the first Super Heavy booster headed to the Space Coast → spacex.com/updates#starship-… — https://nitter.kareem.one/SpaceX/status/2130051577142538496#m",
+   "url": "https://nitter.kareem.one/TurkeyBeaver/status/2130061523469160505#m",
+   "ts": 1796681216,
+   "id": "2130061523469160505#m"
+  },
+  {
+   "handle": "simonw",
+   "name": "Simon Willison",
+   "author": "@simonw",
+   "text": "Here's a video demo of my cohere-transcript-ui web app that can run files, microphone recordings or do live transcription with the new Cohere text-to-speech models Video",
+   "url": "https://nitter.kareem.one/simonw/status/2130057259812290867#m",
+   "ts": 1796680199,
+   "id": "2130057259812290867#m"
+  },
+  {
+   "handle": "simonw",
+   "name": "Simon Willison",
+   "author": "@simonw",
+   "text": "Two new open weight text-to-speech models - I ran both of them on my Mac and had Claude knock up a UI that includes a live transcription mode, details here: simonwillison.net/2026/Dec/7… Link A web app for running live transcription through Cohere Transcribe 2 Cohere released their new Transcribe 2 family of speech-to-text models this morning—two models, one full-sized and one “nano” variant, both under the Apache 2.0 license. I had Claude Opus 5.5 … simonwillison.net Cohere (@cohere) Introducing Transcribe 2.0. The world’s best open speech recognition model, giving a new meaning to state-of-the-art. Now also available in Nano size. Released under Apache 2.0 Video — https://nitter.kareem.one/cohere/status/2129946885452615697#m",
+   "url": "https://nitter.kareem.one/simonw/status/2130056958887780487#m",
+   "ts": 1796680128,
+   "id": "2130056958887780487#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "😂 Eric Jorgenson 📚 ☀️ (@EricJorgenson) If you hate Elon or America, better be sure to leave before any more of the unfathomable benefits befall you. — https://nitter.kareem.one/EricJorgenson/status/2129985510315889013#m",
+   "url": "https://nitter.kareem.one/jgebbia/status/2130055938908520621#m",
+   "ts": 1796679885,
+   "id": "2130055938908520621#m"
+  },
+  {
+   "handle": "swyx",
+   "name": "swyx",
+   "author": "@swyx",
+   "text": "\"... perhaps AI Systems Engineering applies systems thinking and process engineering concepts to the design and management of AI Engineering systems itself.\" latent.space/p/aisys/ < @swyx thinks its time to return to (systems) engineering and away from sloppy AI work Link The Case for AI Systems Engineering — Latent Space A systems thinking approach to AI Engineering latent.space",
+   "url": "https://nitter.kareem.one/rseroter/status/2130032095095406876#m",
+   "ts": 1796674200,
+   "id": "2130032095095406876#m"
+  },
+  {
+   "handle": "TheRundownAI",
+   "name": "The Rundown AI",
+   "author": "@TheRundownAI",
+   "text": "The latest on Jensen Huang and $NVDA : - CBS News reports Nvidia made a confidential promise to China's regulator in 2020 not to move key technology from Israeli firm Mellanox to the U.S., in exchange for approval of its $6.9B purchase. A House committee chair called it a \"secret agreement\" with Beijing - VP JD Vance says Huang isn't under DOJ investigation, \"and he hasn't been\" - A new shareholder lawsuit against Nvidia's board says it \"found that Jensen had lied to it for a year\" and still reinstated him before finishing its investigation - Bloomberg reports Nvidia has brought in recruiters to hire a compliance chief, a job the company has never had and created on Nov. 30, a week after Huang's return - Nvidia stock is down about 7% today with shares near $129, about 46% below their October peak Later this week: a late quarterly report due Wednesday and a classified House hearing for Huang on Thursday.",
+   "url": "https://nitter.kareem.one/TheRundownAI/status/2130030664841904597#m",
+   "ts": 1796673859,
+   "id": "2130030664841904597#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "(1/2) The first episode of our two-part documentary series “The Merge” premieres this Wednesday. Created in collaboration with @corememory and presented by @figma , the series follows the first patients to receive brain implants made by Neuralink, a company changing the relationship between flesh and machine. Video",
+   "url": "https://nitter.kareem.one/LIFE/status/2130029633517338686#m",
+   "ts": 1796673613,
+   "id": "2130029633517338686#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "Hey guys I'm not sure does this still work? I'm considering posting here more often especially with how much crazy stuff thats been going on The community has nearly 50k members but I'm not sure how many of you all are active",
+   "url": "https://nitter.kareem.one/Asmongold/status/2130028661549957121#m",
+   "ts": 1796673381,
+   "id": "2130028661549957121#m"
+  },
+  {
+   "handle": "swyx",
+   "name": "swyx",
+   "author": "@swyx",
+   "text": "my keynote is about 20 mins in to the livestream swyx @NeurIPS & AIEi Sydney 🇦🇺🦘 (@swyx) 🆕 The Case for AI Systems Engineering latent.space/p/aisys/ \"Software is solved\" \"Taste is the bottleneck\" \"Ambition is the bottleneck\" \"Try my skill, it changes everything\" \"Introducing NewModel, our most powerful model yet\" Cool... but fundamentally unserious! AI Engineering needs a systems approach, the way ML Engineering has built up a lot of real credibility over time. new talk livestreaming now at @aiDotEngineer Sydney! inv.kareem.one/watch?v=foA3Iio0… thanks for having me! — https://nitter.kareem.one/swyx/status/2129719320594812968#m",
+   "url": "https://nitter.kareem.one/swyx/status/2130027441737568402#m",
+   "ts": 1796673090,
+   "id": "2130027441737568402#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "The ECHR system has been abused to a catastrophic level. All countries should leave it. Visegrád 24 (@visegrad24) BREAKING: The Denmark Democrats becomes the first established Danish party to call for the withdrawal from the European Convention on Human Rights (ECHR) The party leader Inger Støjberg and the party's Member of the European Parliament @KristofferStorm are both of the opinion that ECHR is stopping deportations of criminal migrants who threaten the security of the Danish people. The convention is guarded by the European Court of Human Rights in Strasbourg (ECtHR). In Denmark, criminal foreigners have avoided deportation even after raping sleeping women. Another man beat someone with a golf club so severely that the victim’s life was in danger, yet the perpetrator was not deported. All of this stems from the ECtHR’s interpretation of the European human rights rules, which Danish courts must then follow. “The government and Mette Frederiksen have failed. They talk a great deal about tightening the rules, but nothing happens. That is why my conclusion is that we must withdraw from the Human Rights Convention. We cannot do anything else in good conscience toward the Danish people,” the leader of the Denmark Democrats says. — https://nitter.kareem.one/visegrad24/status/2130001098194727267#m",
+   "url": "https://nitter.kareem.one/elonmusk/status/2130025618704421222#m",
+   "ts": 1796672656,
+   "id": "2130025618704421222#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "We’re so BACK!! 🤣🤣 Yash Bhardwaj (@ybhrdwj) hey babe wake up, vagueposting anthem of the year just dropped. elon, sama, dario, zuck, jensen ft theo Video — https://nitter.kareem.one/ybhrdwj/status/2128579157798117832#m",
+   "url": "https://nitter.kareem.one/elonmusk/status/2130025175446159395#m",
+   "ts": 1796672550,
+   "id": "2130025175446159395#m"
+  },
+  {
+   "handle": "swyx",
+   "name": "swyx",
+   "author": "@swyx",
+   "text": "personal field notes from aie + neurips sydney 2026 0. 42% more submissions than neurips 2025. insane. somehow they managed to scale reviewers 1. between 20-30% of papers flagged as P(AI)>90% by @pangram 2. huge move from RL papers back to fundamentals : architectures (esp diffusion), pretraining/midtraining/SFT, interpretability 3. other trending topics: continual learning, looped transformers and recursive LMs/agents, world models 4. DeepSeek complete dominance: Dspark/Dflash/DeepInfer 5. @NVIDIA research doing remarkably well: best paper for nemo cascade, gated deltanet 6. DOWN: GNNs/Tabular, benchmarks/datasets (renamed to evals, buuuuut subjectively this year was least exciting benchmark year in recent memory - as per our @ArtificialAnlys v5 pod benchmarks are moving from public to private now, so no papers) 7. paper awards/recognition system is as broken as ever 8. new Sejnowski-Hinton Prize nice win for @RaiaHadsell EWC! 9. cruise party meta is now overplayed since @jordanschneider @natolambert @dylan522p and @FanaHOVA crushed it at last year's goat boat topics everyone is asking everyone else: - \"does {lab} have RSI\" - stupid question but it gets asked - \"is NVIDIA still cooked\" - workload portability/altsilicon real story - semis: w/ end of dennard, packaging is next frontier - security: how long until bitcoin falls? RSA? - llm infra: fixed point in time web search is finally productizing beyond the labs. @ricmac working on a cool piece here for @latentspacepod - \"wh",
+   "url": "https://nitter.kareem.one/swyx/status/2130021565748429019#m",
+   "ts": 1796671689,
+   "id": "2130021565748429019#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "Robotaxi Miami Robotaxi (@robotaxi) Serving more of Miami 🌴 — https://nitter.kareem.one/robotaxi/status/2130010287076180298#m",
+   "url": "https://nitter.kareem.one/elonmusk/status/2130017394873840005#m",
+   "ts": 1796670695,
+   "id": "2130017394873840005#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "18-year-old Amar Lampkins has surrendered to police after disturbing footage surfaced appearing to show him repeatedly punching and kicking a woman before forcing her into a vehicle. Lampkins now faces four criminal charges, including aggravated battery and kidnapping, and is being held without bond. Absolutely disgusting behavior. Hopefully, the victim receives the justice she deserves. Video",
+   "url": "https://nitter.kareem.one/ClownWorld/status/2130010386317656398#m",
+   "ts": 1796669024,
+   "id": "2130010386317656398#m"
+  },
+  {
+   "handle": "simonw",
+   "name": "Simon Willison",
+   "author": "@simonw",
+   "text": "The copyright refusals are such a pain. Claude often refuses to quote text back to me when I ask it for direct quotes to support claims it is making about the document! Direct quotes are the best defense against hallucination Gergely Orosz (@GergelyOrosz) Wanted to read a 1989 scanned PDF which is hard to do. So asked AI to transcribe it. Claude refused on the basis of copyright violation. I mean WTH - why does my tool talk back? And next, will it file a report that I’m trying to read a PDF? I am souring on Claude big time — https://nitter.kareem.one/GergelyOrosz/status/2129991534615404559#m",
+   "url": "https://nitter.kareem.one/simonw/status/2130008832923570687#m",
+   "ts": 1796668654,
+   "id": "2130008832923570687#m"
+  },
+  {
+   "handle": "swyx",
+   "name": "swyx",
+   "author": "@swyx",
+   "text": "this is one of those blogposts that immediately make sense just in the title. blog.yossarian.net/2026/12/0… implementing in forge.smol.ai if we ever open up to large OSS someday.",
+   "url": "https://nitter.kareem.one/swyx/status/2130002980074389915#m",
+   "ts": 1796667258,
+   "id": "2130002980074389915#m"
+  },
+  {
+   "handle": "swyx",
+   "name": "swyx",
+   "author": "@swyx",
+   "text": "solid recap Jack King (@Jack7xyz) Was a great pod! @swyx love to see FDE getting covered on the biggest media platforms in tech more and more Here is my biggest takeaways of their recent podcast 1. Timelines matter more than you think They started out refusing to give timelines. Then realised clients need to know what's happening, and got very good at predicting them. 2. Solve the problem that needs solving \"We solve the problem that needs solved, more than the one they want us to solve.\" My take - even without the P&L, you can use ratios and correct questioning in the interviews with process owners to understand where the biggest value sits and sequence scopes towards it. 3. Services are supply constrained Ode have a mission of distributing AI into the economy at scale, but they are still FOR PROFIT. When supply constrained, you have contract negotiation leverage. They outline potential deals, focus on where they, and client have most upside, and measure outcomes as close to the P&L as possible to capture the upside. 4. Value-based pricing is decided in the sale They say value based pricing doesn't fit every contract, and they see when value based pricing is the guiding principle of the engagement very early on, predicting by the companies north star (and their clarity on the unblock of the mechanism towards business growth). For example - Document generation is $1 cost, and business growth correlated with documentation gen price. If Ode can get to $0.08 and charge $0.20, do",
+   "url": "https://nitter.kareem.one/swyx/status/2129983336898867405#m",
+   "ts": 1796662575,
+   "id": "2129983336898867405#m"
+  },
+  {
+   "handle": "TheRundownAI",
+   "name": "The Rundown AI",
+   "author": "@TheRundownAI",
+   "text": "LAUNCHED: Alibaba released HappyWan, a new video model that topped Higgsfield Arena last week as an anonymous entry called Black Falcon. HappyWan can take up to 70 references for one video and generates clips as long as 45 seconds. API pricing: $0.05 a second at the lowest resolution and $0.20 at 1080p. Video",
+   "url": "https://nitter.kareem.one/TheRundownAI/status/2129978934552936524#m",
+   "ts": 1796661525,
+   "id": "2129978934552936524#m"
+  },
+  {
+   "handle": "ZichenWanghere",
+   "name": "Zichen Wang",
+   "author": "@ZichenWanghere",
+   "text": "Introducing HappyWan, the next gen of AI video. Debuted at #1 on Higgsfield Arena as Black Falcon. > Up to 45 sec and 70 inputs > Context-aware editing with frame continuity > Realistic camera work, physics and CGI > Next-level detail and sharp image Now live on Higgsfield. Video",
+   "url": "https://nitter.kareem.one/higgsfield/status/2129964158141775933#m",
+   "ts": 1796658002,
+   "id": "2129964158141775933#m"
+  },
+  {
+   "handle": "TheRundownAI",
+   "name": "The Rundown AI",
+   "author": "@TheRundownAI",
+   "text": "Read more: robotnews.therundown.ai/p/be… Link Beijing wants an off switch for robot emotions PLUS: Things are getting messy at Foundation robotnews.therundown.ai",
+   "url": "https://nitter.kareem.one/TheRundownAI/status/2129961827614224443#m",
+   "ts": 1796657447,
+   "id": "2129961827614224443#m"
+  },
+  {
+   "handle": "TheRundownAI",
+   "name": "The Rundown AI",
+   "author": "@TheRundownAI",
+   "text": "Top stories in robotics today: - China proposes kill switch for robot emotions - Foundation fires cofounder, gets sued - Musk wants to build a Cybercab every 10 seconds - Scientists gave a drone a moth’s sense of smell",
+   "url": "https://nitter.kareem.one/TheRundownAI/status/2129961822660809002#m",
+   "ts": 1796657445,
+   "id": "2129961822660809002#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "HOLY SHLIT 30 Venezuelan nationals charged in a $730 million healthcare fraud scheme. They allegedly posed as brokers then used stolen and fake identities to enroll over 500k people in government subsidized healthcare. Just imagine how much more fraud there is that hasn’t been uncovered yet",
+   "url": "https://nitter.kareem.one/libsoftiktok/status/2129940690142392516#m",
+   "ts": 1796652407,
+   "id": "2129940690142392516#m"
+  },
+  {
+   "handle": "ZichenWanghere",
+   "name": "Zichen Wang",
+   "author": "@ZichenWanghere",
+   "text": "没有经历过，创作不出这个 AI 视频……看得流泪 忽有故人心上过 回首山河已是秋 Video",
+   "url": "https://nitter.kareem.one/igeekbb/status/2129925983906243018#m",
+   "ts": 1796648901,
+   "id": "2129925983906243018#m"
+  },
+  {
+   "handle": "swyx",
+   "name": "swyx",
+   "author": "@swyx",
+   "text": "spanish Myrrakle (@myrrakle) ahora que tengo tiempo, me puse a leer un poco mas sobre lo que ahora se llama AI engineering, creo que es primera vez que me pongo a leer serio serio y vi que Shawn Wang @swyx , el de Latent Space, publicó un ensayo sobre por qué tantos proyectos con IA no terminan de dar resultados su idea es que un sistema con IA tiene cuatro cosas que lo pueden frenar y es, qué tan capaz es el modelo, cuánto cuesta correrlo, qué información le das y cuánto volumen aguanta tu infraestructura, osea, funciona como una cadena, que va tan rápido como su parte más lenta. Si lo que te falla es la información que le pasas, cambiarte a un modelo más caro no te arregla nada. los que están construyendo con modelos, cuál de los cuatro los está frenando a ustedes? en mi caso me pasa que el contexto no es claro y a la hora de que le toca procesar tarda mucho tiempo, es algo que he ido puliendo y si hay un cambio. — https://nitter.kareem.one/myrrakle/status/2129780680036933782#m",
+   "url": "https://nitter.kareem.one/swyx/status/2129920359025750151#m",
+   "ts": 1796647560,
+   "id": "2129920359025750151#m"
+  },
   {
    "handle": "TheRundownAI",
    "name": "The Rundown AI",
@@ -41,6 +364,15 @@
    "url": "https://nitter.kareem.one/mranti/status/2129889562201928041#m",
    "ts": 1796640217,
    "id": "2129889562201928041#m"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "ELON MUSK: Government waste and fraud is at least one or two trillion dollars. “Well, if you say like waste and fraud, like waste meaning just money is spent but no good comes of it. Fraud being like not only does no good come of it, somebody is enriching themselves. My guess is that’s at least one or two trillion. … What’s either wasteful or fraudulent is probably equal to the entire deficit, like roughly two trillion.” Video",
+   "url": "https://nitter.kareem.one/cb_doge/status/2129887744042365413#m",
+   "ts": 1796639784,
+   "id": "2129887744042365413#m"
   },
   {
    "handle": "ZichenWanghere",
@@ -70,87 +402,6 @@
    "id": "2129842343096262657#m"
   },
   {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "I hope so Andrew Curran (@AndrewCurran_) Dario Amodei agrees with Elon. In his essay The Adolescence of Technology, he wrote that the creation of powerful AI 'was probably inevitable the instant humanity invented the transistor, or arguably even earlier when we first learned to control fire.' — https://nitter.kareem.one/AndrewCurran_/status/2129771992970936713#m",
-   "url": "https://nitter.kareem.one/elonmusk/status/2129840845641932826#m",
-   "ts": 1796628602,
-   "id": "2129840845641932826#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "𝕏 is the only platform that matters for serious issues Fireside Alpha (@firesidealpha) Elon Musk says X is setting engagement records almost every week and remains the platform for influence: “World leaders are not really making their statements on TikTok. That’d be cheesy.” MUSK: “We are seeing all-time highs. I’d say almost every week or every other week, we see an all-time high in terms of user seconds. “A16Z just put out a thing showing that, I think, almost every other social network or media, YouTube included, I think. Maybe YouTube went up, I don’t know. But I think almost every other social network declined in user seconds, and we increased.” POOL: “It’s because it’s the only space that matters. And I don’t mean YouTube and TikTok or whatever.” MUSK: “For influence, if you’re a smart person, not just a social media influencer, an actual real-world influencer, you’re on X. It’s where the smart people are. “World leaders are not really making their statements on TikTok. That’d be cheesy.” Video — https://nitter.kareem.one/firesidealpha/status/2129831167759184309#m",
-   "url": "https://nitter.kareem.one/elonmusk/status/2129838721851679071#m",
-   "ts": 1796628096,
-   "id": "2129838721851679071#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "Ron Perlman is a mensch. Bravo! Piers Morgan Uncensored (@PiersUncensored) \"I have a list of things that completely f***ing p*** me off... please, come for me!\" Ron Perlman gives his uncensored view on the John Wayne airport name change: \"Grow a f***ing pair!\" Watch more 👇 📺 inv.kareem.one/d24KbJ-RIeA @piersmorgan | @perlmutations Video — https://nitter.kareem.one/PiersUncensored/status/2128604347898396718#m",
-   "url": "https://nitter.kareem.one/elonmusk/status/2129837368693698896#m",
-   "ts": 1796627773,
-   "id": "2129837368693698896#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "ELON MUSK: Tesla’s market cap is now about 1,000 times higher than when it went public. “If you put money in SpaceX and Tesla, I think the probability of it being worth a lot in the future is very high. It certainly has been true thus far. … When I took Tesla public, market cap was about $1.5 billion. It’s now 1,000 times higher.” Video",
-   "url": "https://nitter.kareem.one/cb_doge/status/2129837229103358225#m",
-   "ts": 1796627740,
-   "id": "2129837229103358225#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "Communism was not just breadlines, it was also ugly shoes that didn’t fit you 😩 George (@BehizyTweets) Folks, I’m afraid Elon just gave us another banger against socialists/commies. “By degrees, the closer you get to communism, the shittier things get.\" \"It's not just that communism had bread lines. They also had bad shoes.\" 😂😂😂 Video — https://nitter.kareem.one/BehizyTweets/status/2129797765178003644#m",
-   "url": "https://nitter.kareem.one/elonmusk/status/2129836102353662381#m",
-   "ts": 1796627471,
-   "id": "2129836102353662381#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "Elon Musk on why prosperous countries stop having babies: \"the opportunities for hedonism increase\" ELON MUSK: \"The United States has been below replacement birth rate since roughly '71. I mean, it briefly touched above replacement for a split second. But basically, the domestic population in the U.S. has been declining in terms of babies born domestically. It's been below replacement for like 55 years. \"And the same is true in basically any country that achieves a certain level of prosperity. So it's maybe somewhat counterintuitive to most people that the wealthier a country gets, the lower the birth rate. \"And this is not just true in modern day. It was true with the ancient Greeks, the Romans, Babylonians. You look throughout history, and any society that achieved a sustained period of prosperity with no serious external threat experienced a low birth rate.\" TIM POOL: \"But why is that? Or what do you think?\" ELON MUSK: \"Yeah. Essentially, the opportunities for hedonism increase. Like, basically, having fun. And if there's no external threat, that's why I tried to state it carefully. It's like you have to have sustained prosperity for a long time, several generations, and also have no external threat. \"So Rome, for example, had very high birth rate during the wars with Carthage. But several generations after the wars with Carthage, they had severe birth rate issues. Like, the birth rate dropped dramatically because there was no threat.\" Video",
-   "url": "https://nitter.kareem.one/firesidealpha/status/2129833523381227668#m",
-   "ts": 1796626857,
-   "id": "2129833523381227668#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "Grok Bot is currently going through all my credit card accounts, bank accounts, and emails to find every expense possible for my accounting for 2026. This would have taken me at least two days. Took two minutes with @bot and everything will be done while I sleep. Thanks, @elonmusk !",
-   "url": "https://nitter.kareem.one/BillboardChris/status/2129827290754486434#m",
-   "ts": 1796625371,
-   "id": "2129827290754486434#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "Well done! Tesla Asia (@Tesla_Asia) Giga Shanghai has produced its 5 millionth vehicle 🎉 Thank you to all our owners and supporters for every journey that started here ❤️ — https://nitter.kareem.one/Tesla_Asia/status/2129811150879719713#m",
-   "url": "https://nitter.kareem.one/elonmusk/status/2129826412575990047#m",
-   "ts": 1796625161,
-   "id": "2129826412575990047#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "True dnap (@dnapway) Elon Musk calls out Lewis Hamilton for saying Americans are starving \"A lot of people are under the clearly false idea that people are starving in America. There really are no starving deaths in America.\" \"Even throughout the world, the only place where there's starvation is where there's also war, or something that's fundamentally breaking the supply chain.\" \"Lewis Hamilton randomly thinks that people are starving. Like, where are they starving, bro? And also you have several hundred million dollars. Why don't you help them out? It's just talking nonsense.\" \"The issue actually is that there's an excess of calories, not necessarily high-quality calories. You can say maybe they should have higher quality food. That's a reasonable statement.” “But to say that people are starving because there's not enough food is absolutely false.\" Video — https://nitter.kareem.one/dnapway/status/2129781514154262746#m",
-   "url": "https://nitter.kareem.one/elonmusk/status/2129803072167924199#m",
-   "ts": 1796619596,
-   "id": "2129803072167924199#m"
-  },
-  {
    "handle": "swyx",
    "name": "swyx",
    "author": "@swyx",
@@ -169,51 +420,6 @@
    "id": "2129798029104586998#m"
   },
   {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "Elon Musk responds to people who say his timelines are always off: \"I might be late, but I always deliver\" “I've actually been early many times, but the press never reports on when I'm early. They only report on when I'm late.\" \"The news obviously has a strong negative bias. The newspapers seem to basically be trying to answer the question, what's the worst thing that happened on Earth today?\" \"And Earth's a big place. There's something terrible that happened somewhere on Earth every day. So you read the newspapers, you'd be like, man, Earth sucks. But actually it doesn't. Go out and touch some grass.\" \"So, you know, maybe late, but I always deliver, and a bunch of times it's been early and way ahead, and there's no press about that.\" Video dnap (@dnapway) Elon Musk says almost nobody would actually want to be him: “I work every waking hour, pretty much.” \"My mind is a storm, and it's not always a happy storm. I think most people wouldn't want to be me, to be honest.\" \"It may seem like they want some part of it, but then it's like, oh, also you have a mountain of responsibilities, like insane stress every day.\" \"I honestly think very few people would actually want to be me if they knew what that actually meant. I work every waking hour, pretty much.\" Tim Pool: \"They're going to see you in a spaceship and say, I deserve that.\" Elon: \"Well, actually, I think anyone will be able to go on a spaceship in the future. There'll be less and less that I have that anyone else cannot hav",
-   "url": "https://nitter.kareem.one/dnapway/status/2129789522607219071#m",
-   "ts": 1796616366,
-   "id": "2129789522607219071#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "I don’t think people realize how much anger and resistance the Tesla team faced building Robotaxi. So many smug morons were so convinced that pure vision and end to end neural networks would never work. They shouted down Elon and the Tesla team screaming “You need LIDAR to be safe!” and “end to end models are a black box!”. They said “How dare you even try this? You’re going to kill millions of people!” They even went after me for saying that I liked using the product and thought it could scale to completely driverless operation. They called me a liar, said I must be paid by Tesla, and Tesla short sellers filed frivolous lawsuits against me and Tesla for a decade (which they continue to do to this day). If the haters and naysayers had gotten their way, we wouldn’t have these incredible models that protect millions of paying customers from harm every day. Without meaningful competition, Waymo and the industry in general would be scaling much slower. So I just want to say thank you to the Tesla team and Elon for persisting and seeing it through, even in the face of so much resistance and hatred. Thank you for putting these amazing products in our hands and ignoring everyone who said it was impossible, and that anyone who tried was a liar and a fraud. I don’t think it’s an exaggeration to say your determination saved many lives, prevented many injuries, and made millions of people’s driving days more convenient. Thank you so much, from the bottom of my heart. And for all the sne",
-   "url": "https://nitter.kareem.one/wholemars/status/2129789049657536871#m",
-   "ts": 1796616253,
-   "id": "2129789049657536871#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "think about how insane it is that this is a real video. there has quite literally never been a better time to be alive. we are living through the AI singularity and the birth of a space-faring civilization in the same generation. Video",
-   "url": "https://nitter.kareem.one/ArthurMacwaters/status/2129779426628194558#m",
-   "ts": 1796613959,
-   "id": "2129779426628194558#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "Yeah KanekoaTheGreat (@KanekoaTheGreat) Elon Musk says his net worth is shares in the companies he built, not cash: \"My so-called wealth is simply shares in the companies that I've built. Really, almost entirely just Tesla and SpaceX. Neuralink and Boring Company too. But it's not like I've got some vast amount of cash.\" \"It's not that I have a trillion actual dollars. It's that my percentage ownership in SpaceX and Tesla, because those companies make so much stuff and they build so much and provide very useful services, cars and Starlink internet, and to so many people that the companies are worth a lot. And I created those companies and haven't sold a lot of shares.\" \"As those companies do more and more useful things, my wealth will increase as a function of the useful things that SpaceX and Tesla do.\" Full interview: @Timcast Video — https://nitter.kareem.one/KanekoaTheGreat/status/2129772380080017782#m",
-   "url": "https://nitter.kareem.one/elonmusk/status/2129778726313271540#m",
-   "ts": 1796613792,
-   "id": "2129778726313271540#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "Elon Musk says almost nobody would actually want to be him: “I work every waking hour, pretty much.” \"My mind is a storm, and it's not always a happy storm. I think most people wouldn't want to be me, to be honest.\" \"It may seem like they want some part of it, but then it's like, oh, also you have a mountain of responsibilities, like insane stress every day.\" \"I honestly think very few people would actually want to be me if they knew what that actually meant. I work every waking hour, pretty much.\" Tim Pool: \"They're going to see you in a spaceship and say, I deserve that.\" Elon: \"Well, actually, I think anyone will be able to go on a spaceship in the future. There'll be less and less that I have that anyone else cannot have.\" \"If you take, say, phones, I can't really get a better phone than somebody else. I can't get a better video game than somebody else. There's lots of things that I can't really do better than anyone else.\" Video",
-   "url": "https://nitter.kareem.one/dnapway/status/2129776175061070196#m",
-   "ts": 1796613184,
-   "id": "2129776175061070196#m"
-  },
-  {
    "handle": "ZichenWanghere",
    "name": "Zichen Wang",
    "author": "@ZichenWanghere",
@@ -223,33 +429,6 @@
    "id": "2129772609076404682#m"
   },
   {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "Elon Musk says Tesla will let drivers go from driving for Uber to owning a fleet of self-driving cars: \"With Grok Bot one person can start a company. Everyone can start a company provided it's doing digital work.\" \"Take autonomous vehicles as an example. Let's say you're an Uber driver, okay? What would you prefer? That you're always driving the car, or that you run a fleet and you own a fleet of autonomous vehicles?\" \"Like, you own 20 vehicles and they're driving for you 24-7. And you're making way more money. And it doesn't have to be you behind the wheel. Isn't that much better than being an Uber driver?\" \"We're going to make that happen at Tesla.\" Full interview: @Timcast Video",
-   "url": "https://nitter.kareem.one/KanekoaTheGreat/status/2129771480359883080#m",
-   "ts": 1796612064,
-   "id": "2129771480359883080#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "Elon Musk says Karl Marx \"was like a trust fund kid\" who never had to get a real job, and it's relatively rare to find someone who grew up poor who complains about wealth MUSK: \"I think actually it's relatively rare to find someone who actually grew up poor who complains about wealth. It's ironic, of course.\" POOL: \"I grew up poor.\" MUSK: \"I mean, Karl Marx was upper middle class income. He was like a trust fund kid, basically. That's where Karl Marx was. He never had to get a real job. His dad just gave him money. By the way, Karl Marx's dad was cool. He kept writing these letters to Karl telling him he was basically full of shit and just being crazy. But it tends to be, basically, communism is pushed by bitter trust fund kids. That's who pushed communism.\" Video",
-   "url": "https://nitter.kareem.one/firesidealpha/status/2129768471148015911#m",
-   "ts": 1796611347,
-   "id": "2129768471148015911#m"
-  },
-  {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "Elon Musk: \"We're In The Singularity\" — Billions Of Robots Are Coming I sat down with Elon Musk to discuss the AI singularity and how the world as we know it is about to change dramatically. Billions of robots are coming, human labor may become obsolete, and Elon predicts an era of unprecedented abundance and \"Universal Epic Income\" within 5-10 years. We also get into whether we're living in a simulation, Neuralink, population collapse, colonizing Mars, and the insane amount of government waste and fraud Elon says he uncovered during his time with DOGE. @elonmusk Video",
-   "url": "https://nitter.kareem.one/Timcast/status/2129742690116149433#m",
-   "ts": 1796605200,
-   "id": "2129742690116149433#m"
-  },
-  {
    "handle": "ZichenWanghere",
    "name": "Zichen Wang",
    "author": "@ZichenWanghere",
@@ -257,6 +436,15 @@
    "url": "https://nitter.kareem.one/DrEmilyMatson/status/2129742642439413783#m",
    "ts": 1796605189,
    "id": "2129742642439413783#m"
+  },
+  {
+   "handle": "swyx",
+   "name": "swyx",
+   "author": "@swyx",
+   "text": "Great keynote from @swyx at @aiDotEngineer in Sydney this morning talking ab constraints and systems thinking applied to AI engineering that looks more like traditional engineering so we move beyond 90% vibe coded apps in our repos to longer lasting applications that work at scale. Read more here latent.space/p/aisys/",
+   "url": "https://nitter.kareem.one/Stefania_druga/status/2129739750013825284#m",
+   "ts": 1796604499,
+   "id": "2129739750013825284#m"
   },
   {
    "handle": "swyx",
@@ -286,15 +474,6 @@
    "id": "2129706303618711913#m"
   },
   {
-   "handle": "elonmusk",
-   "name": "Elon Musk",
-   "author": "@elonmusk",
-   "text": "Many don’t know this, but the ISS is a naturally occurring object. We just found it up there one day and started regularly visiting it. It’s the only explanation, since it’s obviously too large to fit into any of our rockets. Jure Atanackov (@JAtanackov) \"Telescopes need to move to space\". OK. How are you launching this? With what? When? The primary mirror is nearly as big as Starship is *tall*. — https://nitter.kareem.one/JAtanackov/status/2129352879978991714#m",
-   "url": "https://nitter.kareem.one/SpaceBasedFox/status/2129705664121553387#m",
-   "ts": 1796596373,
-   "id": "2129705664121553387#m"
-  },
-  {
    "handle": "swyx",
    "name": "swyx",
    "author": "@swyx",
@@ -316,10 +495,10 @@
    "handle": "elonmusk",
    "name": "Elon Musk",
    "author": "@elonmusk",
-   "text": "I have watched Elon Musk go after these people for years. Look at how it ended. Pedro Sánchez. In February Elon called him a tyrant and a traitor to the people of Spain. Last week Sánchez lost the election and quit as Socialist leader. His former transport minister is serving 24 years. His brother was convicted and banned from public office for nine years. His wife is heading to a jury trial. This week Spain's Guardia Civil asked a judge to investigate Sánchez himself. He has not been charged. Justin Trudeau. Elon called him an insufferable tool after years of going after him. Trudeau resigned in January 2025. Olaf Scholz. Musk called him a fool and said he would lose. Scholz lost in February 2025, and his party posted its worst postwar result. Keir Starmer. Elon called him complicit and said he should go. Starmer resigned this year after two years as prime minister. Kamala Harris and Joe Biden. Elon backed Trump. Biden dropped out. Harris lost. Thierry Breton, the EU commissioner who tried to police a Trump interview on X. Elon told him to fuck his own face. Weeks later Breton was out of the Commission. Sam Bankman-Fried. Musk said his bullshit meter was redlining when they met. SBF is serving 25 years. Every time, the media called Elon unhinged for saying it. Every time, reality took a year or two to catch up with his timeline. The man reads people the way he reads engineering problems. He spots the failure point before anyone else does. So if Elon starts posting about you,",
-   "url": "https://nitter.kareem.one/TheCaptainEli/status/2129675371578540507#m",
-   "ts": 1796589150,
-   "id": "2129675371578540507#m"
+   "text": "I have 0 interest in hearing a man from Ireland with an Irish accent tell us the 2nd amendment needs to be repealed. NO INTEREST AT ALL. Video",
+   "url": "https://nitter.kareem.one/the_jefferymead/status/2129668809149870443#m",
+   "ts": 1796587586,
+   "id": "2129668809149870443#m"
   },
   {
    "handle": "swyx",
@@ -352,10 +531,10 @@
    "handle": "elonmusk",
    "name": "Elon Musk",
    "author": "@elonmusk",
-   "text": "Starlink has ended the need for a THREE-HOUR mountain climb just to make a phone call for remote communities in Papua New Guinea 🇵🇬 In May 2026, Starlink was installed in Dorobisoro, bringing internet connectivity to an area serving approximately 4,000 people. For decades, villagers had to climb Mount Sirabe just to find a weak mobile signal, contact their families or request emergency medical assistance. Kauke Sibide, a community health worker who has served the region since 1986, struggled for decades to contact health authorities during medical emergencies. With Starlink, he is now able to request emergency medical evacuations directly from inside his clinic. Following the installation of Starlink, solar power and other medical infrastructure, the clinic reported within three weeks: • 572 outpatients treated • 3 inpatients treated • 112 children vaccinated • 20 pregnant women vaccinated Many of those children received vaccinations for the first time in their lives. Imagine having to climb a mountain for three hours just to ask for medical help. Now that connection is available directly from the village. This is the kind of difference Starlink is making in people's lives. Video",
-   "url": "https://nitter.kareem.one/XFreeze/status/2129631046845276465#m",
-   "ts": 1796578582,
-   "id": "2129631046845276465#m"
+   "text": "Nick Monroe was curb stomped to death in Baltimore 7 weeks ago Not a single national story on this End Wokeness (@EndWokeness) Nick Monroe has died from his injuries He was brutally beaten last month in broad daylight in Baltimore by two suspects Zero national stories — https://nitter.kareem.one/EndWokeness/status/2124527487174746236#m",
+   "url": "https://nitter.kareem.one/EndWokeness/status/2129628799197192519#m",
+   "ts": 1796578046,
+   "id": "2129628799197192519#m"
   },
   {
    "handle": "ZichenWanghere",
@@ -401,15 +580,6 @@
    "url": "https://nitter.kareem.one/NobleLee_/status/2129525772947775765#m",
    "ts": 1796553483,
    "id": "2129525772947775765#m"
-  },
-  {
-   "handle": "ZichenWanghere",
-   "name": "Zichen Wang",
-   "author": "@ZichenWanghere",
-   "text": "@fengcfa 说的和我想到一起去了。 现在最好的办法就是模仿犹太人弄AIPAC，找黄仁勋牵头做一个代表华人利益的PAC。 希望放宽芯片出口限制，不需要黄仁勋去说，给了钱自然有议员去拟提案。 两党都能赞助，比如卢比奥，不是想竞选总统吗，肯定缺竞选经费吧。他上一次竞选佛州参议员筹款还不如民主党候选人",
-   "url": "https://nitter.kareem.one/Tracy_Wen_Liu/status/2129482947837169851#m",
-   "ts": 1796543273,
-   "id": "2129482947837169851#m"
   },
   {
    "handle": "ZichenWanghere",
@@ -493,15 +663,6 @@
    "id": "2129264237000405078#m"
   },
   {
-   "handle": "ZichenWanghere",
-   "name": "Zichen Wang",
-   "author": "@ZichenWanghere",
-   "text": "AI就是要生成这些才对 好看，爱看😁 Video",
-   "url": "https://nitter.kareem.one/zhousheng6688/status/2129224444174594206#m",
-   "ts": 1796481641,
-   "id": "2129224444174594206#m"
-  },
-  {
    "handle": "Lingling_Wei",
    "name": "Lingling Wei",
    "author": "@Lingling_Wei",
@@ -538,6 +699,15 @@
    "id": "2129039046647415044#m"
   },
   {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "author": "@elonmusk",
+   "text": "Something historic is happening. Despite the ‘Self proclaimed elites’ believing they control the narrative through the MSM, they have lost control of it. People are realising the truth ! Video",
+   "url": "https://nitter.kareem.one/ABridgen/status/2129007286777487432#m",
+   "ts": 1796429866,
+   "id": "2129007286777487432#m"
+  },
+  {
    "handle": "ZichenWanghere",
    "name": "Zichen Wang",
    "author": "@ZichenWanghere",
@@ -545,15 +715,6 @@
    "url": "https://nitter.kareem.one/samarkhakwani/status/2128996610290176022#m",
    "ts": 1796427321,
    "id": "2128996610290176022#m"
-  },
-  {
-   "handle": "ZichenWanghere",
-   "name": "Zichen Wang",
-   "author": "@ZichenWanghere",
-   "text": "In China rn and literally everyone is watching these AI microdramas. My cab driver. My masseuse. My college friend. The settings can be the Cultural Revolution, a historical dynasty, or zombies — but the plot is the same: revenge, get rich, reach high status 人上人 Polymarket (@Polymarket) JUST IN: China removes 500,000 microdramas in an effort to protect citizens from addictive “brainrot” content. — https://nitter.kareem.one/Polymarket/status/2128597413933858977#m",
-   "url": "https://nitter.kareem.one/selinaxu_/status/2128989712111321188#m",
-   "ts": 1796425676,
-   "id": "2128989712111321188#m"
   },
   {
    "handle": "swyx",
@@ -572,33 +733,6 @@
    "url": "https://nitter.kareem.one/swyx/status/2128964998018019495#m",
    "ts": 1796419784,
    "id": "2128964998018019495#m"
-  },
-  {
-   "handle": "swyx",
-   "name": "swyx",
-   "author": "@swyx",
-   "text": "Forward Deployed Engineering is the fastest growing tech job sector according to @lennysan — and we're excited to launch our new FDE @latentspacepod ! This is the first podcast that @OdeDevs with Anthropic has EVER done — revealing the entire story from founding to raising $1.5B from Ant, Blackstone, Hellman & Friedman, Goldman Sachs etc as a team of ~100 people for a SERVICES business — and why quality FDE is both so hard and so valuable. stay a while and listen! and subscribe ofc Basil Chatha (@realbasilchatha) In the last few months, $9B+ has been committed to building out FDE orgs, so @swyx and I chatted with @OdeDevs ' @SiegelEddie (CTO & Cofounder) and @moredataneeded about why the next trillion-dollar AI company might be a services business. We get into: - their $1.5B investment from @AnthropicAI and a consortium of PE firms - why acquiring companies is not off the table for them - deciding between outcome-based pricing and fixed-price contracts - why they’ve deliberately decided not to build a platform (for now) and much, much more… Enjoy! Timestamps 0:00 Intro 0:42 Meet Eddie Siegel and Hugh Wimberly of Ode 1:11 Why @FractionalAI became a services company 9:47 Turning months of software setup into a few AI sessions 16:54 Medical coding: getting hospitals paid billions more 24:08 Going viral in private equity 25:34 The 30-person firm that delivered source code in Word 31:34 Why billable-hour consultancies are in trouble 33:12 How the @AnthropicAI and @blackstone deal ",
-   "url": "https://nitter.kareem.one/swyx/status/2128964891298144590#m",
-   "ts": 1796419758,
-   "id": "2128964891298144590#m"
-  },
-  {
-   "handle": "swyx",
-   "name": "swyx",
-   "author": "@swyx",
-   "text": "YESS Anthropic (@AnthropicAI) OpenAI’s @merettm recently shared the pretraining loss trend for their models. Now our Chief Science Officer, Jared Kaplan, is sharing ours. Jared also discusses the advantages and drawbacks of loss as a measure for pacing the frontier: anthropic.com/research/measu… — https://nitter.kareem.one/AnthropicAI/status/2128932614069444731#m",
-   "url": "https://nitter.kareem.one/swyx/status/2128936645152170067#m",
-   "ts": 1796413024,
-   "id": "2128936645152170067#m"
-  },
-  {
-   "handle": "swyx",
-   "name": "swyx",
-   "author": "@swyx",
-   "text": "In the last few months, $9B+ has been committed to building out FDE orgs, so @swyx and I chatted with @OdeDevs ' @SiegelEddie (CTO & Cofounder) and @moredataneeded about why the next trillion-dollar AI company might be a services business. We get into: - their $1.5B investment from @AnthropicAI and a consortium of PE firms - why acquiring companies is not off the table for them - deciding between outcome-based pricing and fixed-price contracts - why they’ve deliberately decided not to build a platform (for now) and much, much more… Enjoy! Timestamps 0:00 Intro 0:42 Meet Eddie Siegel and Hugh Wimberly of Ode 1:11 Why @FractionalAI became a services company 9:47 Turning months of software setup into a few AI sessions 16:54 Medical coding: getting hospitals paid billions more 24:08 Going viral in private equity 25:34 The 30-person firm that delivered source code in Word 31:34 Why billable-hour consultancies are in trouble 33:12 How the @AnthropicAI and @blackstone deal came together 44:53 Do FDEs just \"eat pain and excrete product\"? 46:05 Anatomy of an Ode engagement 49:37 Tiny pods, billion-dollar impact 50:31 Outcome-based pricing and the 8¢ document 54:41 100 engineers and growing 6x a year 1:02:29 \"The model is the platform\" 1:06:51 Why AI code modernization hasn't worked yet 1:10:48 What the capital is for: M&A and Casper Studios 1:12:56 Who Ode is hiring Link in the comments. Video",
-   "url": "https://nitter.kareem.one/realbasilchatha/status/2128916495694430284#m",
-   "ts": 1796408220,
-   "id": "2128916495694430284#m"
   },
   {
    "handle": "TheRundownAI",
@@ -628,15 +762,6 @@
    "id": "2128872172651430316#m"
   },
   {
-   "handle": "swyx",
-   "name": "swyx",
-   "author": "@swyx",
-   "text": "Those were great times Fred, and I fondly remember your early TC designs and writeups (you wrote the first post about @pmarca ’s web 2.0 startup, Ning). Not sure if you ever saw my memoir about those days? cybercultural.com/p/005-arri… Link Arriving at the TechCrunch Ranch As Web 2.0 Hype Begins My first trip to Silicon Valley in 2005 — when I get to know Mike Arrington, the founder of a new blog called TechCrunch, and Gabe Rivera, the founder of a new aggregator called Techmeme. cybercultural.com",
-   "url": "https://nitter.kareem.one/ricmac/status/2128854132467593440#m",
-   "ts": 1796393352,
-   "id": "2128854132467593440#m"
-  },
-  {
    "handle": "TheRundownAI",
    "name": "The Rundown AI",
    "author": "@TheRundownAI",
@@ -653,15 +778,6 @@
    "url": "https://nitter.kareem.one/TheRundownAI/status/2128814162415370456#m",
    "ts": 1796383822,
    "id": "2128814162415370456#m"
-  },
-  {
-   "handle": "swyx",
-   "name": "swyx",
-   "author": "@swyx",
-   "text": "best response/addendum/criticism of my list. i talked about a lot of these in my @temporalio blogpost (look it up), which i lump under \"workflows\". the term i tend to use is \"graceful degradation\" but perhaps these are more precise. Leo Gorodinski (@eulerfx) 👍 a few more from industrial-grade systems engineering: admission control backpressure adaptive throttling prioritization idempotency compensation — https://nitter.kareem.one/eulerfx/status/2128507750099685589#m",
-   "url": "https://nitter.kareem.one/swyx/status/2128773172526997784#m",
-   "ts": 1796374049,
-   "id": "2128773172526997784#m"
   },
   {
    "handle": "thsottiaux",
@@ -790,15 +906,6 @@
    "id": "2128512248557543527#m"
   },
   {
-   "handle": "swyx",
-   "name": "swyx",
-   "author": "@swyx",
-   "text": "The reward for faster inference is finding out how slow your tools are. @nserrino of @gimletlabs models a 10x speedup on one agent trace. Tool calls go from 18% of the wait to 67%. Full Code Summit talk: inv.kareem.one/5cLSqc4i3WY",
-   "url": "https://nitter.kareem.one/aiDotEngineer/status/2128489434308129274#m",
-   "ts": 1796306401,
-   "id": "2128489434308129274#m"
-  },
-  {
    "handle": "TheRundownAI",
    "name": "The Rundown AI",
    "author": "@TheRundownAI",
@@ -916,24 +1023,6 @@
    "id": "2128176713356169676#m"
   },
   {
-   "handle": "TheRundownAI",
-   "name": "The Rundown AI",
-   "author": "@TheRundownAI",
-   "text": "RAISED: Discovery Loop, the AI lab Jeff Dean started in August after leaving Google, has closed a $1.2B seed round. Personal backers include Geoffrey Hinton, Yann LeCun, and Fei-Fei Li. The 43-person team says its AI agents have already run over 5,000 automated loops to upgrade its own models and infrastructure.",
-   "url": "https://nitter.kareem.one/TheRundownAI/status/2128169025003803012#m",
-   "ts": 1796230009,
-   "id": "2128169025003803012#m"
-  },
-  {
-   "handle": "TheRundownAI",
-   "name": "The Rundown AI",
-   "author": "@TheRundownAI",
-   "text": "REPORT: Bernie Sanders will declare AI a national emergency today on the senate floor, according to Axios. Next year, he plans to bring back his bill to freeze frontier AI work and outlaw superintelligence.",
-   "url": "https://nitter.kareem.one/TheRundownAI/status/2128151216903401494#m",
-   "ts": 1796225763,
-   "id": "2128151216903401494#m"
-  },
-  {
    "handle": "Lingling_Wei",
    "name": "Lingling Wei",
    "author": "@Lingling_Wei",
@@ -941,24 +1030,6 @@
    "url": "https://nitter.kareem.one/MartijnRasser/status/2128139251183141083#m",
    "ts": 1796222911,
    "id": "2128139251183141083#m"
-  },
-  {
-   "handle": "TheRundownAI",
-   "name": "The Rundown AI",
-   "author": "@TheRundownAI",
-   "text": "Read more: therundownai.beehiiv.com/p/a… Link Amazon, the open-weight AI lab Amazon enters the open-weight AI race with its new Nova model family, aiming to challenge rivals with strong chips, cloud, and a long-awaited in-house model. therundownai.beehiiv.com",
-   "url": "https://nitter.kareem.one/TheRundownAI/status/2128089450047545635#m",
-   "ts": 1796211037,
-   "id": "2128089450047545635#m"
-  },
-  {
-   "handle": "TheRundownAI",
-   "name": "The Rundown AI",
-   "author": "@TheRundownAI",
-   "text": "Top stories in AI today: - Amazon goes open-weight with fast, cheap Ergo - Meta’s Charm goes on sale through Muse - Get feedback on difficult emails with AI - Google’s CellGemma lands a cancer lead in the lab",
-   "url": "https://nitter.kareem.one/TheRundownAI/status/2128089445001748620#m",
-   "ts": 1796211036,
-   "id": "2128089445001748620#m"
   },
   {
    "handle": "thsottiaux",
@@ -1004,24 +1075,6 @@
    "url": "https://nitter.kareem.one/simonw/status/2127920438517116966#m",
    "ts": 1796170742,
    "id": "2127920438517116966#m"
-  },
-  {
-   "handle": "ZichenWanghere",
-   "name": "Zichen Wang",
-   "author": "@ZichenWanghere",
-   "text": "“伟大并非源于积累巨额财富、获取大量曝光，或是掌握政府权力，”巴菲特在2025年致伯克希尔股东的告别信中写道，“当你以各种方式——哪怕只是微不足道的小事——去帮助他人时，你就是在帮助这个世界。善意无需成本，却又无价。” 非鱼 (@fengcfa) 买了这本书给儿子看。他还没把这本书读完呢，老巴已经走了。R.I.P. — https://nitter.kareem.one/fengcfa/status/2127909634581401921#m",
-   "url": "https://nitter.kareem.one/fengcfa/status/2127913598043430916#m",
-   "ts": 1796169111,
-   "id": "2127913598043430916#m"
-  },
-  {
-   "handle": "TheRundownAI",
-   "name": "The Rundown AI",
-   "author": "@TheRundownAI",
-   "text": "A ton of AI announcements from Meta, Google, OpenAI, Anthropic, and Nvidia in the past 48 hours. Here's everything going on in AI right now: 1. Meta opened orders for the $299 Muse Charm, a palm-sized gadget that runs its Muse agent without a phone. OpenAI's Jony Ive device isn't due until 2027, so Meta gets a clear run at the holidays... I've also got early access to one and will share my candid thoughts soon! 2. Jensen Huang told leaders of 2 House committees \"I do not believe that I ever provided sensitive or confidential information\" to suspected Chinese spy Alice Huang, in a closed-door interview today. Semafor also reported that Nvidia is considering \"expanding or replacing\" members of its board. 3. Google DeepMind released CellGemma, a free AI model that predicts what a drug will do to a human cell before anyone runs an experiment. Its picks already helped an immune therapy kill cancer cells that had previously resisted it. Same playbook as AlphaFold -- simulate on a computer first, then save the lab work for the best options. Really exciting to see this one released for free. 4. Sam Altman and Greg Brockman published an essay yesterday calling for industry-wide caps on how far superintelligence can surpass humans. The biggest hurdle is still getting the rest of the industry (China included) on board. ChatGPT launched 4 years ago to the day of this essay! 5. Dario Amodei also published part 2 of \"We Must Pace the Frontier\" yesterday, revealing Anthropic has delayed pre",
-   "url": "https://nitter.kareem.one/rowancheung/status/2127892142786015439#m",
-   "ts": 1796163995,
-   "id": "2127892142786015439#m"
   },
   {
    "handle": "Lingling_Wei",
@@ -1085,51 +1138,6 @@
    "url": "https://nitter.kareem.one/lennysan/status/2127183361907245554#m",
    "ts": 1795995009,
    "id": "2127183361907245554#m"
-  },
-  {
-   "handle": "simonw",
-   "name": "Simon Willison",
-   "author": "@simonw",
-   "text": "Round tripping vector graphics through an image model to add details for the final version is a neat trick - I've heard similar tips for rendering a 3D environment (a virtual studio) in Blender and then using those to guide a video generation model Calvin Laughlin (@laughlincalvin) Heavily agree that for the most part \"code is all you need\": you can get your desired output in code alone, no diffusion models. Where I think diffusion still earns its place is the actual rendering. In Blender you can block out a previs pretty fast, but making it look \"good\" takes a lot of lighting, materials, and render time. Same goes for code-drawn images like these. Diffusion does that last step quickly and easily. Take @simonw 's final output, throw it into ChatGPT with \"keep all details the same, but make it look like it wasn't generated with code\", and you get mostly the same content without the pure-code artifacts. Want to change something? Change it in code and rerun the pass! The layout stays locked even if the finish varies a bit :) Seems like it's all about communicating intent. Code gives you way more control than pure prompting, and it's visual, so you're showing the model what you want instead of describing it. Code for control, diffusion as the cheap renderer on top? — https://nitter.kareem.one/laughlincalvin/status/2126840216224997705#m",
-   "url": "https://nitter.kareem.one/simonw/status/2126853663989887400#m",
-   "ts": 1795916403,
-   "id": "2126853663989887400#m"
-  },
-  {
-   "handle": "simonw",
-   "name": "Simon Willison",
-   "author": "@simonw",
-   "text": "Code-driven AI illustrations are more useful than images from dedicated image models: simonwillison.net/2026/Nov/2… I thought Anthropic had a product gap: no equivalent to Nano Banana or ChatGPT Images They closed it: their text-output models got really good at design through code Link Code-driven AI illustrations are more useful than images from dedicated image models An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative “design” than their predecessors. … simonwillison.net",
-   "url": "https://nitter.kareem.one/simonw/status/2126735062469370191#m",
-   "ts": 1795888126,
-   "id": "2126735062469370191#m"
-  },
-  {
-   "handle": "simonw",
-   "name": "Simon Willison",
-   "author": "@simonw",
-   "text": "I feel the same way about those emails as I do when I catch someone deliberately \"mirroring\" me in an in-person conversation - like I'm being actively deceived to manipulate me",
-   "url": "https://nitter.kareem.one/simonw/status/2125999332386349209#m",
-   "ts": 1795712714,
-   "id": "2125999332386349209#m"
-  },
-  {
-   "handle": "simonw",
-   "name": "Simon Willison",
-   "author": "@simonw",
-   "text": "Emails with \"Your post on [summarize some blog post of mine] caught my eye\" are so depressing Kenton Varda (@KentonVarda) I get a few emails a day from people who have applied for jobs at Cloudflare and want me to consider them. A few years ago such an email was rare and a sign that someone was really excited about Cloudflare Workers specifically and were not just sending resumes to 100 companies. But now it's the opposite. I'm pretty sure 100% of these emails are written by AI agents. In fact the majority of them start out with \"Your post on [summarize some blog post of mine] caught my eye,\" which is a turn of phrase that's also very common in recruiter spam. Really sad. — https://nitter.kareem.one/KentonVarda/status/2125767584477790270#m",
-   "url": "https://nitter.kareem.one/simonw/status/2125998873252605954#m",
-   "ts": 1795712605,
-   "id": "2125998873252605954#m"
-  },
-  {
-   "handle": "simonw",
-   "name": "Simon Willison",
-   "author": "@simonw",
-   "text": "New website for Datasette Charts, which includes a galllery showing all of the chart types and annotations in one place charts.datasette.io/gallery/",
-   "url": "https://nitter.kareem.one/simonw/status/2125859570925154590#m",
-   "ts": 1795679392,
-   "id": "2125859570925154590#m"
   },
   {
    "handle": "thsottiaux",
