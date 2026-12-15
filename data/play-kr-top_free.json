@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T10:08:07.400Z",
+ "updated_at": "2026-12-15T16:10:08.041Z",
  "collection": "TOP_FREE",
  "country": "kr",
  "apps": [
@@ -8,420 +8,420 @@
    "appId": "com.facebook.aura",
    "title": "Muse from Meta",
    "developer": "Meta Platforms, Inc.",
-   "score": 4.852754
+   "score": 4.8288527
   },
   {
    "rank": 2,
    "appId": "com.pickle.client",
    "title": "Pickle: Your personal AI agent",
    "developer": "Pickle, Inc.",
-   "score": 4.8544374
+   "score": 4.854872
   },
   {
    "rank": 3,
    "appId": "com.shinhan.sbanking",
    "title": "신한 슈퍼SOL - 신한 유니버셜 금융 앱",
    "developer": "Shinhan Bank",
-   "score": 4.7092834
+   "score": 4.7080407
   },
   {
    "rank": 4,
-   "appId": "com.anthropic.aibo",
-   "title": "Claude Duet",
-   "developer": "Anthropic PBC",
-   "score": 3.85
+   "appId": "com.navercorp.navershopping",
+   "title": "네이버플러스 스토어",
+   "developer": "NAVER Corp.",
+   "score": 4.874382
   },
   {
    "rank": 5,
    "appId": "com.openai.chatgpt",
    "title": "ChatGPT",
    "developer": "OpenAI",
-   "score": 4.8078356
+   "score": 4.8080006
   },
   {
    "rank": 6,
-   "appId": "com.navercorp.navershopping",
-   "title": "네이버플러스 스토어",
-   "developer": "NAVER Corp.",
-   "score": 4.8743105
+   "appId": "com.anthropic.aibo",
+   "title": "Claude Duet",
+   "developer": "Anthropic PBC",
+   "score": 3.7272727
   },
   {
    "rank": 7,
    "appId": "com.anthropic.claude",
    "title": "Claude by Anthropic",
    "developer": "Anthropic PBC",
-   "score": 4.8650637
+   "score": 4.863209
   },
   {
    "rank": 8,
-   "appId": "com.freereels.app",
-   "title": "FreeReels - Dramas & Reels",
-   "developer": "SKYWORK AI PTE.LTD.",
-   "score": 4.6499104
-  },
-  {
-   "rank": 9,
-   "appId": "net.fidgetpop.malang",
-   "title": "말랑꾹 - 잠금화면 말랑이, 왁뿌볼, 키캡 도파민 충전",
-   "developer": "GameBit Apps",
-   "score": 4.7447915
-  },
-  {
-   "rank": 10,
    "appId": "com.hanabank.oqf",
    "title": "하나은행, 새로워진 하나원큐를 경험해보세요",
    "developer": "Hanabank",
-   "score": 4
+   "score": 4.0038314
+  },
+  {
+   "rank": 9,
+   "appId": "com.freereels.app",
+   "title": "FreeReels - Dramas & Reels",
+   "developer": "SKYWORK AI PTE.LTD.",
+   "score": 4.6472726
+  },
+  {
+   "rank": 10,
+   "appId": "net.fidgetpop.malang",
+   "title": "말랑꾹 - 잠금화면 말랑이, 왁뿌볼, 키캡 도파민 충전",
+   "developer": "GameBit Apps",
+   "score": 4.723932
   },
   {
    "rank": 11,
-   "appId": "speakercleaner.watereject.dustremover",
-   "title": "Speaker Cleaner Volume Booster",
-   "developer": "Sky Technology Labs",
-   "score": 4.5299144
-  },
-  {
-   "rank": 12,
    "appId": "com.ss.android.ugc.trill",
    "title": "TikTok",
    "developer": "TikTok Pte. Ltd.",
-   "score": 3.8902237
+   "score": 3.890093
   },
   {
-   "rank": 13,
-   "appId": "com.ss.android.ugc.tiktok.lite",
-   "title": "TikTok Lite",
-   "developer": "TikTok Pte. Ltd.",
-   "score": 4.6384645
-  },
-  {
-   "rank": 14,
-   "appId": "com.einnovation.temu",
-   "title": "Temu: Shop Like a Billionaire",
-   "developer": "Temu",
-   "score": 4.542076
-  },
-  {
-   "rank": 15,
+   "rank": 12,
    "appId": "kr.co.hotseller.cashcharge",
    "title": "캐시충전 - 폰충전, 리워드앱, 방치형, 앱테크",
    "developer": "(주) 핫셀러",
-   "score": 4.8100934
+   "score": 4.8079233
   },
   {
-   "rank": 16,
+   "rank": 13,
+   "appId": "com.einnovation.temu",
+   "title": "Temu: Shop Like a Billionaire",
+   "developer": "Temu",
+   "score": 4.5433636
+  },
+  {
+   "rank": 14,
+   "appId": "com.ss.android.ugc.tiktok.lite",
+   "title": "TikTok Lite",
+   "developer": "TikTok Pte. Ltd.",
+   "score": 4.636521
+  },
+  {
+   "rank": 15,
    "appId": "com.duolingo",
    "title": "Duolingo: Learn Languages",
    "developer": "Duolingo",
-   "score": 4.821304
+   "score": 4.8204894
+  },
+  {
+   "rank": 16,
+   "appId": "speakercleaner.watereject.dustremover",
+   "title": "Speaker Cleaner Volume Booster",
+   "developer": "Sky Technology Labs",
+   "score": 4.46729
   },
   {
    "rank": 17,
    "appId": "com.storymatrix.drama",
    "title": "DramaBox - Stream Drama Shorts",
    "developer": "STORYMATRIX",
-   "score": 4.570809
+   "score": 4.572336
   },
   {
    "rank": 18,
-   "appId": "com.orionmobi.pdfeditor.pdfreader",
-   "title": "PDF Reader & Editor",
-   "developer": "OrionMobi Studio",
-   "score": 3.56
-  },
-  {
-   "rank": 19,
-   "appId": "com.aitranslator.speak.voice.app",
-   "title": "AI Translator: Speak & Voice",
-   "developer": "BAZOO APPLICATION",
-   "score": 4.321429
-  },
-  {
-   "rank": 20,
-   "appId": "com.trusted.pdfeditor.pdfreader",
-   "title": "PDF ProX: PDF Reader & Editor",
-   "developer": "Office Suite Pro",
-   "score": 3.5615942
-  },
-  {
-   "rank": 21,
-   "appId": "com.dramawave.app",
-   "title": "DramaWave - Dramas & Reels",
-   "developer": "SKYWORK AI PTE.LTD.",
-   "score": 4.14361
-  },
-  {
-   "rank": 22,
    "appId": "com.instagram.android",
    "title": "Instagram",
    "developer": "Instagram",
-   "score": 4.033695
+   "score": 4.0339036
+  },
+  {
+   "rank": 19,
+   "appId": "com.nonghyup.nhallonebank",
+   "title": "NH올원뱅크(농협은행 대표 플랫폼)",
+   "developer": "NH농협은행",
+   "score": 4.058178
+  },
+  {
+   "rank": 20,
+   "appId": "com.aitranslator.speak.voice.app",
+   "title": "AI Translator: Speak & Voice",
+   "developer": "BAZOO APPLICATION",
+   "score": 4.375
+  },
+  {
+   "rank": 21,
+   "appId": "com.pdfeditor.converter.reader.scantopdf",
+   "title": "PDF Converter: Editor & Reader",
+   "developer": "Halo Soft",
+   "score": 3.8
+  },
+  {
+   "rank": 22,
+   "appId": "com.nhnent.payapp",
+   "title": "PAYCO",
+   "developer": "NHN Corp.",
+   "score": 3.693645
   },
   {
    "rank": 23,
-   "appId": "com.mcdonalds.mobileapp",
-   "title": "McDonald's",
-   "developer": "McDonald's Apps",
-   "score": 4.8063126
-  },
-  {
-   "rank": 24,
    "appId": "com.spotify.music",
    "title": "Spotify: Music and Podcasts",
    "developer": "Spotify AB",
-   "score": 4.5578847
+   "score": 4.5541005
+  },
+  {
+   "rank": 24,
+   "appId": "com.nhn.android.calendar",
+   "title": "Naver Calendar",
+   "developer": "NAVER Corp.",
+   "score": 3.7536416
   },
   {
    "rank": 25,
    "appId": "com.getsticker.wasticker.wastickerapp.stickerpack.detectivedog",
    "title": "Animal Art - Sticker & Pack",
    "developer": "Neku Avatar Studio",
-   "score": 4.6363635
+   "score": 4.6596637
   },
   {
    "rank": 26,
-   "appId": "com.kt.amobile",
-   "title": "냅냅(nap nap)",
-   "developer": "KT Corporation",
-   "score": 4.766667
+   "appId": "com.dramawave.app",
+   "title": "DramaWave - Dramas & Reels",
+   "developer": "SKYWORK AI PTE.LTD.",
+   "score": 4.1362433
   },
   {
    "rank": 27,
-   "appId": "com.pdfeditor.converter.reader.scantopdf",
-   "title": "PDF Converter: Editor & Reader",
-   "developer": "Halo Soft",
-   "score": 3.7941177
+   "appId": "com.kt.amobile",
+   "title": "냅냅(nap nap)",
+   "developer": "KT Corporation",
+   "score": 4.580645
   },
   {
    "rank": 28,
-   "appId": "com.nhn.android.calendar",
-   "title": "Naver Calendar",
-   "developer": "NAVER Corp.",
-   "score": 3.75409
+   "appId": "com.orionmobi.pdfeditor.pdfreader",
+   "title": "PDF Reader & Editor",
+   "developer": "OrionMobi Studio",
+   "score": 3.43
   },
   {
    "rank": 29,
-   "appId": "com.nonghyup.nhallonebank",
-   "title": "NH올원뱅크(농협은행 대표 플랫폼)",
-   "developer": "NH농협은행",
-   "score": 4.0608406
-  },
-  {
-   "rank": 30,
-   "appId": "com.coupang.mobile.eats",
-   "title": "Coupang Eats - Food Delivery",
-   "developer": "Coupang Corp.",
-   "score": 4.866259
-  },
-  {
-   "rank": 31,
-   "appId": "com.storymatrix.lite",
-   "title": "DramaBox Lite - Mini Drama TV",
-   "developer": "STORYMATRIX",
-   "score": 4.605691
-  },
-  {
-   "rank": 32,
-   "appId": "com.nhnent.payapp",
-   "title": "PAYCO",
-   "developer": "NHN Corp.",
-   "score": 3.6946108
-  },
-  {
-   "rank": 33,
-   "appId": "com.suno.android",
-   "title": "Suno - AI Music & Songs Maker",
-   "developer": "Suno, Inc",
-   "score": 4.880789
-  },
-  {
-   "rank": 34,
-   "appId": "com.instagram.barcelona",
-   "title": "Threads",
-   "developer": "Instagram",
-   "score": 4.246788
-  },
-  {
-   "rank": 35,
-   "appId": "com.pdfreader.pdfviewer.office.document",
-   "title": "PDF Reader & Viewer: Edit PDF",
-   "developer": "Wdream Limited",
-   "score": 3.4356437
-  },
-  {
-   "rank": 36,
-   "appId": "com.towneers.www",
-   "title": "당근 - 당신 근처의 지역 생활 커뮤니티",
-   "developer": "Danggeun Market Inc.",
-   "score": 4.809896
-  },
-  {
-   "rank": 37,
-   "appId": "com.coupang.mobile",
-   "title": "Coupang - Mobile Shopping",
-   "developer": "Coupang Corp.",
-   "score": 3.5755563
-  },
-  {
-   "rank": 38,
-   "appId": "com.netshort.abroad",
-   "title": "NetShort - Popular Dramas & TV",
-   "developer": "NETSTORY PTE. LTD.",
-   "score": 4.536259
-  },
-  {
-   "rank": 39,
-   "appId": "today.chips",
-   "title": "칩스 - 최저가 알림 · 경유 쇼핑으로 추가 적립",
-   "developer": "NBT Inc.",
-   "score": 4.7856255
-  },
-  {
-   "rank": 40,
-   "appId": "com.komsco.kpay",
-   "title": "디지털온누리",
-   "developer": "KOMSCO",
-   "score": 3.7530365
-  },
-  {
-   "rank": 41,
-   "appId": "com.kakaopay.app",
-   "title": "카카오페이",
-   "developer": "kakaopay corp.",
-   "score": 3.4472127
-  },
-  {
-   "rank": 42,
-   "appId": "com.netflix.mediaclient",
-   "title": "Netflix",
-   "developer": "Netflix, Inc.",
-   "score": 4.814497
-  },
-  {
-   "rank": 43,
-   "appId": "com.voyagerx.tapit",
-   "title": "Tapit - Play & Make Games",
-   "developer": "VoyagerX",
-   "score": 4.6434784
-  },
-  {
-   "rank": 44,
    "appId": "com.epic.docnimbus.pdf",
    "title": "PDF Reader: Sign & Merge PDF",
    "developer": "AlexadraJocely",
-   "score": 3.853211
+   "score": 3.955357
   },
   {
-   "rank": 45,
-   "appId": "com.kakao.taxi",
-   "title": "Kakao T - Taxi, Driver, Bike",
-   "developer": "Kakao Mobility Corp.",
-   "score": 3.278032
+   "rank": 30,
+   "appId": "com.kakaopay.app",
+   "title": "카카오페이",
+   "developer": "kakaopay corp.",
+   "score": 3.4451613
   },
   {
-   "rank": 46,
+   "rank": 31,
+   "appId": "com.towneers.www",
+   "title": "당근 - 당신 근처의 지역 생활 커뮤니티",
+   "developer": "Danggeun Market Inc.",
+   "score": 4.8073564
+  },
+  {
+   "rank": 32,
+   "appId": "com.suno.android",
+   "title": "Suno - AI Music & Songs Maker",
+   "developer": "Suno, Inc",
+   "score": 4.880375
+  },
+  {
+   "rank": 33,
+   "appId": "com.netshort.abroad",
+   "title": "NetShort - Popular Dramas & TV",
+   "developer": "NETSTORY PTE. LTD.",
+   "score": 4.5349317
+  },
+  {
+   "rank": 34,
+   "appId": "com.storymatrix.lite",
+   "title": "DramaBox Lite - Mini Drama TV",
+   "developer": "STORYMATRIX",
+   "score": 4.529661
+  },
+  {
+   "rank": 35,
+   "appId": "com.instagram.barcelona",
+   "title": "Threads",
+   "developer": "Instagram",
+   "score": 4.245536
+  },
+  {
+   "rank": 36,
+   "appId": "com.trusted.pdfeditor.pdfreader",
+   "title": "PDF ProX: PDF Reader & Editor",
+   "developer": "Office Suite Pro",
+   "score": 3.5631769
+  },
+  {
+   "rank": 37,
+   "appId": "com.pdfreader.pdfviewer.office.document",
+   "title": "PDF Reader & Viewer: Edit PDF",
+   "developer": "Wdream Limited",
+   "score": 3.43
+  },
+  {
+   "rank": 38,
+   "appId": "com.coupang.mobile",
+   "title": "Coupang - Mobile Shopping",
+   "developer": "Coupang Corp.",
+   "score": 3.5744846
+  },
+  {
+   "rank": 39,
+   "appId": "com.komsco.kpay",
+   "title": "디지털온누리",
+   "developer": "KOMSCO",
+   "score": 3.7106109
+  },
+  {
+   "rank": 40,
+   "appId": "kr.go.mobileid",
+   "title": "Mobile ID App",
+   "developer": "행정안전부",
+   "score": 3.8517873
+  },
+  {
+   "rank": 41,
+   "appId": "com.coupang.mobile.eats",
+   "title": "Coupang Eats - Food Delivery",
+   "developer": "Coupang Corp.",
+   "score": 4.8656206
+  },
+  {
+   "rank": 42,
    "appId": "kr.or.nhic",
    "title": "건강보험25시",
    "developer": "국민건강보험공단",
-   "score": 3.611391
+   "score": 3.612903
   },
   {
-   "rank": 47,
-   "appId": "com.uxlayer.wipoint",
-   "title": "다이소몰 – 온라인 국민가게",
-   "developer": "Asung Daiso",
-   "score": 4.8361454
+   "rank": 43,
+   "appId": "today.chips",
+   "title": "칩스 - 최저가 알림 · 경유 쇼핑으로 추가 적립",
+   "developer": "NBT Inc.",
+   "score": 4.783741
   },
   {
-   "rank": 48,
+   "rank": 44,
    "appId": "net.ib.android.smcard",
    "title": "모니모(삼성금융통합앱) 생명 화재 카드 증권",
    "developer": "Samsung Card",
-   "score": 4.6614957
+   "score": 4.660135
+  },
+  {
+   "rank": 45,
+   "appId": "com.netflix.mediaclient",
+   "title": "Netflix",
+   "developer": "Netflix, Inc.",
+   "score": 4.815849
+  },
+  {
+   "rank": 46,
+   "appId": "co.kr.catchtable.android.catchtable_app",
+   "title": "캐치테이블",
+   "developer": "주식회사 와드",
+   "score": 4.904879
+  },
+  {
+   "rank": 47,
+   "appId": "com.oliveyoung",
+   "title": "올리브영",
+   "developer": "CJ Olive Young Corporation",
+   "score": 4.7326565
+  },
+  {
+   "rank": 48,
+   "appId": "com.uxlayer.wipoint",
+   "title": "다이소몰 – 온라인 국민가게",
+   "developer": "Asung Daiso",
+   "score": 4.8328204
   },
   {
    "rank": 49,
-   "appId": "com.nhn.android.nmap",
-   "title": "NAVER Maps, Navigation",
-   "developer": "NAVER Corp.",
-   "score": 4.7002897
+   "appId": "com.kakao.talk",
+   "title": "KakaoTalk : Messenger",
+   "developer": "Kakao Corp.",
+   "score": 4.458571
   },
   {
    "rank": 50,
    "appId": "com.google.android.apps.labs.whisk",
    "title": "Google Flow",
    "developer": "Google Labs",
-   "score": 3.861386
+   "score": 3.88
   },
   {
    "rank": 51,
-   "appId": "kr.go.mobileid",
-   "title": "Mobile ID App",
-   "developer": "행정안전부",
-   "score": 3.8357697
-  },
-  {
-   "rank": 52,
-   "appId": "com.xstudios.cleanx",
-   "title": "Clean Up Phone Storage: CleanX",
-   "developer": "TapSuite",
-   "score": 4.426914
-  },
-  {
-   "rank": 53,
-   "appId": "com.mdd_rn",
-   "title": "모두닥 - 안과/치과 최저가, 인증된 리뷰",
-   "developer": "MoDooDoc Inc.",
-   "score": 3.2706897
-  },
-  {
-   "rank": 54,
    "appId": "ctrip.english",
    "title": "Trip.com: Book Flights, Hotels",
    "developer": "Trip.com Group",
-   "score": 4.759689
+   "score": 4.7591333
+  },
+  {
+   "rank": 52,
+   "appId": "com.nhn.android.nmap",
+   "title": "NAVER Maps, Navigation",
+   "developer": "NAVER Corp.",
+   "score": 4.699186
+  },
+  {
+   "rank": 53,
+   "appId": "com.kakao.taxi",
+   "title": "Kakao T - Taxi, Driver, Bike",
+   "developer": "Kakao Mobility Corp.",
+   "score": 3.2780724
+  },
+  {
+   "rank": 54,
+   "appId": "com.mcdonalds.mobileapp",
+   "title": "McDonald's",
+   "developer": "McDonald's Apps",
+   "score": 4.803198
   },
   {
    "rank": 55,
-   "appId": "com.kakao.talk",
-   "title": "KakaoTalk : Messenger",
-   "developer": "Kakao Corp.",
-   "score": 4.45897
+   "appId": "com.xstudios.cleanx",
+   "title": "Clean Up Phone Storage: CleanX",
+   "developer": "TapSuite",
+   "score": 4.458667
   },
   {
    "rank": 56,
-   "appId": "io.comup.goldrewardapp",
-   "title": "금한돈 - 리워드, 금테크, 금버는앱, 금채굴 앱테크",
-   "developer": "COMUP",
-   "score": 4.760076
+   "appId": "kr.or.nhiq",
+   "title": "모바일 건강보험증",
+   "developer": "국민건강보험공단",
+   "score": 3.5561798
   },
   {
    "rank": 57,
-   "appId": "com.oliveyoung",
-   "title": "올리브영",
-   "developer": "CJ Olive Young Corporation",
-   "score": 4.7322636
+   "appId": "com.mdd_rn",
+   "title": "모두닥 - 안과/치과 최저가, 인증된 리뷰",
+   "developer": "MoDooDoc Inc.",
+   "score": 3.302926
   },
   {
    "rank": 58,
-   "appId": "co.kr.catchtable.android.catchtable_app",
-   "title": "캐치테이블",
-   "developer": "주식회사 와드",
-   "score": 4.905305
+   "appId": "kr.go.nts.android",
+   "title": "국세청 홈택스",
+   "developer": "National Tax Service, Korea",
+   "score": 3.8167539
   },
   {
    "rank": 59,
-   "appId": "kr.co.tmoney.tia",
-   "title": "티머니GO - 택시 고속시외 따릉이 킥보드",
-   "developer": "(주)티머니모빌리티",
-   "score": 4.515913
+   "appId": "io.comup.goldrewardapp",
+   "title": "금한돈 - 리워드, 금테크, 금버는앱, 금채굴 앱테크",
+   "developer": "COMUP",
+   "score": 4.762199
   },
   {
    "rank": 60,
-   "appId": "viva.republica.toss",
-   "title": "Toss",
-   "developer": "Viva Republica",
-   "score": 3.255504
+   "appId": "kr.go.minwon.m",
+   "title": "정부24(구 민원24)",
+   "developer": "행정안전부",
+   "score": 4.4163747
   }
  ]
 }
