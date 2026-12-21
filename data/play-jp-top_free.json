@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T01:18:06.890Z",
+ "updated_at": "2026-12-21T01:29:21.657Z",
  "collection": "TOP_FREE",
  "country": "jp",
  "apps": [
@@ -8,420 +8,420 @@
    "appId": "com.facebook.aura",
    "title": "Muse from Meta",
    "developer": "Meta Platforms, Inc.",
-   "score": 4.7365227
+   "score": 4.749362
   },
   {
    "rank": 2,
    "appId": "com.ss.android.ugc.tiktok.lite",
    "title": "TikTok Lite",
    "developer": "TikTok Pte. Ltd.",
-   "score": 3.9571729
+   "score": 3.955174
   },
   {
    "rank": 3,
    "appId": "com.openai.chatgpt",
    "title": "ChatGPT",
    "developer": "OpenAI",
-   "score": 4.665978
+   "score": 4.6671314
   },
   {
    "rank": 4,
-   "appId": "com.ss.android.ugc.trill",
-   "title": "TikTok",
-   "developer": "TikTok Pte. Ltd.",
-   "score": 3.628755
-  },
-  {
-   "rank": 5,
    "appId": "jp.naver.line.android",
    "title": "LINE: Calls & Messages",
    "developer": "LINE (LY Corporation)",
-   "score": 3.391409
+   "score": 3.3909497
+  },
+  {
+   "rank": 5,
+   "appId": "com.ss.android.ugc.trill",
+   "title": "TikTok",
+   "developer": "TikTok Pte. Ltd.",
+   "score": 3.6282973
   },
   {
    "rank": 6,
-   "appId": "jp.jppost.pfapp",
-   "title": "郵便局公式アプリ - 荷物の配送状況の確認や再配達が簡単に",
-   "developer": "日本郵便株式会社",
-   "score": 3.84467
-  },
-  {
-   "rank": 7,
    "appId": "com.twitter.android",
    "title": "X",
    "developer": "X Corp.",
-   "score": 4.566195
+   "score": 4.572323
+  },
+  {
+   "rank": 7,
+   "appId": "jp.jppost.pfapp",
+   "title": "郵便局公式アプリ - 荷物の配送状況の確認や再配達が簡単に",
+   "developer": "日本郵便株式会社",
+   "score": 3.8445911
   },
   {
    "rank": 8,
-   "appId": "com.nttdocomo.dcard",
-   "title": "dカードアプリ－明細・dポイントが確認できる！",
-   "developer": "NTT DOCOMO",
-   "score": 4.0819454
-  },
-  {
-   "rank": 9,
    "appId": "com.google.android.apps.bard",
    "title": "Google Gemini",
    "developer": "Google LLC",
-   "score": 4.517964
+   "score": 4.522624
+  },
+  {
+   "rank": 9,
+   "appId": "jp.hamitv.hamiand1",
+   "title": "TVer(ティーバー) 民放公式テレビ配信サービス",
+   "developer": "TVer INC.",
+   "score": 3.3770041
   },
   {
    "rank": 10,
    "appId": "com.instagram.android",
    "title": "Instagram",
    "developer": "Instagram",
-   "score": 4.042655
+   "score": 4.04451
   },
   {
    "rank": 11,
-   "appId": "com.indeed.android.jobsearch",
-   "title": "Indeed Job Search",
-   "developer": "Indeed Jobs",
-   "score": 4.2212114
+   "appId": "com.nttdocomo.dcard",
+   "title": "dカードアプリ－明細・dポイントが確認できる！",
+   "developer": "NTT DOCOMO",
+   "score": 4.0811586
   },
   {
    "rank": 12,
-   "appId": "com.getsticker.wasticker.wastickerapp.stickerpack.jpnewyear1",
-   "title": "新年スタンプ",
-   "developer": "Tank Game Inc.",
-   "score": 4.5791855
-  },
-  {
-   "rank": 13,
    "appId": "org.mozilla.firefox",
    "title": "Firefox Fast & Private Browser",
    "developer": "Mozilla",
-   "score": 4.269249
+   "score": 4.2672415
   },
   {
-   "rank": 14,
-   "appId": "jp.hamitv.hamiand1",
-   "title": "TVer(ティーバー) 民放公式テレビ配信サービス",
-   "developer": "TVer INC.",
-   "score": 3.3765135
-  },
-  {
-   "rank": 15,
-   "appId": "com.getsticker.wasticker.wastickerapp.stickerpack.detectivedog",
-   "title": "Animal Art - Sticker & Pack",
-   "developer": "Neku Avatar Studio",
-   "score": 4.580645
-  },
-  {
-   "rank": 16,
+   "rank": 13,
    "appId": "jp.ne.paypay.android.app",
    "title": "PayPay",
    "developer": "PayPay Corporation",
-   "score": 4.4297743
+   "score": 4.428909
   },
   {
-   "rank": 17,
-   "appId": "com.yaohuo.xingyu",
-   "title": "PDF Reader: Easy Fast Viewer",
-   "developer": "yaohuo",
-   "score": 3.5262008
+   "rank": 14,
+   "appId": "com.getsticker.wasticker.wastickerapp.stickerpack.detectivedog",
+   "title": "Animal Art - Sticker & Pack",
+   "developer": "Neku Avatar Studio",
+   "score": 4.5717883
   },
   {
-   "rank": 18,
-   "appId": "jp.co.rakuten.android",
-   "title": "楽天市場 - 楽天ポイントが貯まる日本最大級の通販アプリ",
-   "developer": "Rakuten Group, Inc.",
-   "score": 4.2436132
-  },
-  {
-   "rank": 19,
+   "rank": 15,
    "appId": "com.gamma.scan",
    "title": "QR & Barcode Scanner",
    "developer": "Gamma Play",
-   "score": 4.660853
+   "score": 4.660029
   },
   {
-   "rank": 20,
-   "appId": "jp.unext.mediaplayer",
-   "title": "U-NEXT／ユーネクスト：映画、ドラマ、アニメなどが見放題",
-   "developer": "U-NEXT",
-   "score": 4.514475
-  },
-  {
-   "rank": 21,
-   "appId": "com.spotify.music",
-   "title": "Spotify: Music and Podcasts",
-   "developer": "Spotify AB",
-   "score": 4.479496
-  },
-  {
-   "rank": 22,
+   "rank": 16,
    "appId": "com.wanderweather.wanweforecast",
    "title": "Wander Weather",
    "developer": "Leapora Tech",
-   "score": 3.39
+   "score": 3.4
   },
   {
-   "rank": 23,
-   "appId": "jp.japanpost.jp_bank.bankbookapp",
-   "title": "ゆうちょ通帳アプリ-銀行・通帳アプリ",
-   "developer": "ゆうちょ銀行",
-   "score": 4.246537
+   "rank": 17,
+   "appId": "jp.co.rakuten.android",
+   "title": "楽天市場 - 楽天ポイントが貯まる日本最大級の通販アプリ",
+   "developer": "Rakuten Group, Inc.",
+   "score": 4.2437615
   },
   {
-   "rank": 24,
-   "appId": "com.newchat.setlog",
-   "title": "setlog",
-   "developer": "newchat",
-   "score": 4.39
+   "rank": 18,
+   "appId": "com.yaohuo.xingyu",
+   "title": "PDF Reader: Easy Fast Viewer",
+   "developer": "yaohuo",
+   "score": 3.5119827
   },
   {
-   "rank": 25,
-   "appId": "com.anthropic.claude",
-   "title": "Claude by Anthropic",
-   "developer": "Anthropic PBC",
-   "score": 4.4944506
-  },
-  {
-   "rank": 26,
-   "appId": "com.amazon.avod.thirdpartyclient",
-   "title": "Prime Video",
-   "developer": "Amazon Mobile LLC",
-   "score": 4.3087044
-  },
-  {
-   "rank": 27,
-   "appId": "com.netflix.mediaclient",
-   "title": "Netflix",
-   "developer": "Netflix, Inc.",
-   "score": 4.577312
-  },
-  {
-   "rank": 28,
-   "appId": "com.getsticker.wasticker.wastickerapp.stickerpack.blondgirl",
-   "title": "スタンプ・花子おばあちゃん",
-   "developer": "Tank Game Inc.",
-   "score": 4.5
-  },
-  {
-   "rank": 29,
+   "rank": 19,
    "appId": "com.weather.daily.local.live",
    "title": "Weather Forecast - Live Alerts",
    "developer": "RODRIGUEZCASTILLO FABIOLA",
-   "score": 3.920792
+   "score": 3.91
   },
   {
-   "rank": 30,
-   "appId": "jp.co.matsukiyococokara.app",
-   "title": "マツキヨココカラ公式アプリ",
-   "developer": "マツキヨココカラ＆カンパニー",
-   "score": 3.7938023
+   "rank": 20,
+   "appId": "com.indeed.android.jobsearch",
+   "title": "Indeed Job Search",
+   "developer": "Indeed Jobs",
+   "score": 4.219437
   },
   {
-   "rank": 31,
-   "appId": "com.amazon.mShop.android.shopping",
-   "title": "Amazon Shopping",
-   "developer": "Amazon Mobile LLC",
-   "score": 3.840613
+   "rank": 21,
+   "appId": "com.anthropic.claude",
+   "title": "Claude by Anthropic",
+   "developer": "Anthropic PBC",
+   "score": 4.492974
   },
   {
-   "rank": 32,
-   "appId": "jp.co.recruit.mtl.android.hotpepper",
-   "title": "Hot Pepper Gourmet",
-   "developer": "Recruit Co.,Ltd.",
-   "score": 4.4106097
+   "rank": 22,
+   "appId": "com.getsticker.wasticker.wastickerapp.stickerpack.jpnewyear1",
+   "title": "新年スタンプ",
+   "developer": "Tank Game Inc.",
+   "score": 4.5333333
   },
   {
-   "rank": 33,
-   "appId": "net.fidgetpop.squishy",
-   "title": "FidgetPop - Lock Screen Toys",
-   "developer": "GameBit Studio",
-   "score": 4.703704
+   "rank": 23,
+   "appId": "jp.unext.mediaplayer",
+   "title": "U-NEXT／ユーネクスト：映画、ドラマ、アニメなどが見放題",
+   "developer": "U-NEXT",
+   "score": 4.515658
   },
   {
-   "rank": 34,
-   "appId": "com.google.android.apps.authenticator2",
-   "title": "Google Authenticator",
-   "developer": "Google LLC",
-   "score": 3.6388261
+   "rank": 24,
+   "appId": "com.spotify.music",
+   "title": "Spotify: Music and Podcasts",
+   "developer": "Spotify AB",
+   "score": 4.479706
   },
   {
-   "rank": 35,
-   "appId": "com.dena.automotive.taxibell",
-   "title": "GO / Taxi app for Japan visit",
-   "developer": "GO Inc.",
-   "score": 4.359654
-  },
-  {
-   "rank": 36,
-   "appId": "com.nttdocomo.keitai.payment",
-   "title": "d払い－スマホ決済アプリ、キャッシュレスでお支払い",
-   "developer": "NTT DOCOMO",
-   "score": 4.6186194
-  },
-  {
-   "rank": 37,
-   "appId": "jp.co.ntt_tp.sagitaisaku",
-   "title": "【警察庁推奨】詐欺対策 by NTTタウンページ",
-   "developer": "NTTタウンページ株式会社",
-   "score": 4.13
-  },
-  {
-   "rank": 38,
-   "appId": "com.acepdf.tool",
-   "title": "AdoPDF",
-   "developer": "sirbodev",
-   "score": 3.4117646
-  },
-  {
-   "rank": 39,
-   "appId": "com.netshort.abroad",
-   "title": "NetShort - Popular Dramas & TV",
-   "developer": "NETSTORY PTE. LTD.",
-   "score": 4.08136
-  },
-  {
-   "rank": 40,
+   "rank": 25,
    "appId": "com.newleaf.app.android.victor",
    "title": "ReelShort - Stream Drama & TV",
    "developer": "NewLeaf Publishing",
-   "score": 3.906902
+   "score": 3.9153354
   },
   {
-   "rank": 41,
-   "appId": "com.azure.authenticator",
-   "title": "Microsoft Authenticator",
-   "developer": "Microsoft Corporation",
-   "score": 4.2574167
+   "rank": 26,
+   "appId": "com.netflix.mediaclient",
+   "title": "Netflix",
+   "developer": "Netflix, Inc.",
+   "score": 4.572356
   },
   {
-   "rank": 42,
+   "rank": 27,
+   "appId": "com.newchat.setlog",
+   "title": "setlog",
+   "developer": "newchat",
+   "score": 4.3883495
+  },
+  {
+   "rank": 28,
+   "appId": "net.fidgetpop.squishy",
+   "title": "FidgetPop - Lock Screen Toys",
+   "developer": "GameBit Studio",
+   "score": 4.7984495
+  },
+  {
+   "rank": 29,
+   "appId": "com.amazon.avod.thirdpartyclient",
+   "title": "Prime Video",
+   "developer": "Amazon Mobile LLC",
+   "score": 4.309326
+  },
+  {
+   "rank": 30,
+   "appId": "com.kurashiru.usapo",
+   "title": "うさポ by クラシル - 歩数・移動・散歩でポイ活",
+   "developer": "Kurashiru, Inc.",
+   "score": 3.3639274
+  },
+  {
+   "rank": 31,
+   "appId": "com.weather.realinfo.really",
+   "title": "Nice Weather",
+   "developer": "Znd Digital",
+   "score": 3.5
+  },
+  {
+   "rank": 32,
+   "appId": "com.getsticker.wasticker.wastickerapp.stickerpack.blondgirl",
+   "title": "スタンプ・花子おばあちゃん",
+   "developer": "Tank Game Inc.",
+   "score": 4.4958816
+  },
+  {
+   "rank": 33,
+   "appId": "com.nexusforge.reader.engine",
+   "title": "Easy Reader - PDF Viewer",
+   "developer": "Rundong Technology",
+   "score": 3.6694329
+  },
+  {
+   "rank": 34,
+   "appId": "jp.japanpost.jp_bank.bankbookapp",
+   "title": "ゆうちょ通帳アプリ-銀行・通帳アプリ",
+   "developer": "ゆうちょ銀行",
+   "score": 4.2451715
+  },
+  {
+   "rank": 35,
+   "appId": "com.amazon.mShop.android.shopping",
+   "title": "Amazon Shopping",
+   "developer": "Amazon Mobile LLC",
+   "score": 3.840215
+  },
+  {
+   "rank": 36,
+   "appId": "com.netshort.abroad",
+   "title": "NetShort - Popular Dramas & TV",
+   "developer": "NETSTORY PTE. LTD.",
+   "score": 4.067102
+  },
+  {
+   "rank": 37,
+   "appId": "com.google.android.apps.authenticator2",
+   "title": "Google Authenticator",
+   "developer": "Google LLC",
+   "score": 3.656885
+  },
+  {
+   "rank": 38,
+   "appId": "jp.co.matsukiyococokara.app",
+   "title": "マツキヨココカラ公式アプリ",
+   "developer": "マツキヨココカラ＆カンパニー",
+   "score": 3.7882776
+  },
+  {
+   "rank": 39,
    "appId": "com.lemon.lvoverseas",
    "title": "CapCut: Video & Photo Editor",
    "developer": "Bytedance Pte. Ltd.",
-   "score": 4.0515842
+   "score": 4.0550222
   },
   {
-   "rank": 43,
+   "rank": 40,
+   "appId": "com.nttdocomo.keitai.payment",
+   "title": "d払い－スマホ決済アプリ、キャッシュレスでお支払い",
+   "developer": "NTT DOCOMO",
+   "score": 4.6247983
+  },
+  {
+   "rank": 41,
+   "appId": "nhk.app.tep",
+   "title": "NHK ONE (NHK Plus)",
+   "developer": "NHK (JAPAN BROADCASTING CORP.)",
+   "score": 3.7573528
+  },
+  {
+   "rank": 42,
    "appId": "jp.co.skylark.app.gusto",
    "title": "すかいらーくアプリ",
    "developer": "Skylark CO., LTD.",
-   "score": 4.2070665
+   "score": 4.20752
+  },
+  {
+   "rank": 43,
+   "appId": "com.newreading.goodreels",
+   "title": "GoodShort - Short Dramas Hub",
+   "developer": "GoodNovel",
+   "score": 4.5337424
   },
   {
    "rank": 44,
-   "appId": "com.getsticker.wasticker.wastickerapp.stickerpack.jpnewyear4",
-   "title": "未年の動く年賀スタンプ",
-   "developer": "Tank Game Inc.",
-   "score": 4.609756
+   "appId": "com.acepdf.tool",
+   "title": "AdoPDF",
+   "developer": "sirbodev",
+   "score": 3.3853211
   },
   {
    "rank": 45,
+   "appId": "jp.co.mcdonalds.android",
+   "title": "McDonald's Japan",
+   "developer": "日本マクドナルド株式会社",
+   "score": 3.431877
+  },
+  {
+   "rank": 46,
+   "appId": "com.storymatrix.drama",
+   "title": "DramaBox - Stream Drama Shorts",
+   "developer": "STORYMATRIX",
+   "score": 4.206097
+  },
+  {
+   "rank": 47,
+   "appId": "jp.co.ntt_tp.sagitaisaku",
+   "title": "【警察庁推奨】詐欺対策 by NTTタウンページ",
+   "developer": "NTTタウンページ株式会社",
+   "score": 4.118812
+  },
+  {
+   "rank": 48,
+   "appId": "com.einnovation.temu",
+   "title": "Temu: Shop Like a Billionaire",
+   "developer": "Temu",
+   "score": 4.316866
+  },
+  {
+   "rank": 49,
+   "appId": "com.arrow.pdf",
+   "title": "ArrowPDF",
+   "developer": "Ser Cem Turi",
+   "score": 3.5
+  },
+  {
+   "rank": 50,
+   "appId": "com.dena.automotive.taxibell",
+   "title": "GO / Taxi app for Japan visit",
+   "developer": "GO Inc.",
+   "score": 4.357197
+  },
+  {
+   "rank": 51,
    "appId": "jp.co.fancl.FANCLmembers",
    "title": "FANCLメンバーズ/お買い物・スキンメイト・AI肌測定",
    "developer": "ＦＡＮＣＬ",
    "score": 4.2990294
   },
   {
-   "rank": 46,
-   "appId": "com.google.android.youtube",
-   "title": "YouTube",
-   "developer": "Google LLC",
-   "score": 3.2505178
-  },
-  {
-   "rank": 47,
-   "appId": "com.nexusforge.reader.engine",
-   "title": "Easy Reader - PDF Viewer",
-   "developer": "Rundong Technology",
-   "score": 3.6452515
-  },
-  {
-   "rank": 48,
-   "appId": "nhk.app.tep",
-   "title": "NHK ONE (NHK Plus)",
-   "developer": "NHK (JAPAN BROADCASTING CORP.)",
-   "score": 3.7414634
-  },
-  {
-   "rank": 49,
-   "appId": "biz.shopup.shimamura",
-   "title": "しまむらパーク",
-   "developer": "しまむら",
-   "score": 4.342302
-  },
-  {
-   "rank": 50,
-   "appId": "jp.co.aeon.credit.android.wallet",
-   "title": "AEON Pay-スマホ決済でWAON POINTがたまる",
-   "developer": "AEON Financial Service Co., Ltd.",
-   "score": 3.6247764
-  },
-  {
-   "rank": 51,
-   "appId": "com.fujifilm.fb.netprint.kantan",
-   "title": "かんたんnetprint－セブン‐イレブンでかんたん印刷",
-   "developer": "FUJIFILM Business Innovation Corp.",
-   "score": 4.576373
-  },
-  {
    "rank": 52,
-   "appId": "com.facebook.katana",
-   "title": "Facebook",
-   "developer": "Meta Platforms, Inc.",
-   "score": 4.358488
+   "appId": "org.telegram.messenger",
+   "title": "Telegram",
+   "developer": "Telegram FZ-LLC",
+   "score": 3.470113
   },
   {
    "rank": 53,
-   "appId": "com.canva.editor",
-   "title": "Canva: AI Photo & Video Editor",
-   "developer": "Canva",
-   "score": 4.5554104
+   "appId": "com.instagram.barcelona",
+   "title": "Threads",
+   "developer": "Instagram",
+   "score": 3.7036057
   },
   {
    "rank": 54,
-   "appId": "com.kurashiru.usapo",
-   "title": "うさポ by クラシル - 歩数・移動・散歩でポイ活",
-   "developer": "Kurashiru, Inc.",
-   "score": 3.3962848
+   "appId": "jp.co.yahoo.android.paypayfleamarket",
+   "title": "Yahoo!フリマ（旧PayPayフリマ）- フリマアプリ",
+   "developer": "Yahoo! JAPAN (LY Corporation)",
+   "score": 4.5998173
   },
   {
    "rank": 55,
-   "appId": "com.google.android.googlequicksearchbox",
-   "title": "Google",
-   "developer": "Google LLC",
-   "score": 3.576088
+   "appId": "jp.co.aeon.credit.android.wallet",
+   "title": "AEON Pay-スマホ決済でWAON POINTがたまる",
+   "developer": "AEON Financial Service Co., Ltd.",
+   "score": 3.6263955
   },
   {
    "rank": 56,
-   "appId": "jp.co.sej.sevennow.app",
-   "title": "7NOW：セブン-イレブンのデリバリー/出前/宅配",
-   "developer": "株式会社セブン-イレブン・ジャパン",
-   "score": 3.592331
+   "appId": "com.google.android.youtube",
+   "title": "YouTube",
+   "developer": "Google LLC",
+   "score": 3.2506363
   },
   {
    "rank": 57,
-   "appId": "us.zoom.videomeetings",
-   "title": "Zoom Workplace",
-   "developer": "zoom.com",
-   "score": 3.699365
+   "appId": "com.first.pdfreader",
+   "title": "PDF Reader - All PDF Scanner",
+   "developer": "Dev Globeg",
+   "score": 3.7438424
   },
   {
    "rank": 58,
-   "appId": "com.nttdocomo.android.danimeapp",
-   "title": "dアニメストア-アニメ動画が見放題のアプリ/コミックも読める",
-   "developer": "NTT DOCOMO",
-   "score": 4.602854
+   "appId": "speakercleaner.watereject.dustremover",
+   "title": "Speaker Cleaner Volume Booster",
+   "developer": "Sky Technology Labs",
+   "score": 4.2727275
   },
   {
    "rank": 59,
-   "appId": "com.weather.realinfo.really",
-   "title": "Nice Weather",
-   "developer": "Znd Digital",
-   "score": 3.525862
+   "appId": "biz.shopup.shimamura",
+   "title": "しまむらパーク",
+   "developer": "しまむら",
+   "score": 4.390244
   },
   {
    "rank": 60,
-   "appId": "com.amazon.mp3",
-   "title": "Amazon Music: Songs & Podcasts",
-   "developer": "Amazon Mobile LLC",
-   "score": 4.272769
+   "appId": "com.disney.disneyplus",
+   "title": "Disney+",
+   "developer": "Disney",
+   "score": 3.9784021
   }
  ]
 }
