@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T02:43:17.718Z",
+ "updated_at": "2026-12-26T02:31:11.646Z",
  "collection": "TOP_FREE",
  "country": "jp",
  "apps": [
@@ -8,420 +8,420 @@
    "appId": "com.facebook.aura",
    "title": "Muse from Meta",
    "developer": "Meta Platforms, Inc.",
-   "score": 4.7486057
+   "score": 4.755479
   },
   {
    "rank": 2,
    "appId": "com.ss.android.ugc.tiktok.lite",
    "title": "TikTok Lite",
    "developer": "TikTok Pte. Ltd.",
-   "score": 3.9477177
+   "score": 3.9473684
   },
   {
    "rank": 3,
    "appId": "com.openai.chatgpt",
    "title": "ChatGPT",
    "developer": "OpenAI",
-   "score": 4.6771812
+   "score": 4.679909
   },
   {
    "rank": 4,
    "appId": "jp.naver.line.android",
    "title": "LINE: Calls & Messages",
    "developer": "LINE (LY Corporation)",
-   "score": 3.3907893
+   "score": 3.3909771
   },
   {
    "rank": 5,
    "appId": "com.ss.android.ugc.trill",
    "title": "TikTok - Short Videos & LIVE",
    "developer": "TikTok Pte. Ltd.",
-   "score": 3.622009
+   "score": 3.619931
   },
   {
    "rank": 6,
-   "appId": "com.google.android.apps.antigravity",
-   "title": "Google Antigravity",
-   "developer": "Google LLC",
-   "score": 4.370968
+   "appId": "com.twitter.android",
+   "title": "X",
+   "developer": "X Corp.",
+   "score": 4.5931582
   },
   {
    "rank": 7,
    "appId": "jp.jppost.pfapp",
    "title": "郵便局公式アプリ - 荷物の配送状況の確認や再配達が簡単に",
    "developer": "日本郵便株式会社",
-   "score": 3.8316956
+   "score": 3.831534
   },
   {
    "rank": 8,
-   "appId": "com.twitter.android",
-   "title": "X",
-   "developer": "X Corp.",
-   "score": 4.588956
+   "appId": "com.google.android.apps.antigravity",
+   "title": "Google Antigravity",
+   "developer": "Google LLC",
+   "score": 4.291139
   },
   {
    "rank": 9,
-   "appId": "com.google.android.apps.bard",
-   "title": "Google Gemini",
-   "developer": "Google LLC",
-   "score": 4.540629
-  },
-  {
-   "rank": 10,
-   "appId": "com.instagram.android",
-   "title": "Instagram",
-   "developer": "Instagram",
-   "score": 4.04597
-  },
-  {
-   "rank": 11,
-   "appId": "jp.hamitv.hamiand1",
-   "title": "TVer(ティーバー) 民放公式テレビ配信サービス",
-   "developer": "TVer INC.",
-   "score": 3.3755302
-  },
-  {
-   "rank": 12,
    "appId": "com.getsticker.wasticker.wastickerapp.stickerpack.birthday",
    "title": "お正月スタンプ天国 – 毎日配信＆全部無料",
    "developer": "Tank Game Inc.",
-   "score": 4.4786325
+   "score": 4.457143
   },
   {
-   "rank": 13,
+   "rank": 10,
+   "appId": "com.google.android.apps.bard",
+   "title": "Google Gemini",
+   "developer": "Google LLC",
+   "score": 4.5446396
+  },
+  {
+   "rank": 11,
+   "appId": "com.instagram.android",
+   "title": "Instagram",
+   "developer": "Instagram",
+   "score": 4.045989
+  },
+  {
+   "rank": 12,
    "appId": "org.mozilla.firefox",
    "title": "Firefox Fast & Private Browser",
    "developer": "Mozilla",
-   "score": 4.2678313
+   "score": 4.2679553
   },
   {
-   "rank": 14,
-   "appId": "com.getsticker.wasticker.wastickerapp.stickerpack.detectivedog",
-   "title": "Animal Art - Sticker & Pack",
-   "developer": "Neku Avatar Studio",
-   "score": 4.550532
-  },
-  {
-   "rank": 15,
+   "rank": 13,
    "appId": "com.anthropic.claude",
    "title": "Claude by Anthropic",
    "developer": "Anthropic PBC",
-   "score": 4.5172033
+   "score": 4.546711
   },
   {
-   "rank": 16,
-   "appId": "jp.coinplus.app",
-   "title": "エアウォレット",
-   "developer": "株式会社リクルートMUFGビジネス",
-   "score": 4.080097
+   "rank": 14,
+   "appId": "jp.hamitv.hamiand1",
+   "title": "TVer(ティーバー) 民放公式テレビ配信サービス",
+   "developer": "TVer INC.",
+   "score": 3.375312
   },
   {
-   "rank": 17,
-   "appId": "com.gamma.scan",
-   "title": "QR & Barcode Scanner",
-   "developer": "Gamma Play",
-   "score": 4.6551394
-  },
-  {
-   "rank": 18,
+   "rank": 15,
    "appId": "com.yaohuo.xingyu",
    "title": "PDF Reader: Easy Fast Viewer",
    "developer": "yaohuo",
-   "score": 3.4886487
+   "score": 3.4915254
   },
   {
-   "rank": 19,
+   "rank": 16,
+   "appId": "com.gamma.scan",
+   "title": "QR & Barcode Scanner",
+   "developer": "Gamma Play",
+   "score": 4.652404
+  },
+  {
+   "rank": 17,
    "appId": "com.google.android.apps.authenticator2",
    "title": "Google Authenticator",
    "developer": "Google LLC",
-   "score": 3.677928
+   "score": 3.7027028
   },
   {
-   "rank": 20,
+   "rank": 18,
+   "appId": "com.getsticker.wasticker.wastickerapp.stickerpack.detectivedog",
+   "title": "Animal Art - Sticker & Pack",
+   "developer": "Neku Avatar Studio",
+   "score": 4.5572033
+  },
+  {
+   "rank": 19,
    "appId": "jp.ne.paypay.android.app",
    "title": "PayPay",
    "developer": "PayPay Corporation",
-   "score": 4.42808
+   "score": 4.4278307
   },
   {
-   "rank": 21,
+   "rank": 20,
    "appId": "jp.co.rakuten.android",
    "title": "楽天市場 - 楽天ポイントが貯まる日本最大級の通販アプリ",
    "developer": "Rakuten Group, Inc.",
-   "score": 4.2422476
+   "score": 4.242054
   },
   {
-   "rank": 22,
+   "rank": 21,
    "appId": "com.arrow.pdf",
    "title": "ArrowPDF",
    "developer": "Ser Cem Turi",
-   "score": 3.4
+   "score": 3.4851484
+  },
+  {
+   "rank": 22,
+   "appId": "com.netflix.mediaclient",
+   "title": "Netflix",
+   "developer": "Netflix, Inc.",
+   "score": 4.5725403
   },
   {
    "rank": 23,
-   "appId": "jp.japanpost.jp_bank.bankbookapp",
-   "title": "ゆうちょ通帳アプリ-銀行・通帳アプリ",
-   "developer": "ゆうちょ銀行",
-   "score": 4.2026916
+   "appId": "com.getsticker.wasticker.wastickerapp.stickerpack.blondgirl",
+   "title": "スタンプ・花子おばあちゃん",
+   "developer": "Tank Game Inc.",
+   "score": 4.5104165
   },
   {
    "rank": 24,
    "appId": "com.spotify.music",
    "title": "Spotify: Music and Podcasts",
    "developer": "Spotify AB",
-   "score": 4.4795523
+   "score": 4.478538
   },
   {
    "rank": 25,
    "appId": "com.azure.authenticator",
    "title": "Microsoft Authenticator",
    "developer": "Microsoft Corporation",
-   "score": 4.2602696
+   "score": 4.2608304
   },
   {
    "rank": 26,
-   "appId": "com.getsticker.wasticker.wastickerapp.stickerpack.blondgirl",
-   "title": "スタンプ・花子おばあちゃん",
-   "developer": "Tank Game Inc.",
-   "score": 4.5222735
+   "appId": "jp.go.jra.JRA_officialApp_android",
+   "title": "JRA公式 - 競馬 馬券の購入や競馬予想できる競馬アプリ",
+   "developer": "Japan Racing Association",
+   "score": 4.435782
   },
   {
    "rank": 27,
-   "appId": "com.netflix.mediaclient",
-   "title": "Netflix",
-   "developer": "Netflix, Inc.",
-   "score": 4.5695143
+   "appId": "com.newchat.setlog",
+   "title": "setlog",
+   "developer": "newchat",
+   "score": 4.4313726
   },
   {
    "rank": 28,
-   "appId": "com.nexusforge.reader.engine",
-   "title": "Easy Reader - PDF Viewer",
-   "developer": "Rundong Technology",
-   "score": 3.655509
+   "appId": "jp.unext.mediaplayer",
+   "title": "U-NEXT／ユーネクスト：映画、ドラマ、アニメなどが見放題",
+   "developer": "U-NEXT",
+   "score": 4.5174356
   },
   {
    "rank": 29,
+   "appId": "com.amazon.avod.thirdpartyclient",
+   "title": "Prime Video",
+   "developer": "Amazon Mobile LLC",
+   "score": 4.309218
+  },
+  {
+   "rank": 30,
+   "appId": "com.lemon.lvoverseas",
+   "title": "CapCut: Video & Photo Editor",
+   "developer": "Bytedance Pte. Ltd.",
+   "score": 4.0461082
+  },
+  {
+   "rank": 31,
+   "appId": "jp.coinplus.app",
+   "title": "エアウォレット",
+   "developer": "株式会社リクルートMUFGビジネス",
+   "score": 4.093596
+  },
+  {
+   "rank": 32,
+   "appId": "com.einnovation.temu",
+   "title": "Temu: Shop Like a Billionaire",
+   "developer": "Temu",
+   "score": 4.324151
+  },
+  {
+   "rank": 33,
+   "appId": "com.whatsapp",
+   "title": "WhatsApp",
+   "developer": "WhatsApp LLC",
+   "score": 4.439441
+  },
+  {
+   "rank": 34,
    "appId": "com.weather.daily.local.live",
    "title": "Weather Forecast - Live Alerts",
    "developer": "RODRIGUEZCASTILLO FABIOLA",
    "score": 3.8
   },
   {
-   "rank": 30,
-   "appId": "com.wanderweather.wanweforecast",
-   "title": "Wander Weather",
-   "developer": "Leapora Tech",
-   "score": 3.42
-  },
-  {
-   "rank": 31,
-   "appId": "com.newchat.setlog",
-   "title": "setlog",
-   "developer": "newchat",
-   "score": 4.4
-  },
-  {
-   "rank": 32,
-   "appId": "jp.unext.mediaplayer",
-   "title": "U-NEXT／ユーネクスト：映画、ドラマ、アニメなどが見放題",
-   "developer": "U-NEXT",
-   "score": 4.517196
-  },
-  {
-   "rank": 33,
-   "appId": "com.amazon.avod.thirdpartyclient",
-   "title": "Prime Video",
-   "developer": "Amazon Mobile LLC",
-   "score": 4.3069625
-  },
-  {
-   "rank": 34,
-   "appId": "com.lemon.lvoverseas",
-   "title": "CapCut: Video & Photo Editor",
-   "developer": "Bytedance Pte. Ltd.",
-   "score": 4.0504975
-  },
-  {
    "rank": 35,
-   "appId": "com.amazon.mShop.android.shopping",
-   "title": "Amazon Shopping",
-   "developer": "Amazon Mobile LLC",
-   "score": 3.8414865
+   "appId": "jp.japanpost.jp_bank.bankbookapp",
+   "title": "ゆうちょ通帳アプリ-銀行・通帳アプリ",
+   "developer": "ゆうちょ銀行",
+   "score": 4.2031054
   },
   {
    "rank": 36,
    "appId": "com.aurora.pdf",
    "title": "AuroraPDF",
    "developer": "Govabur Cotripx",
-   "score": 3.4629629
+   "score": 3.4655173
   },
   {
    "rank": 37,
-   "appId": "com.google.android.googlequicksearchbox",
-   "title": "Google",
-   "developer": "Google LLC",
-   "score": 3.580131
-  },
-  {
-   "rank": 38,
    "appId": "com.netshort.abroad",
    "title": "NetShort - Popular Dramas & TV",
    "developer": "NETSTORY PTE. LTD.",
-   "score": 4.046108
+   "score": 4.0405726
+  },
+  {
+   "rank": 38,
+   "appId": "com.amazon.mShop.android.shopping",
+   "title": "Amazon Shopping",
+   "developer": "Amazon Mobile LLC",
+   "score": 3.841344
   },
   {
    "rank": 39,
    "appId": "org.telegram.messenger",
    "title": "Telegram",
    "developer": "Telegram FZ-LLC",
-   "score": 3.5161464
+   "score": 3.5178857
   },
   {
    "rank": 40,
-   "appId": "com.first.pdfreader",
-   "title": "PDF Reader - All PDF Scanner",
-   "developer": "Dev Globeg",
-   "score": 3.675
-  },
-  {
-   "rank": 41,
-   "appId": "jp.co.matsukiyococokara.app",
-   "title": "マツキヨココカラ公式アプリ",
-   "developer": "マツキヨココカラ＆カンパニー",
-   "score": 3.7954545
-  },
-  {
-   "rank": 42,
    "appId": "com.google.android.youtube",
    "title": "YouTube",
    "developer": "Google LLC",
-   "score": 3.2534595
+   "score": 3.2533815
+  },
+  {
+   "rank": 41,
+   "appId": "com.google.android.googlequicksearchbox",
+   "title": "Google",
+   "developer": "Google LLC",
+   "score": 3.5810034
+  },
+  {
+   "rank": 42,
+   "appId": "jp.co.matsukiyococokara.app",
+   "title": "マツキヨココカラ公式アプリ",
+   "developer": "マツキヨココカラ＆カンパニー",
+   "score": 3.793556
   },
   {
    "rank": 43,
-   "appId": "com.einnovation.temu",
-   "title": "Temu: Shop Like a Billionaire",
-   "developer": "Temu",
-   "score": 4.3252087
-  },
-  {
-   "rank": 44,
-   "appId": "com.indeed.android.jobsearch",
-   "title": "Indeed Job Search",
-   "developer": "Indeed Jobs",
-   "score": 4.2262325
-  },
-  {
-   "rank": 45,
-   "appId": "com.acepdf.tool",
-   "title": "AdoPDF",
-   "developer": "sirbodev",
-   "score": 3.3069308
-  },
-  {
-   "rank": 46,
-   "appId": "jp.co.fancl.FANCLmembers",
-   "title": "FANCLメンバーズ/お買い物・スキンメイト・AI肌測定",
-   "developer": "ＦＡＮＣＬ",
-   "score": 4.2990294
-  },
-  {
-   "rank": 47,
-   "appId": "ai.x.grok",
-   "title": "Grok",
-   "developer": "SpaceX Super Intelligence",
-   "score": 4.8649654
-  },
-  {
-   "rank": 48,
    "appId": "com.facebook.katana",
    "title": "Facebook",
    "developer": "Meta Platforms, Inc.",
-   "score": 4.36023
+   "score": 4.3599534
+  },
+  {
+   "rank": 44,
+   "appId": "com.dena.automotive.taxibell",
+   "title": "GO / Taxi app for Japan visit",
+   "developer": "GO Inc.",
+   "score": 4.353939
+  },
+  {
+   "rank": 45,
+   "appId": "ai.x.grok",
+   "title": "Grok",
+   "developer": "SpaceX Super Intelligence",
+   "score": 4.8656864
+  },
+  {
+   "rank": 46,
+   "appId": "com.acepdf.tool",
+   "title": "AdoPDF",
+   "developer": "sirbodev",
+   "score": 3.3333333
+  },
+  {
+   "rank": 47,
+   "appId": "com.canva.editor",
+   "title": "Canva: AI Photo & Video Editor",
+   "developer": "Canva",
+   "score": 4.5559697
+  },
+  {
+   "rank": 48,
+   "appId": "com.nexusforge.reader.engine",
+   "title": "Easy Reader - PDF Viewer",
+   "developer": "Rundong Technology",
+   "score": 3.6639457
   },
   {
    "rank": 49,
-   "appId": "com.newleaf.app.android.victor",
-   "title": "ReelShort - Stream Drama & TV",
-   "developer": "NewLeaf Publishing",
-   "score": 3.9472
+   "appId": "com.wanderweather.wanweforecast",
+   "title": "Wander Weather",
+   "developer": "Leapora Tech",
+   "score": 3.42
   },
   {
    "rank": 50,
-   "appId": "com.nttdocomo.keitai.payment",
-   "title": "d払い－スマホ決済アプリ、キャッシュレスでお支払い",
-   "developer": "NTT DOCOMO",
-   "score": 4.6422553
+   "appId": "jp.co.recruit.mtl.android.hotpepper",
+   "title": "Hot Pepper Gourmet",
+   "developer": "Recruit Co.,Ltd.",
+   "score": 4.404786
   },
   {
    "rank": 51,
+   "appId": "com.instagram.barcelona",
+   "title": "Threads",
+   "developer": "Instagram",
+   "score": 3.6986346
+  },
+  {
+   "rank": 52,
+   "appId": "com.indeed.android.jobsearch",
+   "title": "Indeed Job Search",
+   "developer": "Indeed Jobs",
+   "score": 4.225331
+  },
+  {
+   "rank": 53,
+   "appId": "jp.co.ntt_tp.sagitaisaku",
+   "title": "【警察庁推奨】詐欺対策 by NTTタウンページ",
+   "developer": "NTTタウンページ株式会社",
+   "score": 4.079208
+  },
+  {
+   "rank": 54,
+   "appId": "jp.co.yahoo.android.paypayfleamarket",
+   "title": "Yahoo!フリマ（旧PayPayフリマ）- フリマアプリ",
+   "developer": "Yahoo! JAPAN (LY Corporation)",
+   "score": 4.6007185
+  },
+  {
+   "rank": 55,
+   "appId": "jp.co.fancl.FANCLmembers",
+   "title": "FANCLメンバーズ/お買い物・スキンメイト・AI肌測定",
+   "developer": "ＦＡＮＣＬ",
+   "score": 4.2913384
+  },
+  {
+   "rank": 56,
+   "appId": "com.first.pdfreader",
+   "title": "PDF Reader - All PDF Scanner",
+   "developer": "Dev Globeg",
+   "score": 3.6650245
+  },
+  {
+   "rank": 57,
    "appId": "jp.dreambrain.adiorama",
    "title": "ケンタッキーフライドチキン公式モバイルアプリ",
    "developer": "日本ケンタッキー・フライド・チキン株式会社",
    "score": 3.7008934
   },
   {
-   "rank": 52,
-   "appId": "com.instagram.barcelona",
-   "title": "Threads",
-   "developer": "Instagram",
-   "score": 3.7006285
-  },
-  {
-   "rank": 53,
-   "appId": "jp.co.yahoo.android.paypayfleamarket",
-   "title": "Yahoo!フリマ（旧PayPayフリマ）- フリマアプリ",
-   "developer": "Yahoo! JAPAN (LY Corporation)",
-   "score": 4.600923
-  },
-  {
-   "rank": 54,
-   "appId": "com.canva.editor",
-   "title": "Canva: AI Photo & Video Editor",
-   "developer": "Canva",
-   "score": 4.5530634
-  },
-  {
-   "rank": 55,
-   "appId": "com.weather.realinfo.really",
-   "title": "Nice Weather",
-   "developer": "Znd Digital",
-   "score": 3.580357
-  },
-  {
-   "rank": 56,
-   "appId": "com.dena.automotive.taxibell",
-   "title": "GO / Taxi app for Japan visit",
-   "developer": "GO Inc.",
-   "score": 4.3541903
-  },
-  {
-   "rank": 57,
-   "appId": "com.fujifilm.fb.netprint.kantan",
-   "title": "かんたんnetprint－セブン‐イレブンでかんたん印刷",
-   "developer": "FUJIFILM Business Innovation Corp.",
-   "score": 4.5893674
-  },
-  {
    "rank": 58,
-   "appId": "jp.go.jra.JRA_officialApp_android",
-   "title": "JRA公式 - 競馬 馬券の購入や競馬予想できる競馬アプリ",
-   "developer": "Japan Racing Association",
-   "score": 4.437626
-  },
-  {
-   "rank": 59,
-   "appId": "com.kurashiru.usapo",
-   "title": "うさポ by クラシル - 歩数・移動・散歩でポイ活",
-   "developer": "Kurashiru, Inc.",
-   "score": 3.634462
-  },
-  {
-   "rank": 60,
    "appId": "com.google.android.gm",
    "title": "Gmail",
    "developer": "Google LLC",
-   "score": 3.610721
+   "score": 3.6158192
+  },
+  {
+   "rank": 59,
+   "appId": "com.newleaf.app.android.victor",
+   "title": "ReelShort - Stream Drama & TV",
+   "developer": "NewLeaf Publishing",
+   "score": 3.938291
+  },
+  {
+   "rank": 60,
+   "appId": "com.weather.realinfo.really",
+   "title": "Nice Weather",
+   "developer": "Znd Digital",
+   "score": 3.5789473
   }
  ]
 }
